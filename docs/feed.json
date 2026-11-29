@@ -1,20 +1,20 @@
 {
   "app": "Murmur",
   "version": 1,
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T06:33:33+08:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T06:49:55+08:00",
   "count": 0,
   "counts": {
     "sources": {
       "arxiv": 0,
-      "openalex": 183
+      "openalex": 0
     },
-    "unique": 183,
-    "new": 171,
-    "candidates": 1,
+    "unique": 0,
+    "new": 0,
+    "candidates": 0,
     "selected": 0,
     "fresh_selected": 0,
-    "errors": 0
+    "errors": 1
   },
   "papers": []
 }
