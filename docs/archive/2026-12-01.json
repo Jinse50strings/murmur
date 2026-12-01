@@ -1,0 +1,338 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T15:12:20+08:00",
+  "count": 10,
+  "counts": {
+    "sources": {
+      "arxiv": 86,
+      "openalex": 17
+    },
+    "unique": 103,
+    "new": 103,
+    "candidates": 31,
+    "selected": 10,
+    "fresh_selected": 10,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "arxiv:2611.39265",
+      "source": "arxiv",
+      "title": "Beyond Structural Realism: Demographic Homophily Calibration in LLM-Generated Social Networks",
+      "authors": [
+        "Shikha Mallick",
+        "Alex Thomo",
+        "Akrati Saxena"
+      ],
+      "abstract": "Large language models (LLMs) offer a flexible way to generate synthetic social networks when empirical network data are unavailable or difficult to access for network science research. However, existing work shows that while LLMs are capable of forming structurally plausible social ties, they misrepresent demographic homophily, potentially distorting simulations of information diffusion and opinion dynamics. To address this limitation, we study calibration toward reference targets for frequently encountered demographics in social networks, such as gender, race/ethnicity, religion, and political affiliation, while aiming to preserve structural integrity. We introduce three calibration methods, namely prompt intervention, LLM fine-tuning using proximal policy optimization (PPO), and target-aware degree-preserving rewiring. We use Llama-3.1-8B-Instruct (Llama) and Gemma-2-9B-IT (Gemma). PPO improves political and race/ethnicity homophily estimates in both models, with larger reductions in both discrepancies for Llama, whose target homophily discrepancies decrease by 87.4% and 48.8%, respectively. Applying target-aware rewiring to PPO outputs brings all four mean same-group ratios within 0.03 of their targets in both models. Compared with rewiring unmodified model outputs, rewiring PPO outputs required 32.7% fewer swaps for Llama and 17.5% fewer swaps for Gemma while retaining more original ties in both models.",
+      "url": "https://arxiv.org/abs/2611.39265",
+      "published": "2026-11-29",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.39265v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 9.5,
+      "score": 8.975,
+      "tldr_zh": "提出提示干预、PPO微调和目标校准三种方法，校正LLM生成社会网络的人口同质性偏差并保持结构完整性。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "仿真与ABM",
+        "方法论"
+      ],
+      "reason": "直接关系LLM生成合成社会网络用于扩散与舆论仿真，属计算社会科学核心方法议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2611.41305",
+      "source": "arxiv",
+      "title": "Cooperation and frustration in the co-propagation of conflicting rumors on networks",
+      "authors": [
+        "Favio Di Ciocco",
+        "Lucio Lorenzo Garcia",
+        "Silvio Costa Ferreira",
+        "Pablo Balenzuela"
+      ],
+      "abstract": "Social media platforms expose users to more information than they can process. When forming an informed opinion is costly, individuals often rely on social reinforcement, validating information only if it is sufficiently confirmed by their local environment. We propose a stochastic agent-based model with critical mass threshold to study the propagation of two correlated but opposed rumors on complex networks. Correlation makes the rumors propagate cooperatively, so that exposure to one narrative facilitates the spread of the other. Because the narratives are opposed, agents who adopt both rumors eventually discard them and raise their critical mass threshold, which we interpret as resolving cognitive dissonance through heightened skepticism. Through numerical simulations, we identify three macroscopic regimes: single-rumor dominance; frustration, in which most agents become too skeptical to adopt either rumor and propagation halts; and dynamic coexistence, in which a strong correlation keeps both rumors circulating. Single-rumor dominance requires sufficiently fast dissonance resolution to break the symmetry enabled by correlation and shrinks as the threshold increment increases, whereas dynamic coexistence is governed solely by rumor correlation and dissonance resolution. Using a homogeneous mean-field approach, we analyze the stability of the fixed points associated with these regimes. We obtain dynamic coexistence analytically and show that it is stable whenever the correlation exceeds a threshold set by the dissonance rate, while the numerical integration of the equations qualitatively reproduces the simulated regimes. These findings indicate that exposure to mutually reinforcing yet contradictory narratives can drive communities toward narrative hegemony, widespread skepticism, or persistent circulation of conflicting claims.",
+      "url": "https://arxiv.org/abs/2611.41305",
+      "published": "2026-11-30",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.41305v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 9.3,
+      "score": 8.465,
+      "tldr_zh": "构建带临界质量阈值的随机智能体模型，发现两条对立谣言因相关性协同传播，同时采纳者会提高阈值并产生挫败效应。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "仿真与ABM",
+        "舆论与极化"
+      ],
+      "reason": "复杂网络上的谣言共传播与认知失调机制，与扩散传播和舆论动力学直接相关。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2611.40460",
+      "source": "arxiv",
+      "title": "Inferring Private Network Structure from Public Opinions in Two Layer Opinion Dynamics",
+      "authors": [
+        "Xiaoqun Wu",
+        "Guanfu Zhong",
+        "Yutong Christina Wang",
+        "Ruiwu Niu"
+      ],
+      "abstract": "Public opinions can reveal how influence is expressed while leaving the network that shapes private opinions ambiguous. We study a signed two-layer model with unknown influence matrices, individual response parameters, and private initial opinions. Eliminating the private states gives a second-order recurrence for the expressed opinions. Its coefficients leave at most two assignments of the effective self-weights at each node. We derive a necessary and sufficient test for an assignment to reproduce a full trajectory. Once the reduced coefficients are identified, one noiseless trajectory selects the unique assignment for almost every joint initial state, provided each individual retains positive anchoring to their initial private opinion. Based on this characterization, we develop a reconstruction procedure that combines linear regression with independent row-wise compatibility tests. Numerical simulations on noiseless expressed opinions across diverse synthetic graph families, independently generated private layers, and networks constructed from empirical signed topologies demonstrate that the proposed method accurately recovers both signed layers and substantially outperforms budgeted multi-start constrained nonlinear least squares as network size grows. Moreover, the procedure scales reliably to sparse networks of up to 2,000 nodes and to a 4,784-node empirical trust topology, achieving near-machine-precision weight recovery. When exact compatibility screening is replaced by minimum-residual selection, the procedure also preserves high edge and sign recovery accuracy under mild observation noise.",
+      "url": "https://arxiv.org/abs/2611.40460",
+      "published": "2026-11-30",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.40460v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 8.395,
+      "tldr_zh": "在双层符号观点动力学中，从公开表达意见轨迹反推私有影响网络与个体参数，并给出可识别性条件与重建算法。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "社会网络",
+        "方法论"
+      ],
+      "reason": "从可观测意见推断隐藏网络结构，属社会网络分析与观点动力学交叉的方法贡献。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2611.40917",
+      "source": "arxiv",
+      "title": "It is not all automated and false: An analysis of suppressing the #MahsaAmini movement on Persian Twitter",
+      "authors": [
+        "Hossein Kermani",
+        "Fatemeh Oudlajani",
+        "Pardis Yarahmadi",
+        "Hamideh Mahdi Soltani",
+        "Mohammad Makki",
+        "Zahra HosseiniKhoo"
+      ],
+      "abstract": "This paper investigates the actors and practices of suppressing the #MahsaAmini movement on Persian Twitter. Despite the growing body of studies into social media suppression, the literature remains relatively Western-centered. In addition, extant research is mainly restricted to false information and social bots as the primary practice and agents of suppression. This paper pushes forward this line of inquiry by focusing on an understudied context and following an exploratory and discursive approach to social media suppression. We identified and analyzed pro-regime users who shared the most popular tweets during the movement (N=1,388) and extracted their tweets (N=6,170). Findings reveal that suppressive agents during the movement were mainly elite/ordinary, not-coordinated, and real individuals. The frequency of suspicious, fake, and automated accounts was minor, contradicting the existing literature. In addition, results indicate that incivility was the main suppressive tactic. Implications for further studies and contributions to the existing literature will also be further discussed.",
+      "url": "https://arxiv.org/abs/2611.40917",
+      "published": "2026-11-30",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.40917v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 8.31,
+      "tldr_zh": "分析波斯语推特上压制#MahsaAmini运动的行为主体，发现压制者多为精英或普通真实用户，而非协同机器账号或虚假信息。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "舆论与极化",
+        "数字痕迹"
+      ],
+      "reason": "社交媒体压制与舆论研究，属于计算社会科学在线平台议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2611.39973",
+      "source": "arxiv",
+      "title": "Adaptivity Gaps for Influence Maximization: Percolation and Depletion",
+      "authors": [
+        "Gabriel de Azevedo",
+        "Ulysse Hennebelle"
+      ],
+      "abstract": "In the influence maximization problem, a set of at most $k$ vertices, called seeds, must be selected in a network where each arc is independently present with a known probability in order to maximize the expected number of vertices that are reached from the seeds. A static policy selects all seeds in advance, while an adaptive policy selects them sequentially and draws on the feedback provided by previous cascades. A major open problem is establishing the adaptivity gap between these two classes. First, for undirected graphs, we prove an adaptivity gap of at most $5\\sqrt{k}$, where $k$ is the seed budget. This is the first nontrivial upper bound that holds independently of the graph. Our proof relies on two connection inequalities from percolation theory. Second, for general directed graphs on $n$ vertices, we obtain an $\\mathcal{O}(\\log n/\\log\\log n)$ bound, improving the previous $\\lceil n^{1/3}\\rceil$ guarantee. Third, we establish a constant bound of $2$ for bi-directed forests, unifying and improving existing constant bounds for various orientations of forests. These two results rely on a depletion approach that bounds the influence remaining after successive rounds of seed selection. Finally, we improve the best known lower bound from $e/(e-1)$ to $1+\\varphi$, where $\\varphi$ is the golden ratio.",
+      "url": "https://arxiv.org/abs/2611.39973",
+      "published": "2026-11-29",
+      "venue": "arXiv",
+      "categories": [
+        "cs.DS",
+        "cs.GT",
+        "cs.SI",
+        "math.PR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.39973v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 8.6,
+      "score": 7.93,
+      "tldr_zh": "证明无向图上影响力最大化的自适应与静态策略差距上界为5√k，并给出有向图结果。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "扩散与传播",
+        "方法论"
+      ],
+      "reason": "影响力最大化是网络扩散核心问题，自适应策略差距具理论方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2611.39257",
+      "source": "arxiv",
+      "title": "Exponential Family Random Graph Models with Endogenous Vertex Sets",
+      "authors": [
+        "Carter T. Butts"
+      ],
+      "abstract": "Standard exponential family random graph models (ERGMs) parameterize graph structure conditional on the vertex set. In many systems of interest, however, both vertex and edge structure emerge endogenously from a single generative process. Here, we provide a framework for ERGMs with endogenous vertex sets (V-ERGMs), where the entire graph structure is jointly parameterized. This framework allows for vertex heterogeneity, and does not require that the risk set of potential vertices be specified. A simulation strategy for V-ERGMs is presented, as well as a strategy for parametric inference based on contrastive divergence. An illustrative application to emergent multiorganizational networks shows how V-ERGMs can be used in settings for which neither relational structure nor the entities involved can be fixed in advance.",
+      "url": "https://arxiv.org/abs/2611.39257",
+      "published": "2026-11-29",
+      "venue": "arXiv",
+      "categories": [
+        "stat.ME",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.39257v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 7.895,
+      "tldr_zh": "提出顶点集内生的V-ERGM框架，联合参数化顶点与边结构，并给出模拟与对比散度推断方法，应用于多组织网络。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "方法论",
+        "仿真与ABM"
+      ],
+      "reason": "扩展社会网络统计模型ERGMs至内生顶点集，对网络生成机制建模有方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2611.39161",
+      "source": "arxiv",
+      "title": "Quality, Stability, and Selection: Testing the Criteria Used to Evaluate Overlapping Community Detection",
+      "authors": [
+        "Gabriel H. Pizzorno"
+      ],
+      "abstract": "Methods for detecting overlapping communities return covers, in which communities may share members. They are evaluated by three criteria: quality measures, which score a cover without a reference; stability, the agreement amongst covers from repeated runs; and accuracy against a reference cover. The methods have been tested at length, but the criteria far less so. This paper tests all three on benchmark graphs whose correct cover is known. Four quality measures were scored on the known cover and on versions degraded by merging communities, splitting them, or reassigning members at random. None could reliably rank covers of different granularity. For some methods, stability tracked accuracy while the communities remained detectable. After detection failed, it could remain high, because a method that finds nothing can return the same structureless cover on every run. Accuracy depended on the selection protocol, the rule that reduces a method's many runs to one score per graph. On the same runs, the protocol alone could decide which of two methods scored higher. Without a reference cover, agreement amongst quality measures has been taken as evidence of a good result. The tests show that such agreement is not independent evidence, and that adding stability does not make it so. Quality measures and stability both respond to the shape of a cover, and can agree for reasons unrelated to its correctness. Four safeguards are proposed. A quality measure should be validated against a trusted reference cover before adoption, and the four tested here should not be used to compare covers of different granularity. Stability should be reported only with a description of the cover's shape, and methods should be compared under a single selection protocol.",
+      "url": "https://arxiv.org/abs/2611.39161",
+      "published": "2026-11-28",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.39161v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.7,
+      "score": 7.835,
+      "tldr_zh": "用已知正确划分的基准图检验重叠社区检测的三类评价标准，发现质量指标无法可靠区分不同粒度的划分，稳定性在检测失效后仍可能虚高。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "直接检验社区检测评价标准，对网络方法学研究有明确价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2611.40074",
+      "source": "arxiv",
+      "title": "Technology Creates a New Synchrony Advantage in Global Scientific Collaboration",
+      "authors": [
+        "Zheng Fu",
+        "Zhuofan Li"
+      ],
+      "abstract": "Technological progress has made remote collaboration easier than ever, but its implications for inequality in global science remain unclear. While messaging apps, videoconferencing software, cloud computing, and online collaboration platforms now help scientists work together across geographic distances, they may also increase our expectations for synchronous interaction, creating a new synchrony advantage for scientists who share more working hours with their collaborators. The pandemic-induced expansion of videoconferencing provides an opportunity to examine the emergence of this synchrony advantage. Drawing on publication data from 846,618 researchers affiliated with 496 leading research institutions worldwide between 2015 and 2025, spanning five scientific domains and 18 time zones, we compare international collaborations between pairs of authors and institutions with greater and lesser working-hour overlap before and after 2020. We find a gap in both the extent and output of collaboration between higher- and lower-overlap pairs, which was stable before the pandemic but widened significantly after. Robustness tests rule out a series of alternative explanations and Covid-related shocks that could have produced the same gap. This synchrony advantage is stronger in fields that rely more heavily on real-time coordination and imposes the heaviest burden on scientists in Oceania, South and West Asia, and Latin America. These findings suggest that digital technologies do not merely fail to eliminate geographical barriers, but create new axes of inequality in global scientific collaboration, with implications for how to best support scientists and teams across time zones.",
+      "url": "https://arxiv.org/abs/2611.40074",
+      "published": "2026-11-29",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY",
+        "cs.HC"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.40074v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 4.4,
+      "score": 7.72,
+      "tldr_zh": "基于84万研究者跨国合作数据，发现视频会议普及后共享工作时区的“同步优势”加剧全球科学合作不平等。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "在线平台",
+        "数字痕迹"
+      ],
+      "reason": "用大规模合作网络与数字痕迹研究远程协作不平等，对计算社会科学有明确实证价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2611.40997",
+      "source": "arxiv",
+      "title": "Systematizing DAO Governance: Design, Effective Decentralization, Resilience, and Economic Outcomes",
+      "authors": [
+        "Yash Madhwal",
+        "Vladimir Lebedev",
+        "Alexey Karanyuk",
+        "Yury Yanovich"
+      ],
+      "abstract": "Decentralized Autonomous Organizations (DAOs) combine formal governance rules with delegation, voting thresholds, execution constraints, emergency authority, and external dependencies. This paper systematizes DAO governance as a configuration of authority and complements the Systematization of Knowledge with an empirical analysis of 54 Tally-indexed DAOs. We find that formal openness often coexists with concentrated effective authority: among the 52 DAOs with delegate-level data, the largest delegate controls a median of about 42% of delegated voting power, and the ten largest delegates control about 98%. Quorum analysis shows that, among DAOs with observable quorum thresholds, about two-thirds can satisfy quorum through their largest delegate alone, although this does not imply coordination or capture. Token-market analyses indicate that market scale is more consistently associated with governance breadth than with voting-power concentration, while static governance measures add little explanatory power for token returns once Bitcoin exposure is controlled for; proposal-event estimates are negative but weaken under dependence corrections. The results argue for evaluating DAO decentralization through realized authority distribution, exercise, and constraint, rather than through binary labels or single composite scores.",
+      "url": "https://arxiv.org/abs/2611.40997",
+      "published": "2026-11-30",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.40997v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 3.7,
+      "score": 7.685,
+      "tldr_zh": "系统梳理DAO治理设计，并实证分析54个DAO，发现形式开放下投票权高度集中于少数代表。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "社会网络",
+        "方法论"
+      ],
+      "reason": "涉及去中心化组织治理与投票权集中，对在线平台与网络权力结构研究有实证价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2611.40916",
+      "source": "arxiv",
+      "title": "ESPRESSO: Probabilistic Edge Strength under Triadic Pressure",
+      "authors": [
+        "Lutz Oettershagen",
+        "Ilie Sarpe"
+      ],
+      "abstract": "Strong Triadic Closure (STC) is a fundamental model of tie strength in social networks, labeling each connection as strong or weak: if a node has strong ties to two other nodes, then those nodes must be connected. Most existing STC methods produce hard binary labelings, which cannot capture the uncertainty and conflicting structural evidence of real networks. We propose ESPRESSO, a STC-based model for probabilistic structural tie strength. Our model assigns each edge a probability of being strong, inducing a distribution over binary edge labelings. Each probability represents a structural score induced by the model. The model's probabilities are computed by optimizing an objective function capturing the expected STC cost under this distribution, with entropy regularization. Our objective can be optimized by mirror descent, with a closed-form learning rate: the exact algorithm N-ESPRESSO achieves linear convergence, above a given regularization threshold. We further develop sampling-based variants with approximation guarantees that avoid costly triangle enumeration over gradient updates and scale to large networks.Experiments show that our objective function has predictable parameter behavior, that its probabilities differentiate tie strength on a real social network, and that they improve the discovery of dense subgraphs under STC. Our sampling-based variants scale to large and dense graphs where our exact algorithms exceed the time or memory limits.",
+      "url": "https://arxiv.org/abs/2611.40916",
+      "published": "2026-11-30",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.DS",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.40916v1",
+      "doi": "10.1145/3862322.3863473",
+      "citations": 0,
+      "rule_score": 7.6,
+      "score": 7.38,
+      "tldr_zh": "提出ESPRESSO模型，在强三元闭包约束下用熵正则优化为每条边赋予强关系概率，刻画结构不确定性。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "方法论"
+      ],
+      "reason": "改进社会网络关系强度推断的经典STC模型，具方法价值。",
+      "backfill_date": null
+    }
+  ]
+}
