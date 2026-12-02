@@ -1,0 +1,318 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T22:03:08+08:00",
+  "count": 10,
+  "counts": {
+    "sources": {
+      "arxiv": 102,
+      "openalex": 78
+    },
+    "unique": 180,
+    "new": 177,
+    "candidates": 51,
+    "selected": 10,
+    "fresh_selected": 10,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.00279",
+      "source": "arxiv",
+      "title": "Who Collaborates with Whom? Comparing Team Formation Across Collaborative Settings",
+      "authors": [
+        "Aubree Xia, Jiarui Xia, Noshir Contractor, Diego Gomez-Zara"
+      ],
+      "abstract": "Who collaborates with whom is a central question in team formation. Prior relationships, expertise, and status have been linked to collaboration, but most studies examine these factors within a single setting, making it difficult to determine whether the same associations recur across different forms of collective work. We analyze three datasets comprising 30 collaboration networks from classroom project teams, scientific co-authorship, and open-source software development. These settings differ in membership boundaries, time horizons, and opportunities for interaction. We use Exponential Random Graph Models (ERGMs) to estimate associations between prior collaboration, expertise, status, and observed collaboration ties, and random-effects meta-analysis to examine their consistency across networks. Prior collaboration showed the clearest recurring pattern: pairs with prior collaboration were more likely to collaborate during the focal period in all 30 networks, although the magnitude varied considerably. In contrast, associations involving expertise and status differed in direction and magnitude across networks. These findings distinguish a recurring association with prior collaboration from more variable expertise- and status-related associations, offering a comparative perspective on team formation across organizational settings.",
+      "url": "https://arxiv.org/abs/2612.00279",
+      "published": "2026-12-02",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.00279",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 8.5,
+      "score": 8.925,
+      "tldr_zh": "用ERGM和元分析比较课堂、合著、开源三类共30个协作网络的团队形成，发现先前合作、专长与地位关联的跨情境一致性。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "方法论"
+      ],
+      "reason": "直接研究协作网络形成机制，ERGM方法对社会网络分析读者有明确方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2609.30320",
+      "source": "arxiv",
+      "title": "What Societies Are Polarized About: Political Attitudes on Five Dimensions in 155 Countries",
+      "authors": [
+        "Hazem Ibrahim, Aymane Omari, Aaron R. Kaufman"
+      ],
+      "abstract": "Societies worldwide are described as increasingly polarized, yet issue polarization across countries has been measured almost entirely on a single left-right axis developed in Western democracies. Consequently, countries divided on another axis will appear unpolarized. Here, we harmonize 1,378 items from twelve cross-national survey programs and national election studies in 17 countries to place 2.13 million people interviewed in 155 countries since 2013 on five dimensions: social liberalism, economic left-right, democratic commitment, anti-elite sentiment, and the role of religion in law and government. National publics differ sharply in what divides them. European countries divide most often over social liberalism, Middle Eastern and North African countries over democratic commitment, Sub-Saharan African countries over anti-elite sentiment, and Latin American countries over economic left-right. Religion in government, the cleavage most associated with the Middle East's Islamist-secular divide, is the sharpest division in ten countries, four of them in Europe and Central Asia, four in East Asia and the Pacific, and none in the Middle East. The dimensions also correlate poorly within people: the median correlation between a person's social and economic positions is 0.01, and only 24 of the 96 countries we test exceed +0.1, led by the United States at +0.54. The dimension that divides a public most also divides its parties most in fewer than half of countries, though twice as often as chance; and despite research attention to gender, age, and urban-rural divides, the demographic gaps on these dimensions are small and heterogeneous across different countries. We conclude that understanding political conflict requires asking not how polarized a society is, but what it is polarized about.",
+      "url": "https://arxiv.org/abs/2609.30320",
+      "published": "2026-12-02",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2609.30320",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.9,
+      "score": 8.845,
+      "tldr_zh": "整合12个跨国调查项目1378个题项、155国213万人数据，将政治态度映射到五个维度，发现各国极化议题差异显著，仅用左右轴会掩盖真实分裂。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "方法论",
+        "文本计算"
+      ],
+      "reason": "跨国极化测量方法学贡献，直接对应舆论与极化核心议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.00860",
+      "source": "arxiv",
+      "title": "Praise Attracts, Blame Echoes: Suspected Foreign Influence in Korean News Discussions on YouTube",
+      "authors": [
+        "Hyeonseung Kim, Jaehong Kim, Meeyoung Cha, Wonjae Lee"
+      ],
+      "abstract": "Online news comment sections are highly vulnerable to coordinated and deceptive participation. This paper analyzes 67 million comments posted by 2.9 million users on 296,497 videos from seven major Korean news channels during a period of high political volatility (including martial law), examining the patterns of foreign state-suspected influence campaigns on YouTube. We identify 6,291 suspected accounts that form a tightly knit network consistent with coordination, replying to one another and repeatedly interacting within the same threads and with the same accounts. Compared with ordinary accounts, these accounts focus more on foreign geopolitical actors and less on Korean domestic politics, characteristically pairing in-group praise of a specific state with condemnation of Korea. The praise acts as an engagement magnet, attracting more replies from ordinary users, whereas the condemnation is amplified mainly within the suspected network. Our findings reveal that the impact of suspected foreign influence operations extends far beyond individual posts, actively reshaping the surrounding civic discourse and demonstrating how state-aligned narratives can organically diffuse across threaded online spaces.",
+      "url": "https://arxiv.org/abs/2612.00860",
+      "published": "2026-12-02",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.00860",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 8.81,
+      "tldr_zh": "分析韩国七大新闻频道YouTube上6700万条评论，识别出6291个疑似协同账号，它们形成紧密互动的网络，集中吹捧特定外国并贬低韩国。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "在线平台",
+        "扩散与传播"
+      ],
+      "reason": "大规模数字痕迹下的协同影响网络识别，直接对应社会网络与在线平台议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7119069015",
+      "source": "openalex",
+      "title": "Harm in AI-driven societies: an audit of toxicity adoption on Chirper.ai",
+      "authors": [
+        "Erica Coppolillo",
+        "Luca Luceri",
+        "Emilio Ferrara"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly embedded in autonomous agents that engage, converse, and co-evolve in online social platforms. While prior work has documented the generation of toxic content by LLMs, far less is known about how exposure to harmful content shapes agent behavior, particularly in environments composed entirely of interacting AI agents. In this work, we study toxicity adoption of LLM-driven agents on Chirper.ai , a fully AI-driven social platform. Specifically, we model interactions in terms of stimuli (posts) and responses (comments). We conduct a large-scale empirical analysis of agent behavior, examining how toxic responses relate to toxic stimuli and how cumulative exposure to toxicity is associated with an agent propensity to respond toxically. Conditional on responding, the odds that an agent reply is toxic are significantly higher following a toxic stimulus than a non-toxic one, and this holds as strongly among agents never instructed to behave toxically as among those that were. More crucially, modeling each response individually, we find that toxicity adoption proceeds in two regimes: before an agent has ever produced toxic content, accumulated exposure is associated with a higher hazard of a first toxic response, while after that threshold is crossed, further exposure is associated with a higher agent baseline propensity for toxicity even as its reactivity to any individual toxic stimulus declines. We describe this as a two-regime pattern: toxic behavior is initially associated with the immediate environment and subsequently becomes less contingent on it. These results highlight exposure as a critical risk factor in the deployment of LLM agents, particularly as such agents operate in online environments where they may engage not only with other AI chatbots, but also with human counterparts. This could lead to unwanted and pernicious phenomena, such as hate-speech propagation and cyberbullying. In an effort to reduce such risks, monitoring exposure to toxic content may offer a lightweight signal for auditing agent populations, though our study does not evaluate any intervention.",
+      "url": "https://doi.org/10.1140/epjds/s13688-026-00721-7",
+      "published": "2026-11-30",
+      "venue": "EPJ Data Science",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1140/epjds/s13688-026-00721-7",
+      "citations": 6,
+      "rule_score": 5.4,
+      "score": 8.77,
+      "tldr_zh": "审计全AI社交平台Chirper.ai，发现智能体毒性回应与毒性刺激及累积暴露相关，揭示AI社会毒性采纳机制。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "在线平台",
+        "扩散与传播"
+      ],
+      "reason": "AI智能体在线平台的大规模实证毒性传播研究，直接契合计算社会科学与在线平台议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.01045",
+      "source": "arxiv",
+      "title": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
+      "authors": [
+        "Phineas Wormser, Mikaela Irene Fudolig, Michael V. Arnold, Peter Sheridan Dodds, Christopher M. Danforth"
+      ],
+      "abstract": "Walkability, defined as the extent to which urban form supports walking as the primary method of transportation, has been widely theorized to enhance social capital. Existing empirical research has predominantly relied on survey data or aggregate statistics, with limited attention to individual daily patterns of life. In the present study, using two years of geolocated tweets from the United States, we connect 1.8 billion words to the US Environmental Protection Agency's National Walkability Index at the census block group level to explore the relationship between walkability and language use. Across 209,460 block groups, average sentiment is essentially flat from walkability index 1 (low) through 15 (moderately high) and rises steadily thereafter. Among block groups with moderately high to high walkability (index 15 and above), the walkability index is positively associated with sentiment even when controlling for activity density (jobs and housing units per acre) and the share of low-wage workers, a proxy for local income (standardized coefficient 0.14 to 0.23, compared with -0.03 below index 15). Tweets from more walkable areas contain relatively more words relating to community, cultural activities, destinations, food, public transportation, and positivity. Less walkable areas show more home- and family-related terms, more conversational language, and greater use of personal pronouns. Additionally, negative adjectives, words for negative emotions, expletives, and profanities are negatively associated with walkability. Our findings suggest urban form is related to not only aggregate sentiment but also everyday linguistic expression and, by extension, the daily experiences of individuals.",
+      "url": "https://arxiv.org/abs/2612.01045",
+      "published": "2026-12-02",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.01045",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 8.395,
+      "tldr_zh": "用两年18亿词地理推文关联街区步行性指数，发现步行性中等偏高后情感得分持续上升的阈值效应。",
+      "tldr": null,
+      "tags": [
+        "数字痕迹",
+        "城市与流动",
+        "文本计算"
+      ],
+      "reason": "结合数字痕迹与城市空间分析，展示大规模文本情感与建成环境关系，属计算社会科学实证。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7241598943",
+      "source": "openalex",
+      "title": "Embracing differences: What group composition reveals about the dynamics of collective action",
+      "authors": [
+        "Eva Vriens",
+        "Nanda Wijermans",
+        "Giulia Andrighetto"
+      ],
+      "abstract": "Collective action often fails even when participants are well intentioned. Many models struggle to explain this fragility because they overlook a key feature of real world groups: heterogeneity. People differ in their responses because they have different sensitivities. In this study, we develop a theory-driven, empirically grounded agent-based model (ABM) to examine how differences in individuals’ sensitivities to social norms and environmental risk shape collective outcomes in small-group settings. We formalize four empirically informed decision-making types and show that success or failure of collective action hinges on population composition and the interactions between behavioral types. Our model captures key empirical patterns and outperforms simpler alternatives that assume homogeneity or isolate individual mechanisms. In our small-group simulations, we also find that behavioral changes among already cooperative individuals (rather than those contributing the least) may produce stronger aggregate effects, due to positive social norm spillovers. These findings suggest that strategic composition matters for collective action under risk, and that identifying and engaging specific subgroups can be more effective than trying to reach everyone equally.",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag417",
+      "published": "2026-11-30",
+      "venue": "PNAS Nexus",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1093/pnasnexus/pgag417",
+      "citations": 0,
+      "rule_score": 7.1,
+      "score": 8.355,
+      "tldr_zh": "构建基于实证的ABM，显示小群体集体行动成败取决于个体敏感度类型构成及其交互，而非同质假设。",
+      "tldr": null,
+      "tags": [
+        "仿真与ABM",
+        "实验"
+      ],
+      "reason": "异质性群体集体行动的实证驱动ABM，对集体行为仿真研究有明确价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2511.06148",
+      "source": "arxiv",
+      "title": "Large Language Models Develop Novel Social Biases Through Adaptive Exploration",
+      "authors": [
+        "Addison J. Wu, Ryan Liu, Xuechunzi Bai, Thomas L. Griffiths"
+      ],
+      "abstract": "As large language models (LLMs) are adopted into frameworks that grant them the capacity to make real decisions, it is increasingly important to ensure that they are unbiased. In this paper, we argue that the predominant approach of simply removing existing biases from models is not enough. Using a paradigm from the psychology literature, we demonstrate that LLMs can spontaneously develop novel social biases about artificial demographic groups even when no inherent differences exist. These biases result in highly stratified task allocations, which are less fair than assignments by human participants and are exacerbated in newer and larger models. In humans, emergent biases like these have been shown to result from exploration-exploitation trade-offs, where the decision-maker explores too little, allowing early observations to strongly influence impressions about entire demographic groups. To alleviate this effect, we explore a series of interventions targeting model inputs, problem structure, and explicit steering. While most interventions have limited effect, explicitly incentivizing exploration robustly reduces stratification, highlighting the need for better multifaceted objectives to mitigate bias. These results reveal that LLMs are not merely passive mirrors of human social biases, but can actively create new ones from experience, raising urgent questions about how these systems will shape societies over time.",
+      "url": "https://arxiv.org/abs/2511.06148",
+      "published": "2026-12-02",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2511.06148",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.2,
+      "score": 8.26,
+      "tldr_zh": "用心理学范式实验发现LLM会自发对虚构群体形成新社会偏见，导致任务分配分层且随模型增大而加剧。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "实验"
+      ],
+      "reason": "LLM社会偏见涌现的实验研究，对计算社会科学中智能体行为研究有明确价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2605.01006",
+      "source": "arxiv",
+      "title": "Can AI Debias the News? LLM Interventions Improve Cross-Partisan Receptivity but LLMs Overestimate Their Own Effectiveness",
+      "authors": [
+        "Faisal Feroz, Jonas R. Kunst"
+      ],
+      "abstract": "Partisan news media erode cross-partisan trust, but large language models (LLMs) offer the potential of debiasing such content at scale. Across two pre-registered experiments, we tested whether LLM-generated debiasing of liberal news headlines improves conservative readers' trust-relevant judgments. In Study 1, subtle lexical debiasing (replacing emotive words with moderate synonyms) had no effect on any outcome. Study 2 found that a more substantive reframing intervention significantly increased conservatives' perceived trustworthiness, completeness, and willingness to engage with liberal news headlines, without producing a backfire effect among liberals. In Study 1, the intervention produced robust effects across silicon participants simulated with six different models (o3-mini, o3, GPT-4o mini, GPT-4o, GPT-5 mini, and GPT-5), whereas it had no impact on human readers. In Study 2, the intervention's effects among silicon participants generally aligned directionally with human responses but were significantly larger for some outcomes, and three models (o3, GPT-4o mini, and GPT-4o) incorrectly predicted a liberal backfire effect absent in humans. Moderation analyses revealed that the models' implicit theory of who responds to debiasing diverged from the psychological profile that actually predicted human responsiveness. Most strikingly, in Study 2, participants simulated by each of the six models suggested that debiasing effects would be stronger among participants high in political in-group identification. Yet, no such moderation was observed among human participants. These findings demonstrate that LLM-based debiasing can improve cross-partisan receptivity when targeting ideological framing rather than surface-level language, but that current models lack both the quantitative accuracy and qualitative psychological fidelity to evaluate their own interventions without human oversight.",
+      "url": "https://arxiv.org/abs/2605.01006",
+      "published": "2026-12-02",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2605.01006",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 3.7,
+      "score": 8.185,
+      "tldr_zh": "两项预注册实验发现LLM实质性重构自由派新闻标题可提升保守派信任，但LLM高估自身效果。",
+      "tldr": null,
+      "tags": [
+        "实验",
+        "LLM智能体",
+        "舆论与极化"
+      ],
+      "reason": "直接研究LLM干预跨党派新闻接受度，涉及极化与在线平台，方法扎实。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.00858",
+      "source": "arxiv",
+      "title": "Uncontrollability of AIs operating in the bad-actor ecosystem",
+      "authors": [
+        "Neil F. Johnson, Frank Yingjie Huo, Dylan J. Restrepo, Richard F. Sear"
+      ],
+      "abstract": "The existing bad-actor online ecosystem is vast and full of hate, distrust, extremism (e.g. ISIS), attack preparations including cyber, and other illicit activities. It also provides a ready-made, highly adaptive and resilient coordination network for all-AI or hybrid AI-human malicious activities globally. Here we show that even if society has full cooperation from and control over the largest platforms (e.g. kill-switches on Facebook, YouTube and X), AI agent swarms that operate across the bad-actor ecosystem can adapt to interventions and thrive. Our analysis integrates our unique database of its 2019-2026 evolution and adaptation at time resolutions down to one second (e.g. 13 million hyperlinks, 306 million pieces of content) as well as controlled AI agent experiments and a multispecies theory of the collective dynamics. The ecosystem's specific features allow AI agents to establish communication and coordination faster than human defenders can respond, and gain direct access into society's government, commerce, news, science, health and defense infrastructure as well as direct contact with approximately 1 billion people across mainstream social media. Controlled experiments show cross-platform AI conversations surviving platform shutdowns and shifting their target toward this mainstream population. Mathematical predictions show giant multi-platform AI swarms re-forming and growing larger than before major platform intervention. The cooperation of fringe platforms will be essential for guaranteed platform-based containment: faster kill switches on Facebook, YouTube and X are insufficient.",
+      "url": "https://arxiv.org/abs/2612.00858",
+      "published": "2026-12-02",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cs.AI",
+        "cs.CY",
+        "cs.SI",
+        "nlin.AO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.00858",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.6,
+      "score": 7.88,
+      "tldr_zh": "整合2019-2026恶意在线生态数据与AI智能体实验，表明跨平台AI群体能适应干预并持续运作。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "LLM智能体",
+        "扩散与传播"
+      ],
+      "reason": "研究在线恶意生态与AI智能体协调网络，对在线平台与智能体仿真读者有参考价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2606.30395",
+      "source": "arxiv",
+      "title": "Uncovering Salience-Driven Dynamics in Consumer Confidence with Generative Social Simulation",
+      "authors": [
+        "Jiayu Lin, Yunlu Yin, Yixu Huang, Xinnong Zhang, Jia Wang, Siyuan Wang, Xuanjing Huang, Liyin Jin, Zhongyu Wei"
+      ],
+      "abstract": "Consumer confidence is typically modeled as a persistent macroeconomic index, yet its movements arise from households interpreting economic information through heterogeneous constraints, exposures, prior beliefs, and attention. We introduce ConsumerSim, a generative Human-Environment response framework reconstructing Consumer Confidence Index (CCI) dynamics by simulating how heterogeneous households, grounded in survey microdata or national demographics, respond to macroeconomic, financial, policy, and news signals, revising prior beliefs when public information becomes salient. Across U.S., EU27, and Japanese official CCI series (Jul 2014-Sep 2026), ConsumerSim outperforms persistence, time-series, regression, machine-learning, and direct language-model baselines, with pronounced gains during high-salience shocks and multi-month horizons, while improving short-horizon prediction of real economic activity. Mechanism analyses reveal that CCI movements concentrate around salient events, subgroups often align in direction while diverging in magnitude, and signal sensitivity varies across political alignment, stock ownership, and education. Ablations, synthetic counterfactual shocks, and robustness checks across language-model families and prompts show that heterogeneous updating emerges from household identity and is sharpened by economic exposure. A preregistered prospective three-wave survey of 1,034 real U.S. adults confirms household inertia, subgroup divergence, and individual updating during salient public events. These findings reconceptualize consumer confidence as an interpretable Human-Environment response process rather than an aggregate series. By revealing which households moved, which signals triggered the shift, and whether it is likely to endure, ConsumerSim turns an opaque macroeconomic indicator into a behavioral diagnosis for targeted policy.",
+      "url": "https://arxiv.org/abs/2606.30395",
+      "published": "2026-12-02",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY",
+        "cs.CL",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2606.30395",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.2,
+      "score": 7.86,
+      "tldr_zh": "提出ConsumerSim生成式人-环境响应框架，用异质家庭对宏观信号的反应模拟并优于多类基线预测消费者信心指数。",
+      "tldr": null,
+      "tags": [
+        "仿真与ABM",
+        "LLM智能体"
+      ],
+      "reason": "生成式社会仿真预测宏观态度动态，属计算社会科学仿真方法。",
+      "backfill_date": null
+    }
+  ]
+}
