@@ -1,20 +1,48 @@
 {
   "app": "Murmur",
   "version": 1,
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T06:46:47+08:00",
-  "count": 0,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T06:53:10+08:00",
+  "count": 1,
   "counts": {
     "sources": {
-      "arxiv": 40,
-      "openalex": 0
+      "arxiv": 0,
+      "openalex": 145
     },
-    "unique": 40,
-    "new": 23,
-    "candidates": 0,
-    "selected": 0,
-    "fresh_selected": 0,
-    "errors": 1
+    "unique": 145,
+    "new": 144,
+    "candidates": 6,
+    "selected": 1,
+    "fresh_selected": 1,
+    "errors": 0
   },
-  "papers": []
+  "papers": [
+    {
+      "id": "openalex:W7242641984",
+      "source": "openalex",
+      "title": "AI, Expertise, and the Transformation of Public Authority: From Institutional Legitimacy to Algorithmic Validation",
+      "authors": [
+        "Kire Sharlamanov"
+      ],
+      "abstract": "Artificial intelligence is transforming the social foundations through which expertise acquires public authority. Although research has examined algorithmic governance, platform power, and the societal consequences of AI, less attention has been devoted to how AI reshapes the legitimacy of expertise. This article addresses this gap by developing a mechanism-based framework of algorithmic authority. It conceptualizes algorithmic authority not as a replacement for institutional expertise, but as a socio-technical configuration in which computational systems participate in the production, evaluation, interpretation, and validation of knowledge. Drawing on theories of authority, legitimacy, and institutional trust, the framework identifies three mechanisms: the disintermediation of expertise, the externalization of epistemic judgment, and algorithmic validation. It examines how these mechanisms reshape human–AI expertise, redistribute epistemic labor, and generate dynamics of trust, automation bias, algorithmic aversion, responsibility, and contestability. The article considers citizens’ active role in using AI tools to scrutinize institutional claims, compare interpretations, and hold authorities accountable. Drawing on the concept of the Fifth Estate, it highlights AI’s potential to support distributed epistemic oversight and democratic accountability. It concludes that AI is an epistemic infrastructure reconfiguring relation among expertise, institutions, computational systems, and the public.",
+      "url": "https://doi.org/10.1177/08944393261515267",
+      "published": "2026-12-04",
+      "venue": "Social Science Computer Review",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1177/08944393261515267",
+      "citations": 0,
+      "rule_score": 4.0,
+      "score": 7.7,
+      "tldr_zh": "提出算法权威机制框架，论证AI通过去中介化等机制参与知识生产与验证，重塑专家权威的合法性基础。",
+      "tldr": null,
+      "tags": [
+        "方法论",
+        "在线平台",
+        "综述"
+      ],
+      "reason": "探讨AI如何重塑专家权威与制度合法性，属计算社会科学中算法治理与平台权力议题，具理论框架价值。",
+      "backfill_date": null
+    }
+  ]
 }
