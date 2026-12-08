@@ -1,47 +1,331 @@
 {
   "app": "Murmur",
   "version": 1,
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T06:53:10+08:00",
-  "count": 1,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T13:22:10+08:00",
+  "count": 10,
   "counts": {
     "sources": {
-      "arxiv": 0,
-      "openalex": 145
+      "arxiv": 62,
+      "openalex": 53
     },
-    "unique": 145,
-    "new": 144,
-    "candidates": 6,
-    "selected": 1,
-    "fresh_selected": 1,
+    "unique": 115,
+    "new": 112,
+    "candidates": 38,
+    "selected": 10,
+    "fresh_selected": 10,
     "errors": 0
   },
   "papers": [
     {
-      "id": "openalex:W7242641984",
-      "source": "openalex",
-      "title": "AI, Expertise, and the Transformation of Public Authority: From Institutional Legitimacy to Algorithmic Validation",
+      "id": "arxiv:2612.08941",
+      "source": "arxiv",
+      "title": "Minimizing Polarization and Disagreement in AI-Mediated Communication",
       "authors": [
-        "Kire Sharlamanov"
+        "Atsushi Miyauchi"
       ],
-      "abstract": "Artificial intelligence is transforming the social foundations through which expertise acquires public authority. Although research has examined algorithmic governance, platform power, and the societal consequences of AI, less attention has been devoted to how AI reshapes the legitimacy of expertise. This article addresses this gap by developing a mechanism-based framework of algorithmic authority. It conceptualizes algorithmic authority not as a replacement for institutional expertise, but as a socio-technical configuration in which computational systems participate in the production, evaluation, interpretation, and validation of knowledge. Drawing on theories of authority, legitimacy, and institutional trust, the framework identifies three mechanisms: the disintermediation of expertise, the externalization of epistemic judgment, and algorithmic validation. It examines how these mechanisms reshape human–AI expertise, redistribute epistemic labor, and generate dynamics of trust, automation bias, algorithmic aversion, responsibility, and contestability. The article considers citizens’ active role in using AI tools to scrutinize institutional claims, compare interpretations, and hold authorities accountable. Drawing on the concept of the Fifth Estate, it highlights AI’s potential to support distributed epistemic oversight and democratic accountability. It concludes that AI is an epistemic infrastructure reconfiguring relation among expertise, institutions, computational systems, and the public.",
-      "url": "https://doi.org/10.1177/08944393261515267",
-      "published": "2026-12-04",
-      "venue": "Social Science Computer Review",
-      "categories": [],
-      "pdf_url": null,
-      "doi": "https://doi.org/10.1177/08944393261515267",
+      "abstract": "Communication on social media is increasingly mediated by AI systems that help users compose and revise messages. Such mediation can alter users' expressed opinions, potentially amplifying polarization and disagreement. We initiate the study of algorithmic interventions to mitigate these effects. We introduce an AI-mediated Friedkin--Johnsen opinion-dynamics model with stance-preserving extremizing mediation, in which AI systems transform opinions before they are perceived by others while preserving their stances and amplifying their magnitudes. Based on this model, we formulate the AI-mediation deactivation problem: deactivate AI mediation for a limited number of users to minimize the polarization--disagreement index at equilibrium. We establish strong inapproximability for this problem, motivating practical heuristics. Although a naive greedy algorithm is a natural benchmark, it requires recomputing an equilibrium for every remaining node at each iteration, which is computationally prohibitive on large networks. To address this issue, we derive an approximate improvement score that exploits the structure of the equilibrium dynamics to estimate the objective decrease caused by deactivating each node. The scores of all nodes can be computed collectively using a single sparse adjoint linear solve. This yields the Approximate-Improvement-Screened Greedy algorithm (AIS-Greedy), which screens candidates using the score and performs exact equilibrium evaluations only within the screened set. Experiments on real-world social networks show that AIS-Greedy nearly matches naive greedy in solution quality while substantially reducing running time.",
+      "url": "https://arxiv.org/abs/2612.08941",
+      "published": "2026-12-05",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.08941v1",
+      "doi": "10.1145/3862868.3871268",
       "citations": 0,
-      "rule_score": 4.0,
-      "score": 7.7,
-      "tldr_zh": "提出算法权威机制框架，论证AI通过去中介化等机制参与知识生产与验证，重塑专家权威的合法性基础。",
+      "rule_score": 8.6,
+      "score": 8.93,
+      "tldr_zh": "构建AI中介的Friedkin-Johnsen舆论动力学模型，研究停用部分用户AI中介以最小化极化与分歧，并给出不可近似性结果。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "在线平台",
+        "方法论"
+      ],
+      "reason": "直接研究AI中介对舆论极化的影响及算法干预，属计算社会科学核心议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.09256",
+      "source": "arxiv",
+      "title": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
+      "authors": [
+        "Tabia Tanzin Prama",
+        "Julia Witte Zimmerman",
+        "Michael V. Arnold",
+        "Christopher M. Danforth",
+        "Peter Sheridan Dodds"
+      ],
+      "abstract": "Language about social groups reflects broader social and political narratives. We examine the linguistic framing of eight social groups--- Muslims, Liberals, Conservatives, Immigrants, Jews, LGBTQ+ individuals, Black Americans, and Refugees---on Twitter (X) from 2012 to 2022. Combining LLM-assisted annotation, temporal modeling, semantic projections, and thematic clustering, we investigate linguistic variation across identities and over time. We find nonlinear, event-associated patterns of group-referencing posts, with discriminatory framing more prevalent than supportive or neutral framing. All eight group-referencing corpora exhibit lower lexical happiness than general Twitter posts, with conflict-, discrimination-, and violence-related vocabulary contributing to these differences. Natural language processing reveals substantial lexical diversity across groups, including distinct political, religious, racial, and migration-related associations. Ousiometric analyses reveal shifts toward greater Power, Danger, and Aggression in political posts around 2015--2016, with four significant Liberal--Conservative differences. Baseline semantic projections associate Conservatives with Power, Liberals with Danger, Muslims with Goodness, and Refugees, Immigrants, and Black Americans with Weakness. Thematic analysis reveals strong group--topic associations (Cramer's V=0.599) and significant differences in lexical happiness across themes after controlling for group and year. Together, these findings describe how negativity, linguistic associations, and thematic framing differ across social identities in online discourse.",
+      "url": "https://arxiv.org/abs/2612.09256",
+      "published": "2026-12-05",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.09256v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 8.81,
+      "tldr_zh": "用LLM标注与时间建模分析2012-2022年推特上八类社会群体的语言框架，发现歧视性表述多于支持性且与事件相关。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "文本计算",
+        "舆论与极化"
+      ],
+      "reason": "直接研究社交媒体群体话语与极化，方法结合LLM标注和文本计算，契合计算社会科学。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.10044",
+      "source": "arxiv",
+      "title": "Feeling Heard by AI: Words, Votes, and Perceived Influence in AI-Mediated Group Deliberation",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Lei Nico Zheng"
+      ],
+      "abstract": "Large language models increasingly draft the shared positions of groups in AI-mediated deliberation, and a hope is that members come away feeling heard. Endorsement is a prominent criterion for evaluating such systems. We ask whether endorsing a group statement and believing one helped shape it are the same judgment. In the Habermas Machine experiments, groups of UK residents wrote opinions on policy questions, an AI drafted candidate group statements, and an election over members' rankings chose the winner. Across 14,331 reports about 3,330 AI-written statements, 65.0% of members reported influence. Among members reading the same statement, one standard deviation more reuse of a member's distinctive words was associated with 12.3 percentage points more perceived influence and 1.7 points more endorsement, measured as choosing the statement over one's own opinion as the best expression of one's view. A win for the member's top choice showed the reverse pattern (2.4 and 7.7 points). Members whose top choice lost but whose words were present reported influence more often than members whose top choice won without their words (18.8 points) and endorsed the statement less often (8.0 points). The association with reused words held at every level of agreement, was absent for text members never saw, and held for drafts drawn in tie-broken elections; a pivotal ballot, which members could not observe, added little. Endorsement and perceived influence are distinct judgments with different correlates, so evaluations of AI mediators should report perceived influence and whose contributions the text carries, alongside endorsement.",
+      "url": "https://arxiv.org/abs/2612.10044",
+      "published": "2026-12-06",
+      "venue": "arXiv",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.10044v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 4.4,
+      "score": 8.72,
+      "tldr_zh": "分析AI调解群体审议中3330份声明与14331份反馈，发现成员用词被采纳越多，越感到自己有影响力。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "实验",
+        "舆论与极化"
+      ],
+      "reason": "直接研究LLM介导的群体审议与感知影响，属计算社会科学核心议题且有实验数据。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.10342",
+      "source": "arxiv",
+      "title": "LLM personas reverse where human political disagreement is greatest",
+      "authors": [
+        "Guoer Liu",
+        "Naijia Liu",
+        "Henry H. Zhou"
+      ],
+      "abstract": "Large language models (LLMs) have emerged as potential low-cost substitutes for human survey respondents. Yet making LLM outputs safe and socially acceptable may conflict with faithfully representing human attitudes, including socially undesirable ones. We compare ten LLMs (1.08 million attempted runs) with 1,785 U.S. adults, varying issue sensitivity, question wording through logical negation, and demographic and political persona assignments. Among humans, liberal-conservative preference gaps nearly doubled from ordinary to socially sensitive issues (0.86 to 1.69 points on a seven-point scale). All ten LLM-assigned political personas reversed this pattern: gaps were 0.10 to 1.8 points smaller on sensitive issues. LLM responses also exhibited substantially less within-group variation than humans. Even persona-matched synthetic respondents can lead researchers to the opposite conclusion about where political disagreement is greatest.",
+      "url": "https://arxiv.org/abs/2612.10342",
+      "published": "2026-12-07",
+      "venue": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.10342v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 3.7,
+      "score": 8.685,
+      "tldr_zh": "对比十种LLM与1785名美国成人，发现LLM政治人格在敏感议题上的自由-保守分歧反而缩小，与人类模式相反。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "舆论与极化",
+        "方法论"
+      ],
+      "reason": "直接检验LLM模拟人类政治态度的效度，对计算社会科学中的LLM替代调查方法有重要警示价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.09373",
+      "source": "arxiv",
+      "title": "A Heterogeneity-Guided Multi-Centroid Gravitational Field Model for Identifying Influential Nodes in Complex Networks",
+      "authors": [
+        "Zixi Zhuang",
+        "Xujie Li",
+        "Ying Sun",
+        "Yan Gu",
+        "Haotian Li",
+        "Jiayi Huang"
+      ],
+      "abstract": "Single-source spreading influence in complex networks depends jointly on local neighborhood structure and global topological position. However, existing gravity-based centrality methods face a trade-off between interaction range and computational cost. Local truncation may overlook the long-range effects of dispersed cores, whereas extending the interaction range increases node-pair distance calculations and interaction aggregation. To address this limitation, we propose a Heterogeneity-guided Multi-centroid Gravitational Field model (H-MCGF). The model uses three-hop reachability to characterize local node mass and constructs path impedance from structural heterogeneity. It groups nodes with similar structural roles into coherent core regions and represents these regions using equivalent masses and multiple centroids. Regional fields are superposed through impedance shortest paths to capture the global effects of dispersed cores. The resulting field response is fused with local mass using a fixed weight to obtain node influence scores. Susceptible-infected-recovered (SIR) experiments on 15 empirical networks across seven transmission-rate factors show that H-MCGF outperforms nine structural baselines in overall ranking performance, with lower mean runtime than the closest-performing baseline. Ablation results support the complementary contributions of local mass and regional fields, as well as the benefits of impedance distance and multiple regional sources. The proposed method offers a practical balance between ranking accuracy and computational cost.",
+      "url": "https://arxiv.org/abs/2612.09373",
+      "published": "2026-12-06",
+      "venue": "arXiv",
+      "categories": [
+        "cs.NI",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.09373v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 7.895,
+      "tldr_zh": "提出异质性引导多质心引力场模型，结合三跳可达性与结构异质性识别复杂网络中有影响力的节点。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "扩散与传播"
+      ],
+      "reason": "复杂网络节点影响力识别方法，与网络传播研究明确相关。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.09219",
+      "source": "arxiv",
+      "title": "Social segregation: On the elegant modeling approach of Thomas Schelling",
+      "authors": [
+        "Jean-Pierre Nadal"
+      ],
+      "abstract": "The celebrated \"spatial proximity\" social segregation model of Thomas Schelling, first published in 1969 and discussed in details in a long article published in 1971, has led to a large multidisciplinary literature. In contrast, the \"bounded neighborhood\" model, introduced and discussed in the very same articles, has attracted little attention. Recently, this model has however been the subject of mathematical analysis within the framework of dynamical systems. In this paper we reconsider the bounded neighborhood model, providing new and general results. Here we exhibit the characteristics shared by any dynamical system implementing Schelling's qualitative behavioral rules. We show that the underlying mathematical structure leads to simple properties for arbitrary distributions of tolerance levels. We then consider specific choices of dynamics. We first elaborate on the population dynamics approach discussed in the above-mentioned recent works. Then, as an alternative, we take an agent-based approach, that better corresponds to Schelling's formulation. We provide numerical illustrations of the dynamics produced by the models. Keeping in mind what is gained by mathematical formalization - new and better insights, new perspectives -, we however stress how much Schelling's modeling and analysis, based on graphs without mathematical equations, is elegant and, in some respects, self-sufficient.",
+      "url": "https://arxiv.org/abs/2612.09219",
+      "published": "2026-12-05",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.09219v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 7.895,
+      "tldr_zh": "重新分析Schelling有界邻域隔离模型，给出任意容忍度分布下动力学系统的一般性质与简单结论。",
+      "tldr": null,
+      "tags": [
+        "仿真与ABM",
+        "方法论"
+      ],
+      "reason": "Schelling隔离模型是计算社会科学经典，本文提供其数学动力学分析。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.08892",
+      "source": "arxiv",
+      "title": "LCD: Identifying Influential Nodes in Complex Networks with Layered Clustering and Degree",
+      "authors": [
+        "Abdulhakeem Othman Mohammed"
+      ],
+      "abstract": "Identifying influential nodes in networks is a key challenge in understanding how information spreads. While numerous algorithms have been proposed in the literature, many struggle with either limited spreading efficiency or high computational complexity. To address this challenge, we present Layered Clustering Degree (LCD), an effective method for identifying a set of well-distributed spreaders with high spreading ability, while maintaining a computational complexity of O(V+E), making it highly suitable for large-scale networks where both efficiency and computational complexity are essential. The LCD approach operates in three main steps: (1) Layering, which organizes nodes hierarchically based on their shortest distances from a designated starting node; (2) Clustering, which groups nodes within each layer into connected substructures to capture local connectivity patterns; and (3) Degree computation and ranking, where node degrees are computed within the entire network (globally) but ranked iteratively across clusters (locally) to ensure maximum coverage and minimal overlap among selected spreaders. The significance of layered clustering in LCD method, is iteratively distributing spreaders across clusters to avoid over-representation of high-degree nodes from a single region of the network. Experimental results using the SIR model on nine real-world networks show that LCD outperforms several popular methods, including VoteRank, K-shell, VoteRank++, ClusterRank, H-Index, EnRenew, and DegreeRank, in terms of spreading rate and final affected scale.",
+      "url": "https://arxiv.org/abs/2612.08892",
+      "published": "2026-12-05",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.08892v1",
+      "doi": "10.25271/sjuoz.2025.13.2.1483",
+      "citations": 0,
+      "rule_score": 7.2,
+      "score": 7.86,
+      "tldr_zh": "提出分层聚类度LCD方法，以O(V+E)复杂度识别分布均匀且传播能力强的种子节点。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "扩散与传播"
+      ],
+      "reason": "复杂网络影响力节点识别的高效算法，直接服务信息扩散研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.10120",
+      "source": "arxiv",
+      "title": "Stable Leadership and Coups in Political Networks",
+      "authors": [
+        "Matthew O. Jackson",
+        "Shahir Safi",
+        "Konstantin Sonin"
+      ],
+      "abstract": "Power often changes hands not through elections but through a ``coup'' within a limited elite. In a military junta, parliamentary faction, or corporate board, the security of the incumbent depends on both the number of supporters and their proximity. We study structural foundations of political stability within an elite connected by a network. We identify networks that admit a coup-stable leader: one whom no majority of the elite prefers to replace. First, we provide a counter-example that identifies the sorts of cycles in networks that preclude existence of a coup-stable leader. Second, we extend the classic median voter theorem to several classes of networks that go well beyond linear trees and median networks. Third, we show that a stable leader need not be a network median: a leader with many connections, whose connections are shared with potential challengers, or who is close to a majority of the elite can be protected from being replaced. Finally, we show that networks admitting coup-stable leaders differ in robustness: in a hierarchy (a tree), a leader can often be deposed by adding a single link, while a leader in a core-periphery (split) network can withstand far more substantial changes, as long as the leader's own ties to the core are left intact. Our results shed light on survival strategies of leaders who control elite network connections.",
+      "url": "https://arxiv.org/abs/2612.10120",
+      "published": "2026-12-06",
+      "venue": "arXiv",
+      "categories": [
+        "econ.TH",
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.10120v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 7.81,
+      "tldr_zh": "研究精英网络中政变稳定的领导者存在性，给出反例并将中位选民定理推广到多类网络。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "方法论"
+      ],
+      "reason": "用网络结构分析政治稳定性，属社会网络与政治学交叉的正式建模。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.09876",
+      "source": "arxiv",
+      "title": "Finding Lorelei? A Tensor-Spectral Approach to Protest Cycles",
+      "authors": [
+        "Amir Abdul Reda",
+        "Mohamed El Guide"
+      ],
+      "abstract": "Do protest cycles exist, and if so, what do they reveal about contentious politics? In this paper, we introduce a new method for identifying protest cycles and show its value by using it to address key debates in the study of protests. Based on a tensor spectral approach, it improves on past methods by allowing the identification of cyclical structures across multi-country panels and irregular, time-varying dynamics. We apply it on weekly protest data for all African countries from 1997 to 2023 using the ACLED dataset. We find no sustained cyclical structure before the late 2000s, but detect annual (52-week) and, more prominently, biannual (104-week) cycles emerging around 2008 and receding around 2020--episodic waves consistent with regionally interconnected mobilization after the global financial crisis. The method also locates individual protests within their cycles. We show that protest contagion within cycles are carried by a few large cities, and driven mainly by aggregate protests rather than issue-specific movement families. Also, participation follows an inverted-U across the timeline of a cycle, whereas repression tracks accumulated protest activity rather than cycle position.",
+      "url": "https://arxiv.org/abs/2612.09876",
+      "published": "2026-12-06",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "econ.EM"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.09876v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.7,
+      "score": 7.785,
+      "tldr_zh": "提出张量谱方法识别抗议周期，用于1997-2023年非洲各国抗议数据，发现2008年后出现年度与双年度周期。",
       "tldr": null,
       "tags": [
         "方法论",
-        "在线平台",
-        "综述"
+        "仿真与ABM",
+        "社会网络"
       ],
-      "reason": "探讨AI如何重塑专家权威与制度合法性，属计算社会科学中算法治理与平台权力议题，具理论框架价值。",
+      "reason": "提供识别集体行动周期的新方法并做实证，属计算社会科学方法论贡献，但网络结构分析较弱。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.09065",
+      "source": "arxiv",
+      "title": "Personas Encode Attitudes, Demographics Encode Attributes: Probing Language Model Representations of Survey Respondents",
+      "authors": [
+        "Mao Li"
+      ],
+      "abstract": "Researchers ask a large language model to answer a survey as a particular person, giving it either the person's demographic attributes or a narrative persona built from the person's social media posts. Prior work finds models answer more accurately with the persona than with demographic attributes. To understand why, we ask what each makes the model represent. For 895 Ipsos survey respondents with self-reported answers and Twitter accounts, we give Gemma-3-27B their demographic attributes, a persona it wrote from their posts, or both. We train linear probes to decode these answers and attributes from its hidden states. Given the demographic attributes, the probes decode them almost perfectly, whereas the persona leaves them only partially decodable. With the demographic attributes, however, ideology and vote choice reach 0.65 and 0.62 balanced accuracy, against 0.50 by chance. With the persona, by contrast, they rise to 0.74 and 0.72. Logistic regressions on the persona's TF-IDF features reach 0.75 for both, so this information is already in the text. How well the probes decode a respondent's own answer predicts whether the model answers it correctly (AUC 0.66). The demographic attributes add no detectable gain to the persona for ideology or vote choice. The results replicate with Qwen2.5-7B and with Reddit personas. Under the persona, age and gender still reach 0.59 and 0.77, against 0.33 and 0.50 by chance, although personas mention age in only 2% of cases. A classifier on the persona text matches the probes, so the inferred age and gender are already in the persona text. This inference is a privacy risk.",
+      "url": "https://arxiv.org/abs/2612.09065",
+      "published": "2026-12-05",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.09065v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 4.9,
+      "score": 7.745,
+      "tldr_zh": "用线性探针解码LLM隐藏状态，发现人口属性几乎完全可解码，而社媒人设仅部分可解码，解释人设提示更准的原因。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "文本计算",
+        "方法论"
+      ],
+      "reason": "涉及LLM模拟调查受访者与数字痕迹表征，对计算社会科学中的LLM仿真方法有直接价值。",
       "backfill_date": null
     }
   ]
