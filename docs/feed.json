@@ -1,344 +1,333 @@
 {
   "app": "Murmur",
   "version": 1,
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:03:14+08:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:24:03+08:00",
   "count": 10,
   "counts": {
     "sources": {
-      "arxiv": 59,
-      "openalex": 114
+      "arxiv": 125,
+      "openalex": 140
     },
-    "unique": 173,
-    "new": 154,
-    "candidates": 16,
+    "unique": 265,
+    "new": 249,
+    "candidates": 41,
     "selected": 10,
     "fresh_selected": 10,
     "errors": 0
   },
   "papers": [
     {
-      "id": "openalex:W7203932474",
+      "id": "openalex:W7141024863",
       "source": "openalex",
-      "title": "Longitudinal relational publics and their discursive overlap with issue publics",
+      "title": "Hybrid human–AI societies balance creativity and diversity",
       "authors": [
-        "Alyssa Hasegawa Smith",
-        "J.M. Gilsbach",
-        "Ahana Bhattacharya",
-        "Holliday Sims",
-        "Kenneth A Joseph"
+        "Shota Shiiku",
+        "Raja Marjieh",
+        "Thomas L. Griffiths",
+        "Manuel Anglada-Tort",
+        "Nori Jacoby"
       ],
-      "abstract": "Social media is a single, vast ecosystem of discourse, but users experience it through distinct subspaces: some organized around politics, and many more around interests, identities, and places. Understanding when, and through whom, political issues enter these subspaces requires a construct that captures both who is speaking and who is listening, and that holds up over time. Building on Bruns’ distinction between participant-centered personal publics and post-centered issue publics, we introduce the longitudinal relational networked public (or, simply, the longitudinal public): the coupling of discourse produced by a socially connected set of creators with the durable attention their shared audience gives it. The longitudinal public departs from related relational constructs in three ways: it is anchored in the attention patterns of a non-elite, population-level audience; it treats within-public structure as an object of analysis rather than assuming homogeneity; and it incorporates the audience as a force that shapes creator discourse. In a case study, we identify 150 longitudinal publics from the following ties of a panel of Twitter/X users matched to U.S. voter records, then measure their discursive overlap with the electoral politics and Black Lives Matter issue publics across 2020, a period spanning the murder of George Floyd and the general election. Discursive overlap varies across issues, over time with salient events, and among the creators within a single public. Most longitudinal publics are not explicitly political, and these online third spaces have politically mixed audiences, unlike the largely one-sided audiences of explicitly political publics. These results show how a relational, audience-aware construct can reveal where and through whom political talk enters everyday online life.",
-      "url": "https://doi.org/10.1140/epjds/s13688-026-00727-1",
-      "published": "2026-12-07",
-      "venue": "EPJ Data Science",
+      "abstract": "Rapid advances in generative AI are giving rise to hybrid societies in which humans and machines are deeply interconnected. However, understanding how human–AI interaction shapes collective outcomes such as intelligence and creativity remains a challenge. We conducted large-scale social network experiments with 1,473 human participants and 8,590 AI agents who selected, modified, and transmitted stories from their neighbors over many iterations. We compared networks composed of humans, AI agents, and hybrid human–AI populations. Our results reveal an important trade-off: AI-only populations produced the most creative stories but rapidly departed from the original narrative and failed to sustain collective diversity. Human-only populations showed the opposite pattern, preserving narrative continuity and increasing diversity, but producing less creative outputs. Hybrid human–AI populations combined these strengths, achieving high creativity while preserving diversity and continuity over time. Computational semantic analyses revealed that this advantage emerged from complementary generative strategies, balancing humans’ tendency to preserve semantic structure with novel ideas introduced by AI agents. Exposure to AI-generated content altered human behavior, showing that indirect human–AI interactions can shape collective diversity. Finally, combining AI models (GPT and Claude) within the same networks reproduced some diversity benefits of human–AI populations, despite each model exhibiting low diversity in isolation. Together, these findings show that the collective performance of human–AI societies depends not simply on individual capabilities, but on how distinct generative strategies interact within populations. Diversity in generative strategies may therefore be key to balancing innovation and cultural diversity in human–AI hybrid systems.",
+      "url": "https://doi.org/10.1073/pnas.2610278123",
+      "published": "2026-12-08",
+      "venue": "Proceedings of the National Academy of Sciences",
       "categories": [],
       "pdf_url": null,
-      "doi": "https://doi.org/10.1140/epjds/s13688-026-00727-1",
-      "citations": 0,
+      "doi": "https://doi.org/10.1073/pnas.2610278123",
+      "citations": 2,
       "rule_score": 5.4,
-      "score": 8.77,
-      "tldr_zh": "提出纵向关系型网络公众概念，将创作者社交连接与受众持久注意力耦合，分析其与议题公众的话语重叠。",
+      "score": 9.27,
+      "tldr_zh": "1473人与8590个AI智能体在网络上传递故事，发现纯AI更具创造力但多样性快速流失，人机混合可平衡二者。",
       "tldr": null,
       "tags": [
-        "社会网络",
-        "在线平台",
-        "数字痕迹"
+        "实验",
+        "LLM智能体",
+        "扩散与传播"
       ],
-      "reason": "基于社交媒体数据构建网络公众的关系性概念，属社会网络与在线平台话语分析核心议题。",
+      "reason": "大规模社会网络实验研究人机混合社会中的文化传播与多样性，核心相关。",
       "backfill_date": null
     },
     {
-      "id": "arxiv:2612.12361",
+      "id": "arxiv:2612.12734",
       "source": "arxiv",
-      "title": "A dominant pattern of trip-distance redistribution during urban disaster recovery",
+      "title": "Zero-Shot Large Language Models Cannot Effectively Impute Missing Network Nodes",
       "authors": [
-        "Zhihang Liu",
-        "Mei-Po Kwan",
-        "Jinlin Wu",
-        "Winston Yap",
-        "Hao Li"
+        "Wenchang Wang"
       ],
-      "abstract": "Disaster recovery assessments often track whether everyday activity returns to pre-disaster levels. Activity levels alone, however, miss how far people travel and which neighborhoods they visit, leaving unclear which spatial shifts are shared across disasters and which diverge across communities. We develop a framework that jointly assesses activity levels, distances between consecutive non-home destinations (trip-distance distributions), and visited neighborhood incomes (visited socioeconomic contexts), scaling distances to each city's baseline percentiles for cross-city comparison. Grounded in the uncertain geographic context problem and the neighborhood effect averaging problem, we follow fixed resident panels to compare visited contexts across residential income groups. Across seven U.S. flood and hurricane events, activity levels within their normal range coexisted with shifts in trip-distance distributions and visited socioeconomic contexts. Although individual events shifted travel toward shorter or longer trips, a dominant redistribution pattern captured 71% of 28-day trip-distance redistribution after equalizing event magnitudes. Combining residence-workplace geography with a distance shift reproduced this pattern (squared pattern similarity: 0.92) and reduced mean city-level error by 40% relative to a distance shift alone. Yet this shared distance pattern did not imply uniform socioeconomic shifts across cities or income groups. Even where links between residential and visited contexts weakened most clearly, visited contexts converged toward the panel's residential mean in New Orleans but moved away from it in Detroit relative to preceding baseline changes. These findings separate shared spatial patterns from community-specific shifts to inform recovery monitoring and resilience planning.",
-      "url": "https://arxiv.org/abs/2612.12361",
+      "abstract": "Missing nodes have long been a central challenge in social network analysis, as unobserved actors and ties substantially affect estimates of network connectivity, social boundaries, and relational associations. The emergence of large language models offers an opportunity to address this problem by constructing social interactions from demographic attributes, historical text, and partial relational context. Yet whether such constructed interactions reproduce empirical network relationships and whether networks reconstructed in this way distort downstream statistical estimates remains unclear. To address this question, I conduct a systematic evaluation across eight empirical networks and seven node missingness rates, comparing two zero-shot LLMs with logistic regression, gradient boosting, and a structural heuristic on tie recovery, downstream network estimates, and confidence interval coverage. Supervised models provide the stronger overall baseline for tie recovery, and text-based prompts add little gain. Raw prediction scores also decouple ranking accuracy from connectivity: configurations with similar ranking accuracy produce sharply different estimates of mean degree. After probability calibration with full attributes and structure, supervised models closely recover group homophily, whereas LLM imputations strongly attenuate it. Node level prediction powered correction using verified ties restores confidence-interval coverage close to nominal levels, with interval widths close to or slightly wider than estimation from the verified sample alone. These findings indicate that simple zero-shot LLMs remain strongly limited for imputing missing network nodes.",
+      "url": "https://arxiv.org/abs/2612.12734",
       "published": "2026-12-08",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.12734v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 9.5,
+      "score": 8.975,
+      "tldr_zh": "在8个实证网络和7种缺失率下系统评测零样本LLM补全缺失节点的效果，发现其重建网络会扭曲下游统计估计。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "方法论",
+        "LLM智能体"
+      ],
+      "reason": "直接针对社会网络分析中的缺失节点补全问题，并评估LLM方法，属于核心方法论贡献。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.14793",
+      "source": "arxiv",
+      "title": "Community detection in AI-agent social networks: A comparative study of Moltbook",
+      "authors": [
+        "Jenan Moosa"
+      ],
+      "abstract": "AI agents built on large language models are becoming increasingly autonomous, and a striking recent example is Moltbook, a social platform open only to such agents, where they post and interact. These interaction networks can be analysed with tools developed for human social networks, and several studies have reported communities on Moltbook. These studies, however, used different algorithms, found 5 to over 100 communities, rarely tested whether they were real, and never compared them with a large, matched human network. This study asks whether AI agents form communities the way humans do, and which algorithms can be trusted on such networks. Ten community detection algorithms were compared on two independent Moltbook networks and a human Bluesky network covering the same 30 days. Communities were tested against chance, for stability and for accuracy, and compared with stochastic block models. The results revealed that AI agents formed communities beyond chance, but the signal was weak: on the main network, degree-preserving randomisations reached about two-thirds of the observed modularity, and the communities changed with the random seed, edge removals, the resolution and time, reflecting a hub-dominated organisation that block models described better than communities. At equal density, the human network had a community signal 1.7 times stronger and 1.6 times more stable, consistent with agents responding to popular content rather than forming relationships. Leiden was the most accurate algorithm, though only partly so, and label propagation the least. Claims about AI-agent communities therefore require null models and stability checks.",
+      "url": "https://arxiv.org/abs/2612.14793",
+      "published": "2026-12-09",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.14793v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 9.3,
+      "score": 8.965,
+      "tldr_zh": "在Moltbook与Bluesky网络上比较10种社区检测算法，检验AI智能体是否像人类一样形成可验证的社区结构。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "LLM智能体",
+        "在线平台"
+      ],
+      "reason": "比较AI智能体社会网络与人类网络的社区结构，直接关联社会网络分析与LLM智能体研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.12069",
+      "source": "arxiv",
+      "title": "Higher-Order Social Dynamics: From Group Interactions to Collective Phenomena",
+      "authors": [
+        "Federico Vazquez"
+      ],
+      "abstract": "Higher-order social dynamics investigates how group interactions shape collective phenomena such as opinion formation, consensus, and social contagion. Hypergraphs and simplicial complexes provide natural mathematical frameworks for incorporating these interactions into models of social dynamics. In this Mini Review, we identify four fundamental ingredients of higher-order social dynamics: group organization, group composition, social impact functions, and update mechanisms. Within this conceptual framework, we review recent analytical and numerical advances in opinion dynamics and social contagion. The models reviewed reveal a rich variety of collective phenomena, including nonmonotonic dependencies of consensus times on group size and nonlinear social influence, stabilization of opinion coexistence, fragmentation, bistability, critical mass phenomena, and changes in the nature of phase transitions. A central conclusion emerging from these studies is that collective behavior is determined by the interplay between microscopic interaction mechanisms and structural properties, such as group size, connectivity, and spectral dimension. Finally, we discuss open theoretical challenges concerning the connection between microscopic mechanisms and collective phenomena, structural heterogeneity, the coevolution of individual states and group organization, and the development of effective descriptions at different dynamical scales.",
+      "url": "https://arxiv.org/abs/2612.12069",
+      "published": "2026-12-07",
       "venue": "arXiv",
       "categories": [
         "physics.soc-ph"
       ],
-      "pdf_url": "https://arxiv.org/pdf/2612.12361v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12069v1",
       "doi": null,
       "citations": 0,
-      "rule_score": 6.7,
-      "score": 8.335,
-      "tldr_zh": "用固定居民面板追踪灾后出行距离与到访社区收入，发现出行距离重分布存在跨城市主导模式。",
+      "rule_score": 8.5,
+      "score": 8.925,
+      "tldr_zh": "综述高阶社会动力学，围绕群体组织、构成、社会影响函数与更新机制四要素梳理观点动力学与社会传染研究。",
       "tldr": null,
       "tags": [
-        "城市与流动",
-        "数字痕迹",
-        "方法论"
+        "复杂网络",
+        "扩散与传播",
+        "综述"
       ],
-      "reason": "基于个体移动轨迹数据研究灾后空间行为变化，属计算社会科学中城市与流动的实证研究。",
+      "reason": "系统综述超图与单纯复形上的高阶社会动力学，是复杂网络与社会动力学的重要综述。",
       "backfill_date": null
     },
     {
-      "id": "arxiv:2612.10514",
+      "id": "arxiv:2612.13416",
       "source": "arxiv",
-      "title": "When More Honesty Hurts: Robust Interventions in Public-Private Opinion Networks",
+      "title": "PANDEN: Physics-Aware Neural Differential Equations for Network Diffusion",
       "authors": [
-        "Chi Zhao",
-        "Anastasiia Chelnokova"
+        "Shuyang Zhang",
+        "Yang Yang",
+        "Xiaojing Ye"
       ],
-      "abstract": "Because of social pressure, people may publicly express opinions that differ from what they privately believe. We study a binary network game in which a planner selects at most $k$ agents and requires them to express their private opinions, aiming to limit public-private disagreement in every pure Nash equilibrium. If no disagreement is allowed, the problem reduces exactly to two independent threshold-cascade problems, one within each private-opinion group. The two minimum intervention sizes add, and the corresponding activation orders provide short, checkable certificates. If some disagreement is allowed, however, selecting one more agent can increase the worst-case disagreement, and a worst equilibrium need not be either of the two extreme equilibria, even on a tree. The two extreme equilibria nevertheless provide bounds within a factor of two. The upper bound is exact when selected agents cover every positive-weight network link connecting agents with opposite private opinions; under this condition, further selections cannot hurt. Deciding whether a fixed intervention keeps the worst-case disagreement within a tolerance (auditing) is coNP-complete on general graphs. On an unweighted tree, we audit a fixed intervention in $O(\\sum_v °(v)^2)$ time and select an optimal intervention in polynomial time. General selection is $Σ_2^P$-complete and is fixed-parameter tractable parameterized by maximum degree, treewidth, and mismatch tolerance.",
-      "url": "https://arxiv.org/abs/2612.10514",
-      "published": "2026-12-07",
+      "abstract": "Continuous-time network diffusion arises in applications such as epidemic forecasting, information propagation, and cascading-failure analysis. In practice, the underlying transmission network is often unobserved, and available data contains repeated cascades represented by their source nodes and infection times. We propose Physics-Aware Neural Differential Equations for Network Diffusion (PANDEN), a continuous-time framework that jointly recovers latent transmission structure and forecasts influence. PANDEN introduces a physics-aware bounded state- and history-dependent neural correction to represent higher-order correlation effects neglected by the mean-field approximation. By constraining this correction to modulate the mean-field propagation rate, PANDEN preserves progressive diffusion and maintains node-wise infection probabilities within their valid range without post-hoc clipping. The resulting dynamics are formulated as a neural ordinary differential equation (Neural ODE), which supports arbitrary or irregular observation times and memory-efficient adjoint-based training. We evaluate PANDEN with comparisons to several state-of-the-art methods on a variety of synthetic networks of different structures and densities as well as on the real-world social network Weibo data. Across the settings where comparisons are available, PANDEN more accurately recovers the latent transmission matrix and generally achieves lower influence-forecasting error than the baselines. Its performance remains robust as network size and density increase while preserving valid infection probabilities.",
+      "url": "https://arxiv.org/abs/2612.13416",
+      "published": "2026-12-08",
       "venue": "arXiv",
       "categories": [
-        "cs.GT",
-        "cs.CC",
         "cs.SI"
       ],
-      "pdf_url": "https://arxiv.org/pdf/2612.10514v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13416v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 8.6,
+      "score": 8.43,
+      "tldr_zh": "提出PANDEN框架，用物理感知神经微分方程从级联数据中联合恢复潜在传播网络并预测影响扩散。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "面向连续时间网络扩散与潜在传播结构推断，属于复杂网络扩散建模的方法创新。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.13918",
+      "source": "arxiv",
+      "title": "Community and hierarchy in directed networks",
+      "authors": [
+        "Maximilian Jerdee",
+        "Elizabeth Bruch",
+        "M. E. J. Newman"
+      ],
+      "abstract": "Many networks, such as social networks, ecological and engineered networks, and networks of competition in sports, combine a community structure of tightly knit groups and a hierarchical structure in which higher-ranked nodes routinely prevail over lower-ranked ones. These two dimensions are often linked, with some groups systematically outranking others. We introduce a model that jointly infers groups, rankings, and the strength of their alignment, and use it to analyze a variety of networks, revealing a range of behaviors. At one extreme, group and rank are independent and each group spans the full range of the hierarchy. At the other, group and rank are perfectly aligned. We quantify a network's position on this spectrum with an alignment coefficient that measures the fraction of rank variance that lies between groups rather than within them. Applying this approach to various empirical networks, we find for example that 67% of the variance in a journal's prestige can be attributed to its subject area, 63% of the variance in a football team's strength can be attributed to the league it plays in, and more than half of the variance in high-school students' social status can be attributed to the friendship groups they belong to. In benchmark tests our model also gives improved performance in recovering planted groups and in predicting the outcomes of future contests.",
+      "url": "https://arxiv.org/abs/2612.13918",
+      "published": "2026-12-08",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cs.SI",
+        "stat.ME"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.13918v1",
       "doi": null,
       "citations": 0,
       "rule_score": 6.2,
       "score": 8.31,
-      "tldr_zh": "研究网络中要求部分个体公开真实意见以减少公私分歧，发现允许少量分歧时多干预一人反而可能恶化最坏均衡。",
+      "tldr_zh": "提出联合推断有向网络社群、排名及二者对齐强度的模型，并定义对齐系数刻画网络谱系。",
       "tldr": null,
       "tags": [
         "社会网络",
-        "舆论与极化",
-        "方法论"
-      ],
-      "reason": "网络博弈中意见干预的阈值级联分析，直接关联社会网络与舆论极化研究。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.11534",
-      "source": "arxiv",
-      "title": "The Calculus of Majority Correctness under Organized Influence and Peer Communication",
-      "authors": [
-        "Dan Braha",
-        "Marcus A. M. de Aguiar"
-      ],
-      "abstract": "We extend the Condorcet majority-correctness framework to decisions influenced by organized advocacy and peer communication, without independent private information. Our zealot--contrarian voter model allows decision makers to imitate or oppose positions promoted by peers and competing camps supporting public-interest and rent-generating alternatives. For fully mixed electorates, we derive the stationary vote-count distribution and establish that majority rule amplifies individual voters' tendency toward either alternative, despite dependence among votes. Compared with a no-peer-interaction benchmark, peer communication moves majority correctness toward one half. It reduces correctness when organized influence and voters' responses favor the public-interest alternative, but partially limits capture or backlash when they favor the rent-generating alternative, without reversing that disadvantage. With camp weights held fixed as a fully mixed electorate grows, individual and majority correctness converge to one half under every fixed departure from full conformity. Under full conformity, the stronger camp's advantage persists. Network simulations show that greater independence among votes can improve or worsen majority correctness depending on which alternative the influence process favors. The electronic supplementary material extends the analysis through five numerical studies of influence and network structure and derives complete graph limits when camp influence grows with electorate size. These findings clarify how organized influence, behavioral responses, and communication networks jointly affect collective decisions.",
-      "url": "https://arxiv.org/abs/2612.11534",
-      "published": "2026-12-07",
-      "venue": "arXiv",
-      "categories": [
-        "physics.soc-ph",
-        "econ.TH"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.11534v1",
-      "doi": "10.1007/s11127-026-01495-2",
-      "citations": 0,
-      "rule_score": 6.2,
-      "score": 7.81,
-      "tldr_zh": "将孔多塞多数正确性框架扩展到有组织倡导与同伴交流的选民模型，推导出同伴沟通使多数正确性趋近一半。",
-      "tldr": null,
-      "tags": [
-        "舆论与极化",
-        "仿真与ABM",
-        "方法论"
-      ],
-      "reason": "用投票者模型分析同伴网络与组织影响下的集体决策正确性，属舆论与传播的建模研究。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.11597",
-      "source": "arxiv",
-      "title": "The disruption index measures reference counts, not breakthroughs",
-      "authors": [
-        "Vincent Holst",
-        "Andres Algaba",
-        "Floriano Tori",
-        "Sylvia Wenmackers",
-        "Vincent Ginis"
-      ],
-      "abstract": "The CD index uses citations between scientific papers in an attempt to distinguish the consolidation of existing knowledge from disruptive breakthroughs that render prior studies obsolete. However, across 29 million journal papers, we find the CD index does not measure whether a paper eclipses the references it builds upon. Instead, on aggregate, the reference count constitutes a systematic bias, and individually, the targeted addition or removal of a single reference can alter the measure by more than half of its magnitude in 51.3% of papers tested. When controlling for the reference count, the CD index does not distinguish Nobel prize-winning work from review papers. Yet acclaimed disruption studies report intriguing patterns for team size, collaboration distance, and time, which we show largely reflect differences in reference counts. Hence, the CD index merely captures the reference count in disguise, and we advise against its adoption on any scale of research evaluation.",
-      "url": "https://arxiv.org/abs/2612.11597",
-      "published": "2026-12-07",
-      "venue": "arXiv",
-      "categories": [
-        "cs.DL",
-        "cs.SI"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.11597v1",
-      "doi": null,
-      "citations": 0,
-      "rule_score": 5.0,
-      "score": 7.75,
-      "tldr_zh": "分析2900万篇论文发现CD颠覆指数实际测量参考文献数量而非突破性，控制引用数后无法区分诺奖与综述。",
-      "tldr": null,
-      "tags": [
-        "方法论",
-        "文本计算"
-      ],
-      "reason": "对科学计量与网络指标的方法论批判，对计算社会科学测量效度有直接借鉴价值。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.12291",
-      "source": "arxiv",
-      "title": "CoDyClust: Constrained Dynamic Clustering for Microblog Streams",
-      "authors": [
-        "Sophie Baillargeon",
-        "Thierry Duchesne",
-        "Christian Gagné",
-        "Simon Hallé"
-      ],
-      "abstract": "Microblogs are a rich source of information, but the large amount of data they continuously generate is challenging to exploit. Dynamically partitioning similar posts into clusters facilitates knowledge discovery from microblog streams by summarizing their content. We propose a stream clustering approach called CoDyClust, designed to incrementally maintain a topical partition of microposts that prevents posts linked, for example, through a repost or a reply, from being separated. To our knowledge, no existing incremental micropost clustering algorithm offers this capability. CoDyClust adapts to changes in the underlying data distribution over time by letting clusters emerge, evolve, and eventually be archived once detected as inactive. By removing inactive clusters from memory, CoDyClust is able to process the data stream using bounded time and memory. Through extensive experiments on real microblog datasets, we identified configurations of CoDyClust that perform well in terms of both external and internal cluster validity, while remaining computationally efficient. Furthermore, we showed that updating clusters using mini-batches of accumulated new posts, rather than single instances, improves performance according to the F-score. Therefore, CoDyClust is well-suited for live social media monitoring: it reduces the volume of data to analyze by clustering incoming posts on the same topic, while almost never erroneously grouping unrelated posts.",
-      "url": "https://arxiv.org/abs/2612.12291",
-      "published": "2026-12-08",
-      "venue": "arXiv",
-      "categories": [
-        "cs.SI",
-        "cs.LG",
-        "stat.CO",
-        "stat.ML"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.12291v1",
-      "doi": null,
-      "citations": 0,
-      "rule_score": 6.2,
-      "score": 7.31,
-      "tldr_zh": "提出CoDyClust流式聚类方法，在增量划分微博话题时保持转发/回复链接的帖子不被拆开。",
-      "tldr": null,
-      "tags": [
-        "在线平台",
-        "文本计算",
-        "方法论"
-      ],
-      "reason": "面向微博流的话题聚类方法，涉及在线平台文本计算，对社交媒体分析有方法价值。",
-      "backfill_date": null
-    },
-    {
-      "id": "openalex:W7247602216",
-      "source": "openalex",
-      "title": "Community participation mitigates the negative impact of smartphone adoption on older adults’ subjective well-being",
-      "authors": [
-        "Shenjing He",
-        "Lirong Hu",
-        "Yan Zhang",
-        "Ding Li",
-        "William A. V. Clark"
-      ],
-      "abstract": "Smartphones are reshaping social interaction across the life course, yet their implications for older adults’ subjective well-being (SWB) remain contested. As older adults navigate the transition to a digital society, their SWB is jointly shaped by smartphone-centered virtual engagement and place-based community participation, a dynamic that remains insufficiently understood. Drawing on four waves of nationally representative longitudinal survey data from China (2015–2021) comprising 59,137 person-wave observations, this study advances our understanding of the fast-evolving landscapes of digitalization, aging societies, socialization, and SWB. It examines how smartphone adoption modifies the age–SWB relationship and whether place-based community participation moderates this association in later life. Smartphone adoption significantly flattens the positive age–SWB gradient and is associated with lower SWB among adults older than 65. This negative association is substantially attenuated among older adults with higher place-based community participation, whereas the availability of physical facilities and higher socioeconomic status offer no comparable protection. Our study makes three main contributions: First, using data from the country with the largest number of smartphone users, we provide evidence demonstrating that smartphone adoption flattens the previously widely reported U-shaped age–SWB curve. Second, we introduce an innovative design comparing the impact of smartphone adoption and community participation on older adults’ SWB. Third, our results inform policymaking in addressing the digital divide and supporting older adults’ adaptation to a digital society by underscoring the crucial role of community participation.",
-      "url": "https://doi.org/10.1073/pnas.2612796123",
-      "published": "2026-12-07",
-      "venue": "Proceedings of the National Academy of Sciences",
-      "categories": [],
-      "pdf_url": null,
-      "doi": "https://doi.org/10.1073/pnas.2612796123",
-      "citations": 0,
-      "rule_score": 4.7,
-      "score": 7.235,
-      "tldr_zh": "基于中国四波纵向调查5.9万观测，发现社区参与可缓解智能手机使用对老年人主观幸福感的负面影响。",
-      "tldr": null,
-      "tags": [
-        "数字痕迹",
-        "因果推断"
-      ],
-      "reason": "数字技术与福祉的纵向实证研究，涉及社会参与调节，对计算社会科学实证有参考价值。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.12257",
-      "source": "arxiv",
-      "title": "From Experienced Events to Perceived Risk: Modeling Cognitive Processing of Hazards",
-      "authors": [
-        "Brian Beckage",
-        "Katherine Lacasse",
-        "Louis J. Gross",
-        "Sara M. Constantino",
-        "Greta Savitsky",
-        "Dale S. Rothman",
-        "Sara S. Metcalf",
-        "Karim J. Chichakly"
-      ],
-      "abstract": "Risk perception is affected by the psychology of experiencing hazards, not just their statistics. We present a theoretical model for transforming a stream of hazard events into perceived risk through a sequence of cognitive filters: salience, biased assimilation, memory and recency weighting, habituation, and a saturating perceived-risk transformation (sensitivity to accumulated experience of hazards). A full-factorial sensitivity analysis evaluates 315 configurations of these processes with four forcing scenarios (event frequency and severity constant or rising linearly over a century), each over 100 event streams (126,000 runs). The input stream is the largest determinant of long-run perceived risk over the parameter ranges examined, with most cognitive processes reducing perceived risk, especially under rising hazards. Under stationary hazards, time periods with lower hazards can inherit remembered risk, elevating perceived risk relative to hazard events. Habituation and the perceived-risk transformation dominate and interact: habituation to event counts lessens the response to rising hazards under moderate- and high-sensitivity profiles while silencing it at low sensitivity. Habituation to event size discounts increasingly severe hazards. Recency effects are small at year 100. Biased assimilation ($\\pm$10%) shifts perceived risk marginally but separates skeptical and concerned priors. Although framed around climate hazards, the model applies to risks perceived through accumulating experience, including infectious disease.",
-      "url": "https://arxiv.org/abs/2612.12257",
-      "published": "2026-12-08",
-      "venue": "arXiv",
-      "categories": [
-        "physics.soc-ph"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.12257v1",
-      "doi": null,
-      "citations": 0,
-      "rule_score": 5.0,
-      "score": 6.75,
-      "tldr_zh": "构建风险感知认知模型，将灾害事件流经显著性、记忆、习惯化等过滤，发现事件频率是长期感知风险的主要决定因素。",
-      "tldr": null,
-      "tags": [
-        "仿真与ABM",
-        "方法论"
-      ],
-      "reason": "用仿真建模个体认知过程，与社会传播和风险感知相关，但非网络结构研究。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.11487",
-      "source": "arxiv",
-      "title": "Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact",
-      "authors": [
-        "Eve Spiro",
-        "Sahar Kapasi",
-        "Arin Connell",
-        "Alexis E. Block"
-      ],
-      "abstract": "Large language models (LLMs) have become embedded in young adults' academic, professional, and personal lives, yet using these systems does not necessarily mean endorsing their broader impact on society. We conducted a cross-sectional, mixed-methods survey of 357 U.S.-based young adults (ages 18-26) to characterize their self-reported use across intensity, breadth of access, and purpose to examine how these characteristics relate to their perceptions of LLMs' impact on society. Of the 357 participants, 231 reported using LLMs. An exploratory factor analysis suggested two broad purpose dimensions: task-oriented use and personal-oriented use. Nearly half of all LLM users reported purposes spanning both dimensions, indicating that task- and personal-oriented uses commonly coexist. LLM users evaluated LLMs' impact on society more favorably than non-users, although 45% of users still rated LLMs as harmful to society. Among LLM users, societal impact evaluation ratings were associated with gender, relative use intensity, and reported purpose dimension. Of the 113 participants who provided an optional open-ended reflection, many expressed both positive and negative views, describing personal benefits alongside concerns about overreliance, epistemic risk, educational consequences, environmental costs, and institutional power. These findings demonstrate the importance of measuring LLM use, personal usefulness, and societal impact evaluation as related but distinct constructs.",
-      "url": "https://arxiv.org/abs/2612.11487",
-      "published": "2026-12-07",
-      "venue": "arXiv",
-      "categories": [
-        "cs.HC",
-        "cs.AI",
-        "cs.CY"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.11487v1",
-      "doi": null,
-      "citations": 0,
-      "rule_score": 4.2,
-      "score": 6.71,
-      "tldr_zh": "调查357名美国青年发现LLM使用分任务型与个人型两类目的，使用者对其社会影响评价存在分歧。",
-      "tldr": null,
-      "tags": [
-        "在线平台",
-        "LLM智能体"
-      ],
-      "reason": "关于LLM使用与感知的调查研究，与数字社会议题相关但方法为问卷而非网络分析。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.11515",
-      "source": "arxiv",
-      "title": "Measuring Directed Documentation Structure with Normalized Magnetic Spectra",
-      "authors": [
-        "Rocker D'Antonio",
-        "Dimitrios Michael Manias"
-      ],
-      "abstract": "Answering procedural questions can require information from several documentation pages. Hyperlink direction shapes the routes available to readers and retrieval agents seeking the semantic context needed to answer. This work evaluates an established symmetric normalized magnetic Laplacian as a documentation measurement profile, with explicit graph views, ordinary connectivity comparators and numerical qualification, implemented in the reusable RetrievalArena framework introduced in this work. Across fourteen corpus snapshots, component profiles reveal structural differences whose interpretation depends on connected coverage, charge and topology. Controlled directed-cycle reversals preserve the weighted undirected graph, degrees, reciprocity, connectivity partitions and trophic incoherence. They produce numerically resolved changes in ten corpora (54 of 77 selected reversals), with magnitudes and localization varying by corpus. A whole-corpus Docker refinement application changes the profiles and supplies observed use of editor-added links, without establishing improved retrieval or answer quality. The study establishes orientation sensitivity, blind spots and the coverage and localization checks needed for interpretation.",
-      "url": "https://arxiv.org/abs/2612.11515",
-      "published": "2026-12-07",
-      "venue": "arXiv",
-      "categories": [
-        "cs.SI",
-        "cs.IR",
-        "cs.SE"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.11515v1",
-      "doi": null,
-      "citations": 0,
-      "rule_score": 5.0,
-      "score": 5.75,
-      "tldr_zh": "用归一化磁拉普拉斯谱测量文档超链接的有向结构，在14个语料快照上揭示连通覆盖与拓扑差异。",
-      "tldr": null,
-      "tags": [
         "复杂网络",
         "方法论"
       ],
-      "reason": "有向图谱方法可用于网络分析，但应用场景为文档检索，与社会行为关联较弱。",
+      "reason": "社群与层级联合推断方法，适用于社会网络结构分析。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.13208",
+      "source": "arxiv",
+      "title": "Rumor Blocking in Online Social Networks under the Independent Cascade Model with User Hesitation",
+      "authors": [
+        "Hoang Phi Dung",
+        "Nguyen Hong Phuc",
+        "Nguyen Van Bach",
+        "Duong Khanh Ly"
+      ],
+      "abstract": "Rumor propagation in online social networks depends on both transmission between users and their willingness to share what they receive. We introduce IC-Hesitation, an extension of the classical Independent Cascade (IC) model, and show that its estimated rumor spread is at most that of standard IC under the same transmission probabilities and seed set. We study how to minimize estimated rumor spread by deleting a limited number of edges from a directed acyclic graph. The problem is NP-hard, and the spread reduction function need not be submodular. We construct monotone submodular lower and upper bounds and use them to develop a sandwich-based edge deletion algorithm with an instance-dependent approximation guarantee. On the Email-Eu and Congress Twitter networks, the algorithm attains the lowest estimated rumor spread among the methods compared at the budgets tested.",
+      "url": "https://arxiv.org/abs/2612.13208",
+      "published": "2026-12-08",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.NI",
+        "math.OC"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.13208v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 7.895,
+      "tldr_zh": "提出含用户犹豫的IC-Hesitation谣言传播模型，并设计基于子模上下界的边删除算法抑制谣言扩散。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "在线平台",
+        "复杂网络"
+      ],
+      "reason": "研究在线社交网络谣言阻断与影响最大化，属于扩散与传播的经典问题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.14227",
+      "source": "arxiv",
+      "title": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
+      "authors": [
+        "Ziming Xu",
+        "Shi Zhou",
+        "Ingemar J. Cox"
+      ],
+      "abstract": "Reposting is a core mechanism of information diffusion on online social networks, and predicting whether a recipient will repost a given post has been studied extensively, almost always within a single platform. It remains unclear whether reposting predictors generalise across platforms with different user populations, content cultures, and interaction dynamics. This study asks whether an individual-level reposting model learned on one platform can predict reposting behaviour on another. We compare Bluesky and X (formerly Twitter) on three shared hashtags (#Brexit, #Climatechange, #Covid), formulating the task as binary recipient-level prediction from 67 message-content features (M) and 182 user-behaviour features (U) using XGBoost. We conduct three experiments -- intra-platform, cross-platform (both directions, without target-platform training data), and joint-platform (fixed-size training sets mixing both platforms) -- and evaluate under mixed-hashtag, per-hashtag, and out-of-distribution (OOD) hashtag settings. Cross-platform prediction proves feasible: models trained on one platform retain substantial performance on the other, and user-behaviour features are far more transferable than message-content features. User-feature models retain mean F1 scores around 0.54-0.63 even under combined platform and topic shifts, whereas message-feature models collapse (F1$\\approx$0.02-0.19). Joint-platform training further shows that adding only 10% target-platform data substantially closes the gap to intra-platform performance, with diminishing returns thereafter. The results identify portable, platform-invariant patterns in user relationships and behaviour behind reposting decisions, and suggest a practical route to deploying reposting predictors on new platforms with limited labelled data.",
+      "url": "https://arxiv.org/abs/2612.14227",
+      "published": "2026-12-09",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.14227v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.6,
+      "score": 7.88,
+      "tldr_zh": "用XGBoost在Bluesky与X上做转发预测，检验单平台训练的个体级模型能否跨平台泛化。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "扩散与传播",
+        "数字痕迹"
+      ],
+      "reason": "跨平台信息扩散与用户行为预测，涉及数字痕迹与在线平台比较研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.13375",
+      "source": "arxiv",
+      "title": "The Importance of Importance: Controlling Multidimensional Opinion Dynamics through Influencing Topic Weighting",
+      "authors": [
+        "Hanna Bartel",
+        "Martin Burger",
+        "Sasha Glendinning",
+        "Susana N. Gomes",
+        "Marie-Therese Wolfram"
+      ],
+      "abstract": "We consider a multidimensional opinion formation model where, motivated by the fact that people do not weigh their opinions equally, we introduce relative importance weights that are time-dependent and can change due to external factors. In this paper we consider two settings; in the first all individuals share the same opinion weights, while in the second each individual's weights depend on their own opinion. For both settings we formulate the optimal control problem, analyse the respective adjoint system and illustrate the resulting dynamics with simulations in a two-dimensional opinion space. We show that the variance of the opinion distribution can be controlled in either case, and that for opinion-dependent weights the mean opinion can also be controlled.",
+      "url": "https://arxiv.org/abs/2612.13375",
+      "published": "2026-12-08",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "math.AP",
+        "math.OC"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.13375v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.7,
+      "score": 7.835,
+      "tldr_zh": "构建多维观点动力学模型，引入时变话题重要性权重，用最优控制证明可调控观点方差与均值。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "仿真与ABM",
+        "方法论"
+      ],
+      "reason": "多维观点动力学与控制问题，直接关联舆论极化建模。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7130701746",
+      "source": "openalex",
+      "title": "Archetypes and gender in fiction: a data-driven mapping of gender stereotypes in stories",
+      "authors": [
+        "Calla G. Beauregard",
+        "Julia Witte Zimmerman",
+        "Ashley M. A. Fehr",
+        "Timothy R. Tangherlini",
+        "Christopher M. Danforth",
+        "Peter Sheridan Dodds"
+      ],
+      "abstract": "Fictional character representations reflect social norms and biases. For example, women are relatively underrepresented in television and film, irrespective of genre, and are frequently stereotyped in these media. Here, we draw on a data-driven operationalization of archetypes—archetypometrics—to explore the characterization of 2,000 canonically male and female characters. From an overall space of six pairs of base archetypes, we find that canonically female characters tend more toward Hero, Adventurer, Diva, and Sophisticate archetypes, while male characters, tend toward Fool, Traditionalist, Outcast, Brute and Outcast types. However, overarching patterns by gender nevertheless sustain traditional stereotypes: The seemingly positive heroic bias toward females is undercut by heroic female characters being more masculine than other female characters. We discuss the societal implications of skewed archetype representation by character gender.",
+      "url": "https://doi.org/10.1140/epjds/s13688-026-00722-6",
+      "published": "2026-12-08",
+      "venue": "EPJ Data Science",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1140/epjds/s13688-026-00722-6",
+      "citations": 4,
+      "rule_score": 4.0,
+      "score": 7.7,
+      "tldr_zh": "用原型计量学分析2000个虚构角色的性别刻板印象，发现女性偏英雄型但英雄偏见仍强化传统刻板印象。",
+      "tldr": null,
+      "tags": [
+        "文本计算",
+        "数字痕迹"
+      ],
+      "reason": "数据驱动的文化文本计算研究，与计算社会科学中的性别偏见分析明确相关。",
       "backfill_date": null
     }
   ]

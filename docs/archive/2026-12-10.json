@@ -1,0 +1,334 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:24:03+08:00",
+  "count": 10,
+  "counts": {
+    "sources": {
+      "arxiv": 125,
+      "openalex": 140
+    },
+    "unique": 265,
+    "new": 249,
+    "candidates": 41,
+    "selected": 10,
+    "fresh_selected": 10,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "openalex:W7141024863",
+      "source": "openalex",
+      "title": "Hybrid human–AI societies balance creativity and diversity",
+      "authors": [
+        "Shota Shiiku",
+        "Raja Marjieh",
+        "Thomas L. Griffiths",
+        "Manuel Anglada-Tort",
+        "Nori Jacoby"
+      ],
+      "abstract": "Rapid advances in generative AI are giving rise to hybrid societies in which humans and machines are deeply interconnected. However, understanding how human–AI interaction shapes collective outcomes such as intelligence and creativity remains a challenge. We conducted large-scale social network experiments with 1,473 human participants and 8,590 AI agents who selected, modified, and transmitted stories from their neighbors over many iterations. We compared networks composed of humans, AI agents, and hybrid human–AI populations. Our results reveal an important trade-off: AI-only populations produced the most creative stories but rapidly departed from the original narrative and failed to sustain collective diversity. Human-only populations showed the opposite pattern, preserving narrative continuity and increasing diversity, but producing less creative outputs. Hybrid human–AI populations combined these strengths, achieving high creativity while preserving diversity and continuity over time. Computational semantic analyses revealed that this advantage emerged from complementary generative strategies, balancing humans’ tendency to preserve semantic structure with novel ideas introduced by AI agents. Exposure to AI-generated content altered human behavior, showing that indirect human–AI interactions can shape collective diversity. Finally, combining AI models (GPT and Claude) within the same networks reproduced some diversity benefits of human–AI populations, despite each model exhibiting low diversity in isolation. Together, these findings show that the collective performance of human–AI societies depends not simply on individual capabilities, but on how distinct generative strategies interact within populations. Diversity in generative strategies may therefore be key to balancing innovation and cultural diversity in human–AI hybrid systems.",
+      "url": "https://doi.org/10.1073/pnas.2610278123",
+      "published": "2026-12-08",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1073/pnas.2610278123",
+      "citations": 2,
+      "rule_score": 5.4,
+      "score": 9.27,
+      "tldr_zh": "1473人与8590个AI智能体在网络上传递故事，发现纯AI更具创造力但多样性快速流失，人机混合可平衡二者。",
+      "tldr": null,
+      "tags": [
+        "实验",
+        "LLM智能体",
+        "扩散与传播"
+      ],
+      "reason": "大规模社会网络实验研究人机混合社会中的文化传播与多样性，核心相关。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.12734",
+      "source": "arxiv",
+      "title": "Zero-Shot Large Language Models Cannot Effectively Impute Missing Network Nodes",
+      "authors": [
+        "Wenchang Wang"
+      ],
+      "abstract": "Missing nodes have long been a central challenge in social network analysis, as unobserved actors and ties substantially affect estimates of network connectivity, social boundaries, and relational associations. The emergence of large language models offers an opportunity to address this problem by constructing social interactions from demographic attributes, historical text, and partial relational context. Yet whether such constructed interactions reproduce empirical network relationships and whether networks reconstructed in this way distort downstream statistical estimates remains unclear. To address this question, I conduct a systematic evaluation across eight empirical networks and seven node missingness rates, comparing two zero-shot LLMs with logistic regression, gradient boosting, and a structural heuristic on tie recovery, downstream network estimates, and confidence interval coverage. Supervised models provide the stronger overall baseline for tie recovery, and text-based prompts add little gain. Raw prediction scores also decouple ranking accuracy from connectivity: configurations with similar ranking accuracy produce sharply different estimates of mean degree. After probability calibration with full attributes and structure, supervised models closely recover group homophily, whereas LLM imputations strongly attenuate it. Node level prediction powered correction using verified ties restores confidence-interval coverage close to nominal levels, with interval widths close to or slightly wider than estimation from the verified sample alone. These findings indicate that simple zero-shot LLMs remain strongly limited for imputing missing network nodes.",
+      "url": "https://arxiv.org/abs/2612.12734",
+      "published": "2026-12-08",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.12734v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 9.5,
+      "score": 8.975,
+      "tldr_zh": "在8个实证网络和7种缺失率下系统评测零样本LLM补全缺失节点的效果，发现其重建网络会扭曲下游统计估计。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "方法论",
+        "LLM智能体"
+      ],
+      "reason": "直接针对社会网络分析中的缺失节点补全问题，并评估LLM方法，属于核心方法论贡献。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.14793",
+      "source": "arxiv",
+      "title": "Community detection in AI-agent social networks: A comparative study of Moltbook",
+      "authors": [
+        "Jenan Moosa"
+      ],
+      "abstract": "AI agents built on large language models are becoming increasingly autonomous, and a striking recent example is Moltbook, a social platform open only to such agents, where they post and interact. These interaction networks can be analysed with tools developed for human social networks, and several studies have reported communities on Moltbook. These studies, however, used different algorithms, found 5 to over 100 communities, rarely tested whether they were real, and never compared them with a large, matched human network. This study asks whether AI agents form communities the way humans do, and which algorithms can be trusted on such networks. Ten community detection algorithms were compared on two independent Moltbook networks and a human Bluesky network covering the same 30 days. Communities were tested against chance, for stability and for accuracy, and compared with stochastic block models. The results revealed that AI agents formed communities beyond chance, but the signal was weak: on the main network, degree-preserving randomisations reached about two-thirds of the observed modularity, and the communities changed with the random seed, edge removals, the resolution and time, reflecting a hub-dominated organisation that block models described better than communities. At equal density, the human network had a community signal 1.7 times stronger and 1.6 times more stable, consistent with agents responding to popular content rather than forming relationships. Leiden was the most accurate algorithm, though only partly so, and label propagation the least. Claims about AI-agent communities therefore require null models and stability checks.",
+      "url": "https://arxiv.org/abs/2612.14793",
+      "published": "2026-12-09",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.14793v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 9.3,
+      "score": 8.965,
+      "tldr_zh": "在Moltbook与Bluesky网络上比较10种社区检测算法，检验AI智能体是否像人类一样形成可验证的社区结构。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "LLM智能体",
+        "在线平台"
+      ],
+      "reason": "比较AI智能体社会网络与人类网络的社区结构，直接关联社会网络分析与LLM智能体研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.12069",
+      "source": "arxiv",
+      "title": "Higher-Order Social Dynamics: From Group Interactions to Collective Phenomena",
+      "authors": [
+        "Federico Vazquez"
+      ],
+      "abstract": "Higher-order social dynamics investigates how group interactions shape collective phenomena such as opinion formation, consensus, and social contagion. Hypergraphs and simplicial complexes provide natural mathematical frameworks for incorporating these interactions into models of social dynamics. In this Mini Review, we identify four fundamental ingredients of higher-order social dynamics: group organization, group composition, social impact functions, and update mechanisms. Within this conceptual framework, we review recent analytical and numerical advances in opinion dynamics and social contagion. The models reviewed reveal a rich variety of collective phenomena, including nonmonotonic dependencies of consensus times on group size and nonlinear social influence, stabilization of opinion coexistence, fragmentation, bistability, critical mass phenomena, and changes in the nature of phase transitions. A central conclusion emerging from these studies is that collective behavior is determined by the interplay between microscopic interaction mechanisms and structural properties, such as group size, connectivity, and spectral dimension. Finally, we discuss open theoretical challenges concerning the connection between microscopic mechanisms and collective phenomena, structural heterogeneity, the coevolution of individual states and group organization, and the development of effective descriptions at different dynamical scales.",
+      "url": "https://arxiv.org/abs/2612.12069",
+      "published": "2026-12-07",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.12069v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 8.5,
+      "score": 8.925,
+      "tldr_zh": "综述高阶社会动力学，围绕群体组织、构成、社会影响函数与更新机制四要素梳理观点动力学与社会传染研究。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "扩散与传播",
+        "综述"
+      ],
+      "reason": "系统综述超图与单纯复形上的高阶社会动力学，是复杂网络与社会动力学的重要综述。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.13416",
+      "source": "arxiv",
+      "title": "PANDEN: Physics-Aware Neural Differential Equations for Network Diffusion",
+      "authors": [
+        "Shuyang Zhang",
+        "Yang Yang",
+        "Xiaojing Ye"
+      ],
+      "abstract": "Continuous-time network diffusion arises in applications such as epidemic forecasting, information propagation, and cascading-failure analysis. In practice, the underlying transmission network is often unobserved, and available data contains repeated cascades represented by their source nodes and infection times. We propose Physics-Aware Neural Differential Equations for Network Diffusion (PANDEN), a continuous-time framework that jointly recovers latent transmission structure and forecasts influence. PANDEN introduces a physics-aware bounded state- and history-dependent neural correction to represent higher-order correlation effects neglected by the mean-field approximation. By constraining this correction to modulate the mean-field propagation rate, PANDEN preserves progressive diffusion and maintains node-wise infection probabilities within their valid range without post-hoc clipping. The resulting dynamics are formulated as a neural ordinary differential equation (Neural ODE), which supports arbitrary or irregular observation times and memory-efficient adjoint-based training. We evaluate PANDEN with comparisons to several state-of-the-art methods on a variety of synthetic networks of different structures and densities as well as on the real-world social network Weibo data. Across the settings where comparisons are available, PANDEN more accurately recovers the latent transmission matrix and generally achieves lower influence-forecasting error than the baselines. Its performance remains robust as network size and density increase while preserving valid infection probabilities.",
+      "url": "https://arxiv.org/abs/2612.13416",
+      "published": "2026-12-08",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.13416v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 8.6,
+      "score": 8.43,
+      "tldr_zh": "提出PANDEN框架，用物理感知神经微分方程从级联数据中联合恢复潜在传播网络并预测影响扩散。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "面向连续时间网络扩散与潜在传播结构推断，属于复杂网络扩散建模的方法创新。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.13918",
+      "source": "arxiv",
+      "title": "Community and hierarchy in directed networks",
+      "authors": [
+        "Maximilian Jerdee",
+        "Elizabeth Bruch",
+        "M. E. J. Newman"
+      ],
+      "abstract": "Many networks, such as social networks, ecological and engineered networks, and networks of competition in sports, combine a community structure of tightly knit groups and a hierarchical structure in which higher-ranked nodes routinely prevail over lower-ranked ones. These two dimensions are often linked, with some groups systematically outranking others. We introduce a model that jointly infers groups, rankings, and the strength of their alignment, and use it to analyze a variety of networks, revealing a range of behaviors. At one extreme, group and rank are independent and each group spans the full range of the hierarchy. At the other, group and rank are perfectly aligned. We quantify a network's position on this spectrum with an alignment coefficient that measures the fraction of rank variance that lies between groups rather than within them. Applying this approach to various empirical networks, we find for example that 67% of the variance in a journal's prestige can be attributed to its subject area, 63% of the variance in a football team's strength can be attributed to the league it plays in, and more than half of the variance in high-school students' social status can be attributed to the friendship groups they belong to. In benchmark tests our model also gives improved performance in recovering planted groups and in predicting the outcomes of future contests.",
+      "url": "https://arxiv.org/abs/2612.13918",
+      "published": "2026-12-08",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cs.SI",
+        "stat.ME"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.13918v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 8.31,
+      "tldr_zh": "提出联合推断有向网络社群、排名及二者对齐强度的模型，并定义对齐系数刻画网络谱系。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "社群与层级联合推断方法，适用于社会网络结构分析。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.13208",
+      "source": "arxiv",
+      "title": "Rumor Blocking in Online Social Networks under the Independent Cascade Model with User Hesitation",
+      "authors": [
+        "Hoang Phi Dung",
+        "Nguyen Hong Phuc",
+        "Nguyen Van Bach",
+        "Duong Khanh Ly"
+      ],
+      "abstract": "Rumor propagation in online social networks depends on both transmission between users and their willingness to share what they receive. We introduce IC-Hesitation, an extension of the classical Independent Cascade (IC) model, and show that its estimated rumor spread is at most that of standard IC under the same transmission probabilities and seed set. We study how to minimize estimated rumor spread by deleting a limited number of edges from a directed acyclic graph. The problem is NP-hard, and the spread reduction function need not be submodular. We construct monotone submodular lower and upper bounds and use them to develop a sandwich-based edge deletion algorithm with an instance-dependent approximation guarantee. On the Email-Eu and Congress Twitter networks, the algorithm attains the lowest estimated rumor spread among the methods compared at the budgets tested.",
+      "url": "https://arxiv.org/abs/2612.13208",
+      "published": "2026-12-08",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.NI",
+        "math.OC"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.13208v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 7.895,
+      "tldr_zh": "提出含用户犹豫的IC-Hesitation谣言传播模型，并设计基于子模上下界的边删除算法抑制谣言扩散。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "在线平台",
+        "复杂网络"
+      ],
+      "reason": "研究在线社交网络谣言阻断与影响最大化，属于扩散与传播的经典问题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.14227",
+      "source": "arxiv",
+      "title": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
+      "authors": [
+        "Ziming Xu",
+        "Shi Zhou",
+        "Ingemar J. Cox"
+      ],
+      "abstract": "Reposting is a core mechanism of information diffusion on online social networks, and predicting whether a recipient will repost a given post has been studied extensively, almost always within a single platform. It remains unclear whether reposting predictors generalise across platforms with different user populations, content cultures, and interaction dynamics. This study asks whether an individual-level reposting model learned on one platform can predict reposting behaviour on another. We compare Bluesky and X (formerly Twitter) on three shared hashtags (#Brexit, #Climatechange, #Covid), formulating the task as binary recipient-level prediction from 67 message-content features (M) and 182 user-behaviour features (U) using XGBoost. We conduct three experiments -- intra-platform, cross-platform (both directions, without target-platform training data), and joint-platform (fixed-size training sets mixing both platforms) -- and evaluate under mixed-hashtag, per-hashtag, and out-of-distribution (OOD) hashtag settings. Cross-platform prediction proves feasible: models trained on one platform retain substantial performance on the other, and user-behaviour features are far more transferable than message-content features. User-feature models retain mean F1 scores around 0.54-0.63 even under combined platform and topic shifts, whereas message-feature models collapse (F1$\\approx$0.02-0.19). Joint-platform training further shows that adding only 10% target-platform data substantially closes the gap to intra-platform performance, with diminishing returns thereafter. The results identify portable, platform-invariant patterns in user relationships and behaviour behind reposting decisions, and suggest a practical route to deploying reposting predictors on new platforms with limited labelled data.",
+      "url": "https://arxiv.org/abs/2612.14227",
+      "published": "2026-12-09",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.14227v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.6,
+      "score": 7.88,
+      "tldr_zh": "用XGBoost在Bluesky与X上做转发预测，检验单平台训练的个体级模型能否跨平台泛化。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "扩散与传播",
+        "数字痕迹"
+      ],
+      "reason": "跨平台信息扩散与用户行为预测，涉及数字痕迹与在线平台比较研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.13375",
+      "source": "arxiv",
+      "title": "The Importance of Importance: Controlling Multidimensional Opinion Dynamics through Influencing Topic Weighting",
+      "authors": [
+        "Hanna Bartel",
+        "Martin Burger",
+        "Sasha Glendinning",
+        "Susana N. Gomes",
+        "Marie-Therese Wolfram"
+      ],
+      "abstract": "We consider a multidimensional opinion formation model where, motivated by the fact that people do not weigh their opinions equally, we introduce relative importance weights that are time-dependent and can change due to external factors. In this paper we consider two settings; in the first all individuals share the same opinion weights, while in the second each individual's weights depend on their own opinion. For both settings we formulate the optimal control problem, analyse the respective adjoint system and illustrate the resulting dynamics with simulations in a two-dimensional opinion space. We show that the variance of the opinion distribution can be controlled in either case, and that for opinion-dependent weights the mean opinion can also be controlled.",
+      "url": "https://arxiv.org/abs/2612.13375",
+      "published": "2026-12-08",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "math.AP",
+        "math.OC"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.13375v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.7,
+      "score": 7.835,
+      "tldr_zh": "构建多维观点动力学模型，引入时变话题重要性权重，用最优控制证明可调控观点方差与均值。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "仿真与ABM",
+        "方法论"
+      ],
+      "reason": "多维观点动力学与控制问题，直接关联舆论极化建模。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7130701746",
+      "source": "openalex",
+      "title": "Archetypes and gender in fiction: a data-driven mapping of gender stereotypes in stories",
+      "authors": [
+        "Calla G. Beauregard",
+        "Julia Witte Zimmerman",
+        "Ashley M. A. Fehr",
+        "Timothy R. Tangherlini",
+        "Christopher M. Danforth",
+        "Peter Sheridan Dodds"
+      ],
+      "abstract": "Fictional character representations reflect social norms and biases. For example, women are relatively underrepresented in television and film, irrespective of genre, and are frequently stereotyped in these media. Here, we draw on a data-driven operationalization of archetypes—archetypometrics—to explore the characterization of 2,000 canonically male and female characters. From an overall space of six pairs of base archetypes, we find that canonically female characters tend more toward Hero, Adventurer, Diva, and Sophisticate archetypes, while male characters, tend toward Fool, Traditionalist, Outcast, Brute and Outcast types. However, overarching patterns by gender nevertheless sustain traditional stereotypes: The seemingly positive heroic bias toward females is undercut by heroic female characters being more masculine than other female characters. We discuss the societal implications of skewed archetype representation by character gender.",
+      "url": "https://doi.org/10.1140/epjds/s13688-026-00722-6",
+      "published": "2026-12-08",
+      "venue": "EPJ Data Science",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1140/epjds/s13688-026-00722-6",
+      "citations": 4,
+      "rule_score": 4.0,
+      "score": 7.7,
+      "tldr_zh": "用原型计量学分析2000个虚构角色的性别刻板印象，发现女性偏英雄型但英雄偏见仍强化传统刻板印象。",
+      "tldr": null,
+      "tags": [
+        "文本计算",
+        "数字痕迹"
+      ],
+      "reason": "数据驱动的文化文本计算研究，与计算社会科学中的性别偏见分析明确相关。",
+      "backfill_date": null
+    }
+  ]
+}
