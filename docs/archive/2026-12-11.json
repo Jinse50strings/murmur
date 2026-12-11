@@ -1,0 +1,339 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T16:10:55+08:00",
+  "count": 10,
+  "counts": {
+    "sources": {
+      "arxiv": 137,
+      "openalex": 149
+    },
+    "unique": 286,
+    "new": 252,
+    "candidates": 32,
+    "selected": 10,
+    "fresh_selected": 10,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.17048",
+      "source": "arxiv",
+      "title": "Social influence and collective wisdom in sequential estimation",
+      "authors": [
+        "Marina Kontalexi",
+        "Alexandros Gelastopoulos",
+        "Pantelis P. Analytis"
+      ],
+      "abstract": "Social influence is widely believed to undermine collective wisdom in sequential decision making, yet so far we lack a theoretical account of when it does so in estimation settings. Here, we develop a general framework for studying how the aggregate signal shown to people affects the accumulation of collective wisdom in sequential estimation. We prove that social systems displaying the mean of previous responses converge to a unique equilibrium, and collective performance is no worse than if people answered independently. By contrast, social systems displaying the median are path-dependent with a continuum of possible equilibria, the size of which depends only on the proportion of people who copy the signal. We test a set of new predictions for social systems displaying the median using data from a large-scale experiment on crowd wisdom covering 399 estimation tasks. We find that in settings where many people copy the observed median, the social system converges quickly to an equilibrium response and collective performance deteriorates substantially compared with independent responses. We then propose a simple correction that preserves both the social signal and collective performance, namely excluding from the displayed signal the responses of people who simply copied the signal. Our framework allows for arbitrary continuous rules by which people combine their own belief with the social signal and can be extended to other aggregation metrics.",
+      "url": "https://arxiv.org/abs/2612.17048",
+      "published": "2026-12-10",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "econ.TH",
+        "math.DS"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.17048v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.2,
+      "score": 8.86,
+      "tldr_zh": "建立序贯估计中社会影响的理论框架，证明展示均值不损集体智慧，而展示中位数导致路径依赖与多均衡。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "实验",
+        "方法论"
+      ],
+      "reason": "社会影响与集体智慧的理论与实验研究，直接关联舆论聚合机制。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7249626438",
+      "source": "openalex",
+      "title": "Digital literacy alters engagement with emotionally manipulative political content on social media",
+      "authors": [
+        "Kristina Aleksandrovna Pedersen",
+        "Ferdinand Geißler",
+        "Felix Hartmann",
+        "Johannes A. Giesecke",
+        "Macartan Humphreys",
+        "Heike Klüver"
+      ],
+      "abstract": "Emotionally charged political content thrives in short-form video environments optimized for attention and rapid interaction. Can digital literacy interventions alter how individuals respond to such content? We conducted a preregistered online experiment during the 2025 German election in which over 4,400 participants were randomly assigned to an interactive workshop on recognizing emotional manipulation and then exposed to a TikTok-like social media platform containing authentic political and entertainment videos. The intervention reduced liking and increased reporting of emotionally manipulative political posts in the short term, but not in the longer term. Treated participants also watched longer and skipped less, consistent with greater attention to content. Our findings provide behavioral evidence that brief, scalable interventions can alter observed engagement with emotionally manipulative political content, at least in the short run.",
+      "url": "https://doi.org/10.1073/pnas.2618942123",
+      "published": "2026-12-09",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1073/pnas.2618942123",
+      "citations": 0,
+      "rule_score": 6.4,
+      "score": 8.82,
+      "tldr_zh": "德国大选期间4400余人预注册在线实验：数字素养工作坊短期减少对情绪操纵性政治视频的点赞并提高举报，长期效果消失。",
+      "tldr": null,
+      "tags": [
+        "实验",
+        "在线平台",
+        "舆论与极化"
+      ],
+      "reason": "用随机实验检验数字素养干预对社交媒体政治内容参与行为的影响，属计算社会科学核心议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.16885",
+      "source": "arxiv",
+      "title": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
+      "authors": [
+        "Ke Dong",
+        "Chenghua Jia",
+        "Yi Bu",
+        "An Zeng",
+        "Yanmeng Xing"
+      ],
+      "abstract": "Peer review determines which scientific claims are accepted, shapes the pace of scientific progress and influences researchers' careers. While artificial intelligence (AI) is widely perceived to be spreading through it, how far AI has entered peer review, whether through reviewers or authors, and with what consequences, has not been systematically understood. We built a record of 652,900 pairs of reviewer questions and author responses across review rounds from the publicly available review files of Nature Communications (2017-2025) and estimated the fraction of text generated or substantially modified by AI on both sides. Since large language models became widely available, this fraction in reviewer comments has risen sharply to 14.24% in 2025, yet detectable AI use in author responses has remained below 2%. Reviewers of the same paper increasingly differ in AI use, which allowed us to compare them within the same peer review file. We find that reviewers with higher AI use raised more questions than co-reviewers with lower AI use, but pairs of such reviewers consistently raised more similar questions, reducing the diversity of reviewer concerns. Meanwhile, higher-AI reviewers' questions leaned toward general evaluation criteria rather than manuscript-specific details, and their first-round comments were less positive. For editors, these results indicate that inviting more reviewers may add fewer independent perspectives when reviewers rely on AI, and that AI-assisted reviews could increase the burden on authors. These effects may slow scientific progress and even undermine the credibility of traditional peer review. This study provides an initial basis for monitoring these changes.",
+      "url": "https://arxiv.org/abs/2612.16885",
+      "published": "2026-12-10",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "physics.app-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.16885v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.7,
+      "score": 8.285,
+      "tldr_zh": "基于Nature Communications 65万条审稿问答估计AI生成文本比例：2025年审稿意见达14.24%，作者回复中可检测AI使用上升较慢。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "文本计算",
+        "数字痕迹"
+      ],
+      "reason": "用大规模文本痕迹量化LLM在同行评审中的渗透，属计算社会科学中AI影响科学系统的实证研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.16550",
+      "source": "arxiv",
+      "title": "RL4Motif: Reinforcement learning for motif-oriented profit maximization in social networks",
+      "authors": [
+        "Poonam Sharma",
+        "Suman Banerjee"
+      ],
+      "abstract": "Profit Maximization is one of the key problems in social media marketing, where the task is to choose a limited number of highly influential users such that their initial activation leads to the maximum profit. In this paper, we introduce a variant of the Profit Maximization Problem in which the benefits are assigned not to the individual users but to some of the motifs of the network, and the benefit of a motif is earned once the number of its influenced members reaches its activation threshold. The goal is to choose a limited number of users for initial activation (called seed users) within a given budget such that the motif-oriented profit is maximized. Formally, we call this problem the MOTIF-ORIENTED PROFIT MAXIMIZATION Problem. We show that the problem is NP-hard to solve optimally and that its objective function is neither monotone nor submodular. We propose two solution approaches: RISMotif, a reverse reachable set-based framework that proceeds in three steps, namely KPT estimation and $\\mathcal{RR}$ set generation, seed set selection, and motif-oriented profit estimation; and RL4Motif, a deep reinforcement learning-based method that learns the value of a candidate seed node from both the graph structure and the motif structure through a two-channel Structure2Vec network and couples it with a simulation-verified hybrid seed selection. Both proposed methods are analyzed for their time and space requirements and evaluated on four real-world social network datasets under three influence probability settings. The seed sets selected by the proposed approaches earn more profit than the seed sets selected by the existing methods. RL4Motif earns the highest profit in the large majority of the instances, RISMotif is consistently second, and once trained, RL4Motif answers a budget query in seconds where the simulation-based methods need minutes.",
+      "url": "https://arxiv.org/abs/2612.16550",
+      "published": "2026-12-10",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.16550v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 7.895,
+      "tldr_zh": "提出以模体为收益单元的利润最大化问题，用强化学习选种子用户，证明NP难并给出有效解法。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "扩散与传播",
+        "方法论"
+      ],
+      "reason": "社会网络影响力最大化与传播建模的核心问题，方法有实证价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.17165",
+      "source": "arxiv",
+      "title": "T-HetTransformer: Continuous-Time Dynamic Heterogeneous Graph Learning for Early Misinformation Identification",
+      "authors": [
+        "Sivaprakash Kumma Mani",
+        "Meenakshi M"
+      ],
+      "abstract": "The rapid proliferation of fake news on social media platforms presents significant challenges to public trust, political stability, and social cohesion. Recent advancements in fake news detection leverage Heterogeneous Graph Neural Networks (HGNNs) and Transformer-based models to capture multi-modal entity content and complex social interaction topologies. However, existing static heterogeneous architectures assume complete propagation cascades aggregated over extended time windows, rendering them ineffective during the critical early stages of misinformation dissemination before an article goes viral. In this paper, we propose T-HetTransformer, a continuous-time dynamic heterogeneous graph transformer framework designed for early-stage fake news detection. T-HetTransformer integrates a continuous-time functional event stream extractor into an encoder-decoder transformer topology, jointly modeling multi-modal entity semantics, complex network heterogeneity, and continuous-time cascade velocities. By incorporating a temporal-aware attention decay mechanism, our architecture prioritizes urgent, early-stage engagement burstiness while mitigating the noise of stale, long-term historical connections. Comprehensive experiments on three real-world benchmark datasets -- PolitiFact, GossipCop, and PHEME -- demonstrate that T-HetTransformer achieves state-of-the-art performance, outperforming competitive content-based, static heterogeneous graph, and continuous-time dynamic baselines. Crucially, under restricted early detection windows (\\(τ\\le 3\\) hours post-publication), T-HetTransformer maintains superior classification accuracy and Macro-F1 scores, proving its efficacy as a real-time mitigation system.",
+      "url": "https://arxiv.org/abs/2612.17165",
+      "published": "2026-12-10",
+      "venue": "arXiv",
+      "categories": [
+        "cs.NE",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.17165v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.3,
+      "score": 7.865,
+      "tldr_zh": "提出连续时间动态异质图Transformer，在谣言扩散早期即利用多模态交互结构识别虚假信息。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "扩散与传播",
+        "文本计算"
+      ],
+      "reason": "在线平台虚假信息早期检测，结合传播拓扑与文本，属计算社会科学应用。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.16595",
+      "source": "arxiv",
+      "title": "Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works",
+      "authors": [
+        "Nan Li",
+        "Bo Kang",
+        "Tijl De Bie"
+      ],
+      "abstract": "LLM-generated content is increasingly common on social media, rising concern over large-scale manipulation through advanced bots. AI-detectors are remarkably effective at detecting LLM-generated texts, and thus hold promise for detecting such social media bots. However, the length of social media posts is often well below the threshold above which AI-detectors are reliable. For this reason, social media bot detectors also exploit other modalities, such as network connectivity, profile information, and measures of coordination between suspected accounts. Although the use of such other modalities is important, we argue it is important to assess how much the text modality by itself can contribute to LLM-era bot detection, as a function of the number of posts available. Understanding this is important to enable the design of bot detection systems that maximally exploit post texts, and that are robust against current or future campaigns that better evade detection through other modalities. Unfortunately, we find that the currently available benchmark datasets and evaluation practices are insufficient for assessing how effective LLM-era bot detectors are at exploiting post texts. We put forward four criteria any useful benchmark dataset must satisfy, and find that none of the existing ones satisfy all four. Furthermore, we suggest five design choices that must be made in an evaluation pipeline. To enable robust interpretation of the evaluation result, these must be reported, but that is rarely done in practice. We conclude our paper with concrete improvements in evaluation practices of text-based LLM-era bot detectors.",
+      "url": "https://arxiv.org/abs/2612.16595",
+      "published": "2026-12-10",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.16595v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.9,
+      "score": 7.845,
+      "tldr_zh": "论证现有数据与评估实践无法判断基于内容的LLM时代机器人检测是否有效，并分析文本模态随帖子数的贡献。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "数字痕迹",
+        "方法论"
+      ],
+      "reason": "社交机器人检测与评估方法批判，属在线平台计算社会科学议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7249736230",
+      "source": "openalex",
+      "title": "Multiscale evolution and higher-order vulnerability of scientific collaboration networks: a weighted multilayer and hypergraph network approach",
+      "authors": [
+        "Pan Zhang",
+        "Xueyu Meng",
+        "Yongzheng Tian",
+        "Cang Wu",
+        "Zhiqiang Cai"
+      ],
+      "abstract": "This study investigates the multi-scale topological evolution and resilience evolution of highly cited paper (HCP) collaboration systems, extending existing research on scientific collaboration networks by integrating dynamic multilayer analysis with higher-order collaboration structures. Based on Essential Science Indicators HCP data from 2019 to 2021 across 18 bimonthly periods, we construct weighted multilayer networks at the author, institution, and country levels to characterize pairwise collaboration interactions and higher-order collaboration organization. We further analyze the multiscale evolution of collaboration networks from macroscopic, mesoscopic, and microscopic perspectives, together with the evolution of collaboration patterns. The nonlinear relationship between collaboration scale and citation counts is further examined using quadratic fitting. In addition, resilience evolution under targeted node removal is evaluated through weighted-degree and hyperdegree-based attack simulations. The results show that network size and connectivity continuously increase at the macroscopic level, while author communities become increasingly fragmented at the mesoscopic level. The relationship between collaboration scale and citation counts follows a U-shaped pattern. Resilience analysis further reveals differences between pairwise collaboration structures and higher-order collaboration structures, with Biology & Biochemistry exhibiting stronger robustness than Computer Science and Physics. This study provides a comprehensive perspective for understanding the structural evolution and vulnerability of HCP scientific collaboration systems.",
+      "url": "https://doi.org/10.1140/epjds/s13688-026-00729-z",
+      "published": "2026-12-09",
+      "venue": "EPJ Data Science",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1140/epjds/s13688-026-00729-z",
+      "citations": 0,
+      "rule_score": 6.4,
+      "score": 7.82,
+      "tldr_zh": "用加权多层与超图方法分析高被引论文合作网络的多尺度演化与高阶脆弱性。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "社会网络",
+        "方法论"
+      ],
+      "reason": "科学合作网络的多层与高阶网络分析，直接契合社会网络与复杂网络主题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.16774",
+      "source": "arxiv",
+      "title": "Unidirectional spreading on random networks",
+      "authors": [
+        "Gadi Fibich",
+        "Guy Rothmann",
+        "Yonatan Warman"
+      ],
+      "abstract": "We study stochastic spreading on sparse random networks within a unified framework encompassing the Bass model of product diffusion and the epidemiological Susceptible-Infected (SI) model. We show that the infinite-network dynamics admit an exact reduction to a single equation. Unlike previous edge-based derivations, our approach is node-based starting from finite networks. This reduction yields several results. For random-network families parameterized by mean degree, we derive asymptotic formulas in the small- and large-degree limits and give a sufficient condition for monotonicity. For the SI model, we identify the network properties that determine which of three distinct scenarios describes how the final infection level depends on the initial infection level, and when a phase transition occurs. For the Bass model with time-dependent external influence, we obtain analogous results concerning the dependence of the final adoption level on the cumulative external influence parameter and the onset of a phase transition. We analyze regular, Erdős-Rényi and negative binomial networks; formulate the optimal advertising problem on random networks as a system of four boundary-value equations; and provide numerical evidence that the convergence rate of finite random networks is inversely proportional to network size.",
+      "url": "https://arxiv.org/abs/2612.16774",
+      "published": "2026-12-10",
+      "venue": "arXiv",
+      "categories": [
+        "math.PR",
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.16774v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 7.81,
+      "tldr_zh": "在稀疏随机网络上统一Bass扩散与SI模型，将无限网络动力学精确约化为单方程，给出度极限渐近式与最终感染规模的三种情形。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "扩散与传播",
+        "方法论"
+      ],
+      "reason": "为随机网络上的传播扩散提供精确解析框架，是复杂网络扩散研究的直接方法贡献。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.16489",
+      "source": "arxiv",
+      "title": "SHD-MEIS: When to Limit and When to Debunk an Online Rumor",
+      "authors": [
+        "Jun Zhang",
+        "Xiao-Kun Wu",
+        "Tong Qian"
+      ],
+      "abstract": "Containing an online rumor requires deciding when to limit its visibility and when to rebut it. Models that treat the discussion as one stream of messages do not show which part of it an intervention changes. This paper views the discussion as Fourier analysis views a waveform, as a weighted superposition of components, and proposes SHD-MEIS, which estimates the components and schedules interventions on them. SHD-MEIS has three parts. The spectral-Hawkes decomposition (SHD) writes the intensities of spreading and doubting messages as the response to the original post plus waves triggered by earlier messages, multiplied by a daily rhythm whose logarithm is a Fourier series, with spreading suppressed by visible doubt. On the fitted decomposition, a throttling window lowers the weights of the spreading components and a debunk post injects a wave of doubt, so containment becomes a scheduling problem under operational limits. The matrix-based evolutionary intervention scheduler (MEIS) encodes a schedule as a channel-by-time matrix, starts from a leverage map that measures when each action pays, and evolves schedules with operators that keep windows and posts intact. The schedules found act at once, follow the rhythm of attention and debunk sparingly and early. On held-out Weibo rumor cascades, MEIS approaches an exhaustive search of throttling windows at a small fraction of its evaluations and outperforms greedy, rule-based and general-purpose optimizers; given its leverage-guided start, differential evolution reaches the same level, so the leverage map carries over to other optimizers.",
+      "url": "https://arxiv.org/abs/2612.16489",
+      "published": "2026-12-10",
+      "venue": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.NE",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.16489v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.7,
+      "score": 7.785,
+      "tldr_zh": "提出SHD-MEIS，将网络谣言讨论分解为传播与质疑成分并安排限流与辟谣干预时点。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "在线平台",
+        "方法论"
+      ],
+      "reason": "面向在线谣言传播的建模与干预调度，与信息扩散和平台治理议题相关。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W4414437196",
+      "source": "openalex",
+      "title": "Predicting audience engagement with user-generated art on Behance: artwork characteristics and artist context",
+      "authors": [
+        "Seunghwan Kim",
+        "Soomin Lee",
+        "Byunghwee Lee",
+        "Wonjae Lee"
+      ],
+      "abstract": "The relative predictive contributions of artwork characteristics and artist context to audience engagement on digital art platforms remain underexplored. This study examines appreciation and view counts for user-generated art (UGA) on Behance. View counts index accumulated exposure and attention, whereas appreciations record explicit positive reactions. We construct 445 predictors from 81,405 UGA projects and 850,815 images associated with 2,774 artists whose work was curated by the platform at least once during the study period. We compare artwork-only, artist-only, and combined specifications using Extreme Gradient Boosting (XGB) and Explainable Boosting Machine (EBM), with linear regression (LR) and negative binomial regression (NBR) as statistical baselines. In the primary analysis, the combined specification yields the most favorable point estimates across all four models, while the relative performance of the two single-group specifications varies by model, outcome, and evaluation metric. However, the corresponding outcome of the artist’s immediately preceding project, used alone as a retrospective benchmark, outperforms every model based on the 445 constructed predictors alone ( \\(R^{2} = 0.507\\) for appreciation and 0.533 for views, versus at most 0.371 and 0.413), and the best models adding this outcome to the constructed predictors exceed the benchmark by 0.071 and 0.069. When models are evaluated on artists absent from training, artwork-only specifications outperform artist-only specifications in every comparison. For appreciation per view, neither group consistently outperforms the other across evaluation metrics. EBM further identifies pairwise interactions with high predictive importance within and across the artwork- and artist-related predictor groups, highlighting feature combinations that are particularly informative for predicting appreciation and view counts. Artwork–Artist pairs form the largest observed interaction class, whereas Artist–Artist pairs show the greatest enrichment relative to the number of possible pairs of each type. These findings highlight strong retrospective engagement persistence, modest gains in \\(R^{2}\\) beyond the preceding-project benchmark, and the consistent advantage of artwork-only over artist-only specifications for artists absent from training.",
+      "url": "https://doi.org/10.1140/epjds/s13688-026-00728-0",
+      "published": "2026-12-09",
+      "venue": "EPJ Data Science",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1140/epjds/s13688-026-00728-0",
+      "citations": 0,
+      "rule_score": 3.5,
+      "score": 7.675,
+      "tldr_zh": "用8万余件Behance作品数据比较作品特征与创作者背景对受众浏览和点赞的预测力。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "数字痕迹",
+        "文本计算"
+      ],
+      "reason": "基于数字痕迹的在线平台参与度预测，属计算社会科学实证研究。",
+      "backfill_date": null
+    }
+  ]
+}
