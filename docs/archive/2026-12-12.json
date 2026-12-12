@@ -1,0 +1,115 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T16:22:41+08:00",
+  "count": 3,
+  "counts": {
+    "sources": {
+      "arxiv": 86,
+      "openalex": 149
+    },
+    "unique": 235,
+    "new": 195,
+    "candidates": 7,
+    "selected": 3,
+    "fresh_selected": 3,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "openalex:W7103998695",
+      "source": "openalex",
+      "title": "Federated attention for collective intelligence in large language models",
+      "authors": [
+        "Xiumei Deng",
+        "Zehui Xiong",
+        "H. Vincent Poor",
+        "Binbin Chen",
+        "Dong In Kim",
+        "Merouane Debbah"
+      ],
+      "abstract": "Collective intelligence increasingly depends on large language models (LLMs) working together, yet such collaboration poses a choice between pooling private inputs in a central model and reasoning from isolated fragments. We address this tension by federating the attention mechanism itself (FedAttn) for collaborative inference. Each participant reasons locally over its own input, projecting tokens into queries that seek relevant context and key-value (KV) pairs that carry contextual representations. By periodically synchronizing these KVs, participants attend to one another’s context without pooling their raw inputs. In this light, FedAttn is an inference-time dual of federated learning, where private datasets, local parameter optimization, and model aggregation correspond to private inputs, local contextual refinement, and KV synchronization. Through this duality, we characterize how far FedAttn departs from its centralized counterpart and predict that early and dense KV synchronization reproduces it most faithfully. Yet experiments on mathematical reasoning and cooperative driving reveal a gap between fidelity and utility. Sparsifying and deferring KV synchronization can move FedAttn further from its centralized counterpart while improving answer quality. Approximating centralized inference is therefore not the same as optimizing collaborative inference. These findings suggest a principle of selective coupling, under which participants preserve local evidence, prioritize contributions by task relevance, and incorporate remote KVs after further local contextual refinement. More broadly, collaborative LLM inference need not run through a single central model but can unfold across a network of private contexts coupled through attention, a foundation for collective intelligence under communication and computation constraints.",
+      "url": "https://doi.org/10.1073/pnas.2623763123",
+      "published": "2026-12-10",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1073/pnas.2623763123",
+      "citations": 8,
+      "rule_score": 5.7,
+      "score": 7.285,
+      "tldr_zh": "提出FedAttn联邦注意力机制，让多个LLM在不共享原始输入下同步KV实现协作推理。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "方法论"
+      ],
+      "reason": "涉及LLM协作与隐私保护推理，对LLM智能体与集体智能研究有方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7250207258",
+      "source": "openalex",
+      "title": "Global evidence on urban park accessibility inequalities across 1,028 cities",
+      "authors": [
+        "Haoran Ma",
+        "D. J. Fang",
+        "Qinyu Cui",
+        "K Zhang",
+        "Yan Zhang",
+        "Mei‐Po Kwan"
+      ],
+      "abstract": "Parks are essential urban infrastructure, but their accessibility and spatial inequality vary globally. Using a supply‑and‑demand aware method, we assess 1,028 cities worldwide. Here we show that park accessibility in Global South cities is about one third of that in Global North cities, with 59.4% of residents able to walk to a park within 15 minutes compared with 81.0% in the Global North. At 15 minutes, accessibility inequality is 1.2 times higher in Global South cities than in Global North cities. Although more parks are associated with lower inequality, this relationship depends on location and is strongest at 15 to 20 minutes. Given resource constraints in Global South cities, optimizing existing park connectivity and shape complexity is more practical than adding parks and lowers predicted inequality by up to 4.1% in 36.8% of these prioritized cities (n = 186). These findings provide a global roadmap for equitable and sustainable urban planning.",
+      "url": "https://doi.org/10.1038/s41467-026-80207-2",
+      "published": "2026-12-10",
+      "venue": "Nature Communications",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1038/s41467-026-80207-2",
+      "citations": 0,
+      "rule_score": 5.9,
+      "score": 6.795,
+      "tldr_zh": "用供需感知方法评估全球1028个城市公园可达性，发现全球南方城市可达性约为北方三分之一且不平等更高。",
+      "tldr": null,
+      "tags": [
+        "城市与流动",
+        "方法论"
+      ],
+      "reason": "涉及全球城市空间可达性与不平等测度，属城市计算与空间不平等议题，与社会网络分析仅边缘相关。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7127368807",
+      "source": "openalex",
+      "title": "Deep learning enables urban change profiling through alignment of historical maps",
+      "authors": [
+        "Sidi Wu",
+        "Yizi Chen",
+        "Maurizio Gribaudi",
+        "Konrad Schindler",
+        "Clément Mallet",
+        "Julien Perret",
+        "Lorenz Hurni"
+      ],
+      "abstract": "Prior to modern Earth observation technologies, historical maps provide a unique record of long-term urban transformation and offer a lens on the evolving identity of cities. However, extracting consistent and fine-grained change information from historical map series remains challenging due to spatial misalignment, cartographic variation, and degrading document quality, limiting most analyses to small-scale or qualitative approaches. We propose a deep-learning-based framework for fine-grained urban change analysis from large collections of historical maps, built on a modular design that integrates spatial map alignment, multi-temporal object extraction, and change estimation. This framework shifts the analysis of historical maps from ad hoc visual comparison toward systematic, quantitative characterization of urban change. Experiments demonstrate the robust performance of the proposed alignment and object extraction methods. Applied to Paris between 1868 and 1937, the framework reveals the spatial and temporal heterogeneity in urban transformation, suggesting its potential relevance for research in the social sciences and humanities. The modular design of our framework provides flexibility for future adaptation to different cartographic contexts and downstream applications.",
+      "url": "https://doi.org/10.1038/s41467-026-79610-6",
+      "published": "2026-12-10",
+      "venue": "Nature Communications",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1038/s41467-026-79610-6",
+      "citations": 3,
+      "rule_score": 5.7,
+      "score": 5.785,
+      "tldr_zh": "提出深度学习框架对齐历史地图序列，实现细粒度城市变化提取与量化分析。",
+      "tldr": null,
+      "tags": [
+        "城市与流动",
+        "方法论"
+      ],
+      "reason": "属城市遥感与历史地图计算方法，与计算社会科学有方法借鉴价值但非社会网络核心。",
+      "backfill_date": null
+    }
+  ]
+}
