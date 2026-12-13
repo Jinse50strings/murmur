@@ -1,0 +1,48 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T14:34:39+08:00",
+  "count": 1,
+  "counts": {
+    "sources": {
+      "arxiv": 43,
+      "openalex": 137
+    },
+    "unique": 180,
+    "new": 157,
+    "candidates": 1,
+    "selected": 1,
+    "fresh_selected": 1,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "openalex:W7250383768",
+      "source": "openalex",
+      "title": "Joint modeling of relational events and latent actor states",
+      "authors": [
+        "Aaron Schecter"
+      ],
+      "abstract": "Actor attributes and social interactions often evolve together; attributes shape who interacts with whom, and interactions in turn shift those attributes. Relational event models preserve interaction timing but generally treat actor covariates as exogenous, whereas network–behavior coevolution models typically rely on panel observations. Neither applies directly when the data are a directed event sequence paired with intermittent, noisy measurements of a continuous actor attribute, a configuration in which this mutual dependence plays out event by event. We develop Relational Event–Actor State (REAS), a continuous-time model in which actor states shift event rates and partner choice (selection) and each event updates the two participants’ states (influence), so that both directions of dependence are estimated within a single likelihood. REAS targets a specific class of processes—states that revert toward a baseline between interactions and influence that operates as pairwise convergence at interaction times. Estimation maximizes a fast approximation to the likelihood while a simulation-based estimate of the same quantity is computed alongside it for agreement. We also provide design guidance computable before fitting: analytically, the information about the influence parameters decays with the product of the state’s mean-reversion rate and the observation spacing. Simulation studies characterize estimator performance across observation designs, and an application pairing a university cohort’s communication logs with wearable-measured physical activity finds that more active students both initiate and attract communication, that communication is assortative on activity, and that communication predicts subsequent convergence in activity, quantities the event-only comparison model fitted on the same stream cannot estimate.",
+      "url": "https://doi.org/10.1017/nws.2026.10058",
+      "published": "2026-12-11",
+      "venue": "Network Science",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1017/nws.2026.10058",
+      "citations": 0,
+      "rule_score": 4.0,
+      "score": 8.2,
+      "tldr_zh": "提出REAS连续时间模型，联合建模关系事件与潜在行动者状态，同时刻画选择与影响双向动态。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "方法论",
+        "因果推断"
+      ],
+      "reason": "面向动态社会网络与行为共演的方法创新，直接服务社会网络分析读者。",
+      "backfill_date": null
+    }
+  ]
+}
