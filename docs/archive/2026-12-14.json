@@ -1,0 +1,312 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:41:03+08:00",
+  "count": 9,
+  "counts": {
+    "sources": {
+      "arxiv": 37,
+      "openalex": 111
+    },
+    "unique": 148,
+    "new": 147,
+    "candidates": 13,
+    "selected": 9,
+    "fresh_selected": 9,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.18328",
+      "source": "arxiv",
+      "title": "Territories of Competing Cascades above the Epidemic Threshold",
+      "authors": [
+        "Anirban Karmakar"
+      ],
+      "abstract": "Two parties seed rival messages that spread as competing independent cascades on a sparse stochastic block model. Above the epidemic threshold the resulting seeding game is, to first order, a lottery contest for the giant component in which a seed's weight is the Perron vector of the offspring matrix. We characterise seed territories beyond this first order. When every other eigenvalue lies inside the unit disc, territories are the lottery share plus an explicit periphery term. In general each eigenvalue outside the unit disc adds a log-periodic correction of predictable order, so the lottery approximation converges at rate $O(\\varepsilon)$, $O(\\varepsilon\\log(1/\\varepsilon))$ or $O(\\varepsilon^{1-α})$ in the seed density, and a negative eigenvalue makes the correction alternate with the parity of the number of generations before saturation. When each community is viral on its own the contest is tilted toward slower-growing communities, and as cross links weaken it becomes a lottery Blotto game of separate contests. A representation of territories by random protection sets extends them analytically to complex and slightly negative densities; a normal-families argument then shows that, for small budgets and at every allocation, the exact game has the lottery's curvature, so the favourite sees strategic complements, the underdog strategic substitutes, and a pure equilibrium exists. At moderate budgets an exact decomposition splits each party's payoff into a growth-weighted share of total reach plus a zero-sum transfer; the share term explains why the larger party is the favourite and diversifies toward the planner's target, while the transfer, small in levels, carries much of the marginal incentive. Village networks from India illustrate the regime in which each caste bloc is viral on its own.",
+      "url": "https://arxiv.org/abs/2612.18328",
+      "published": "2026-12-11",
+      "venue": "arXiv",
+      "categories": [
+        "math.PR",
+        "cs.GT",
+        "cs.SI",
+        "econ.TH"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18328v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 8.395,
+      "tldr_zh": "在稀疏随机块模型上分析两方竞争性信息级联，给出超越疫情阈值的种子领地与抽奖近似及特征值修正。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "竞争性传播与网络阈值理论，直接关联复杂网络上的扩散研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.18335",
+      "source": "arxiv",
+      "title": "PERLE : A Rule-Based Interpretable Approach for Detecting Peer Effects",
+      "authors": [
+        "Hadhami Elouni",
+        "Nathalie Pernelle",
+        "C{é}line Rouveirol",
+        "Guillaume Santini",
+        "No{é}mi Berlin"
+      ],
+      "abstract": "Peer effects -the influence that individuals exert on one another's decisions within a social group -have attracted growing attention across economics, sociology, and computer science. Identifying such effects remains challenging, and one of the most widely used frameworks for this purpose is the linear-in-means model, which assumes that individuals are influenced linearly by the average characteristics and behavior of their peers. In this paper, we propose an alternative perspective grounded in first-order logic rule mining. Given that no existing rule mining method is specifically designed to capture peer effects, we introduce tailored language biases and aggregate social predicates to reveal peer behavior in individual-level rules. We evaluate this approach on two real-world datasets: a microfinance dataset and a survey on medical students' specialty preferences prior to residency position selection. The rule-based approach is compared to the linear-in-means model and other baseline classifiers, in terms of predictive performance and its ability to capture peer effects.",
+      "url": "https://arxiv.org/abs/2612.18335",
+      "published": "2026-12-11",
+      "venue": "arXiv",
+      "categories": [
+        "cs.LG",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18335v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.2,
+      "score": 7.86,
+      "tldr_zh": "提出基于一阶逻辑规则挖掘的可解释方法检测同伴效应，在真实社交数据集上验证。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "方法论",
+        "因果推断"
+      ],
+      "reason": "同伴效应识别属社会网络分析核心议题，提供可解释替代线性均值模型的方法。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.18459",
+      "source": "arxiv",
+      "title": "From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering",
+      "authors": [
+        "Adil Chhabra",
+        "Kenneth Langedal",
+        "Christian Schulz"
+      ],
+      "abstract": "Community detection in complex networks is often framed as modularity maximization. Over two decades, research has split into two largely separate communities: classical combinatorial heuristics that use only graph structure, and deep graph neural networks (GNNs) that include node attributes through continuous modularity relaxations. Because each community mostly tests against methods from its own paradigm, key trade-offs in solution quality, ground-truth recovery, scalability, and parameter sensitivity remain unclear. Here we benchmark 17 representative clustering algorithms from seven paradigms across attributed real-world networks, topology benchmarks with up to 3.3 billion edges, and synthetic graphs with controlled noise. Across three protocols covering default parameters, hardware acceleration, and hyperparameter tuning, we find that classical heuristics (VieClus and Leiden) lead in pure modularity and scalability without tuning. Conversely, GNNs recover ground-truth communities better when informative node attributes exist, but require careful tuning and large GPU memory.",
+      "url": "https://arxiv.org/abs/2612.18459",
+      "published": "2026-12-11",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.LG"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18459v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.9,
+      "score": 7.845,
+      "tldr_zh": "系统基准测试17种模块度图聚类算法，涵盖启发式与GNN，比较质量、恢复与可扩展性。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "社区检测是复杂网络核心方法，提供跨范式系统基准。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.18059",
+      "source": "arxiv",
+      "title": "Grant-guided pivot research fosters impactful exploration in science",
+      "authors": [
+        "Bingyi Wu",
+        "Chao Min",
+        "Yanmeng Xing",
+        "Tianjun Wu",
+        "An Zeng"
+      ],
+      "abstract": "Science faces a persistent tension between the individual benefits of specialization and the collective need to explore emerging frontiers and address societal challenges. When scientists pivot into new areas, the citation impact of their work typically decreases, a regularity known as the 'pivot penalty'. Research grants are widely used to support and steer scientific exploration, yet whether grants can guide scientists' pivots towards impactful research remains unclear. Linking 782,879 NSF, NIH and NSFC projects to 5.6 million funded papers, we measure how far each paper's topic departs from the topic proposed in the grant and pivots from the principal investigator's past work. We find that departures from the grant topic are widespread among these funded papers, and that their citation impact declines with such departures. Surprisingly, papers that pivot from the investigator's past work but adhere to the grant topic have higher citation impact than those that depart from that topic, regardless of whether they pivot. We validate two mechanisms that help explain this citation advantage. Grant topics selected by funders tend to yield higher-impact research, and investigators who adhere to the grant topic more often re-engage past collaborators with expertise in it. Similar advantages appear in measures beyond citations, such as scientific disruption. Overall, these findings suggest that grants could act as an anchor for scientists venturing into new terrain and enhance the adaptability of science.",
+      "url": "https://arxiv.org/abs/2612.18059",
+      "published": "2026-12-11",
+      "venue": "arXiv",
+      "categories": [
+        "cs.DL",
+        "physics.app-ph",
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18059v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 7.75,
+      "tldr_zh": "链接78万项基金与560万篇论文，发现偏离基金主题的研究普遍存在且引用影响更高。",
+      "tldr": null,
+      "tags": [
+        "数字痕迹",
+        "因果推断",
+        "方法论"
+      ],
+      "reason": "用大规模科研资助与论文数据做科学计量与转向影响分析，属计算社会科学实证研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.18667",
+      "source": "arxiv",
+      "title": "The Information Content of Network Dynamics across Scales",
+      "authors": [
+        "Cosimo Agostinelli",
+        "Bernardo Pereira",
+        "Alain Barrat",
+        "Giovanni Petri"
+      ],
+      "abstract": "Complex systems display multiple scales of organization and dynamical evolution: particular structures or behaviors may appear only at specific resolutions while being invisible at others, suggesting the presence of multiple informative levels of description. When modeling complex systems with networks, exploring scales is effectively operationalized by renormalization techniques. However, current approaches mostly consider network structures in themselves, disregarding the dynamical processes that networks often support. Here, we address this gap and put forward a pipeline combining coarse-graining with an information-theoretic perspective to probe multivariate systems across scales. By analyzing empirical data of neural activity and several models of processes on networks, we show that coarse-grained descriptions of modular systems exhibit emergent behaviors---such as causal decoupling and downward causation---highlighting the presence of intrinsic scales. Further, we observe a trade-off between predictability and reconstruction under coarse-graining: coarser scales lead to a more predictable dynamics but worsen the inference of the network topology from dynamics. Analytical calculations for Gaussian processes uncover the role of coarse-graining as a noise filter, explaining the observed information gain. Finally, we compare a structure-driven coarse-graining that leverages the actual wiring and a dynamics-driven one, which relies only on the observed time series data and is thus more generally applicable. The framework we propose establishes a general approach to detect emergent phenomena in complex systems. Additionally, our results highlight the scale-dependent nature of information, with implications ranging from network inference, to higher-order interactions and neural computation.",
+      "url": "https://arxiv.org/abs/2612.18667",
+      "published": "2026-12-11",
+      "venue": "arXiv",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.dis-nn",
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18667v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.9,
+      "score": 7.345,
+      "tldr_zh": "结合粗粒化与信息论，跨尺度分析网络上的多元动力学过程，揭示不同分辨率下的信息层级。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "网络重整化与多尺度动力学分析，对复杂网络方法论有参考价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.18732",
+      "source": "arxiv",
+      "title": "Structural balance, directed attitudes and social fields in systems of two groups",
+      "authors": [
+        "Maciej Wołoszyn",
+        "Malgorzata J. Krawczyk",
+        "Maria Nawojczyk",
+        "Krzysztof Kułakowski"
+      ],
+      "abstract": "This work considers a system described by a complete weighted graph, where directed link weights represent social attitudes. The system comprises two groups of sizes $N_1$ and $N_2$, with nodes in each group sharing identical link structures. The dynamics is governed by time-evolution equations incorporating terms that drive the system toward structurally balanced or jammed states. These equations of motion are extended by four external fields to qualitatively reproduce empirical data on social groups and their relations. To this end, the equations of motion are solved numerically for a large set of uniformly distributed initial conditions to determine the frequency of observed fixed points. To allow for comparison with available data, effective values of the directed links are calculated by accounting for the sizes of the basins of attraction of particular stable fixed points.",
+      "url": "https://arxiv.org/abs/2612.18732",
+      "published": "2026-12-11",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18732v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.5,
+      "score": 7.275,
+      "tldr_zh": "在两组有向加权社会态度网络上建模结构平衡动力学，引入外部场并数值求解固定点以拟合经验数据。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "舆论与极化",
+        "仿真与ABM"
+      ],
+      "reason": "结构平衡与群体态度动力学，属社会网络与极化建模的经典议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.18529",
+      "source": "arxiv",
+      "title": "Is Point-of-Interest Recommendation Research Using the Right Data?",
+      "authors": [
+        "Linus W. Dietz",
+        "Pablo Sánchez",
+        "Alejandro Bellogín"
+      ],
+      "abstract": "Point-of-interest (POI) recommenders help users decide which landmarks, restaurants, and other venues to visit. They are typically developed on mobility data sets derived from location-based social networks or online review platforms. However, none of these data sets was collected for this purpose. Their coverage, user base, and the kinds of interactions they record are shaped by the platform that produced them. For instance, online reviews are mostly written after great or awful experiences. To expose the problem, we analyze six data sets widely used in travel planning or POI recommendation and separate the check-ins of travelers from those of locals with a simple, universal heuristic. We find that coverage is uneven: only a handful of destinations (i.e., metropolitan areas), almost all in North America, Europe, and Asia, pass one million interactions. The share of travelers in a destination depends more on the platform than on the place, and it hardly changes with the season. Travelers leave sparser and spatially tighter traces than locals, and this difference between user groups outweighs the effect of how touristic a destination is. Common $k$-core preprocessing shifts the balance further toward locals and, when applied per destination, removes nearly all travelers. Validating the share of travelers among each destination's users against official visitor statistics for 110 destinations yields only weak to moderate rank correlations, and the best-matching data set differs by continent. Taken together, these data sets offer a partial, platform-dependent picture of user behavior. We recommend that POI recommendation studies report who is in their data, treat travelers and locals separately, and be aware of the pitfalls of the data sets until more representative data becomes available.",
+      "url": "https://arxiv.org/abs/2612.18529",
+      "published": "2026-12-11",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18529v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.9,
+      "score": 6.845,
+      "tldr_zh": "分析六个POI推荐常用数据集，发现覆盖不均且以游客为主，质疑数据是否适配研究目标。",
+      "tldr": null,
+      "tags": [
+        "数字痕迹",
+        "在线平台",
+        "城市与流动"
+      ],
+      "reason": "揭示位置社交网络数字痕迹的偏差问题，对计算社会科学数据使用有警示意义。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.18987",
+      "source": "arxiv",
+      "title": "Emergence of Chaos in the Dynamics of $n$-ary Option Markets with Belief and Agent Cross Talk",
+      "authors": [
+        "XinYan Li",
+        "Jingjing Niu",
+        "Sarah Rajtmajer",
+        "Christopher Griffin"
+      ],
+      "abstract": "We construct a dynamic system modelling trader beliefs and asset spot prices in $n$-ary option markets. We extend existing work on binary option market models to three asset classes and show that its theoretical characteristics are similar to the binary option case in which price acts as a damper in the system. We show that for small numbers of $N$ traders, this damping can prevent the emergence of complex dynamics but for larger values of $N$, complex (potentially chaotic) dynamics emerge. In particular, numerical computation of the maximum Lyapunov exponent suggests that chaos appears in markets with at least $N = 20$ traders and, in the presence of inter-agent communication, with as few as $N = 8$ traders. We demonstrate that the market model satisfies a form of the efficient market hypothesis and use this observation to study estimation of agents' beliefs using observed prices. This work provides insights into agent behaviours in $n>2$ option markets, of which modern prediction markets are examples.",
+      "url": "https://arxiv.org/abs/2612.18987",
+      "published": "2026-12-11",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "nlin.CD"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18987v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 6.75,
+      "tldr_zh": "构建n元期权市场中交易者信念与价格的动力学模型，发现交易者数量增多及存在交流时系统出现混沌。",
+      "tldr": null,
+      "tags": [
+        "仿真与ABM",
+        "方法论"
+      ],
+      "reason": "基于智能体信念与交流的市场动力学模型，与计算社会科学中的ABM和复杂系统动力学边缘相关。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.19002",
+      "source": "arxiv",
+      "title": "Protective-Action-Decision-Making during Rapid-Onset Hazards: Critical Decision Sequences and Concerns among Households and Small Businesses in Oklahoma",
+      "authors": [
+        "Samiha Karim Subah",
+        "Richa Bhattarai",
+        "Shiko Wanjiku Gachunga",
+        "Hugh Gladwin",
+        "Arif Mohaimin Sadri"
+      ],
+      "abstract": "Effective risk communication and timely protective action are critical for reducing disaster risk, particularly during rapid-onset hazards such as tornadoes. This study examines protective-action decision-making during major tornado events in Oklahoma using 109 semi-structured interviews with affected household members and small-business owners. Interview transcripts were analyzed using qualitative thematic analysis to identify key behavioral, social, and contextual factors. Guided by the Protective Action Decision Model (PADM), individual behavioral decision trees were constructed for each interview and subsequently synthesized into consolidated household and small-business decision trees to capture decision pathways from warning reception through post-disaster recovery. Findings reveal that warning delays, unexpected hazard timing, shelter accessibility, household responsibilities, and physical limitations influenced the timing and sequence of protective actions. Trust and community networks supported warning verification and resource sharing played a critical role as well. While households primarily prioritized immediate safety and sheltering, small-business owners faced additional challenges related to infrastructure disruptions, operational continuity, and financial recovery. By integrating qualitative thematic analysis with decision-tree modeling, this study provides an interpretable framework for understanding how behavioral and contextual factors interact across sequential protective-action decisions. The findings offer practical insights for improving risk communication, strengthening community-based support networks, and identifying critical intervention points to enhance household and small-business disaster preparedness, response, and recovery.",
+      "url": "https://arxiv.org/abs/2612.19002",
+      "published": "2026-12-11",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.19002v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.5,
+      "score": 5.775,
+      "tldr_zh": "基于俄克拉何马109个访谈，用PADM构建家庭与小企业龙卷风防护决策树，识别关键决策序列。",
+      "tldr": null,
+      "tags": [
+        "方法论"
+      ],
+      "reason": "灾害风险沟通与行为决策研究，与社会网络分析仅边缘相关。",
+      "backfill_date": null
+    }
+  ]
+}
