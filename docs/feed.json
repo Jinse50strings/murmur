@@ -1,331 +1,349 @@
 {
   "app": "Murmur",
   "version": 1,
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T20:57:37+08:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T15:45:20+08:00",
   "count": 10,
   "counts": {
     "sources": {
-      "arxiv": 78,
-      "openalex": 134
+      "arxiv": 121,
+      "openalex": 107
     },
-    "unique": 212,
-    "new": 212,
-    "candidates": 43,
+    "unique": 228,
+    "new": 192,
+    "candidates": 18,
     "selected": 10,
     "fresh_selected": 10,
     "errors": 0
   },
   "papers": [
     {
-      "id": "openalex:W4414980999",
-      "source": "openalex",
-      "title": "Emergent directedness in social contagion",
-      "authors": [
-        "Fabian Tschofenig",
-        "Douglas Guilbeault"
-      ],
-      "abstract": "The pathways contagions follow through social networks are often difficult to predict. Here, we develop a causal modeling framework that (i) simulates possible network pathways as contagions spread and (ii) predicts which edges and nodes are most impactful on diffusion. We find that if people require exposure to multiple peers to adopt a contagion (‘complex contagions’), the pathways that emerge often only work in one direction. This emergent directedness problematizes canonical theories. Weak ties - widely thought to facilitate cultural integration - prove, instead, to privilege diffusion from one community to another. Relatedly, emergent directedness disproportionately channels contagions from the periphery to the core, inverting standard centralities. Lastly, as networks rewire and grow, they are biased toward forming directed paths, but cultural factors (e.g., triadic closure) can curtail this bias, with implications for organizational strategy. These findings indicate that directed flow dynamics may be fundamental to collective behavior and cultural evolution.",
-      "url": "https://doi.org/10.1038/s41467-026-79967-8",
-      "published": "2026-12-14",
-      "venue": "Nature Communications",
-      "categories": [],
-      "pdf_url": null,
-      "doi": "https://doi.org/10.1038/s41467-026-79967-8",
-      "citations": 2,
-      "rule_score": 8.0,
-      "score": 9.4,
-      "tldr_zh": "提出因果建模框架预测复杂传染路径，发现涌现的方向性使弱连接偏向单向传播并反转中心性。",
-      "tldr": null,
-      "tags": [
-        "扩散与传播",
-        "复杂网络",
-        "因果推断"
-      ],
-      "reason": "对复杂传染与网络扩散理论有重要方法贡献，属复杂网络核心议题。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.20599",
+      "id": "arxiv:2612.24297",
       "source": "arxiv",
-      "title": "Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation",
+      "title": "Changes in Private Messaging Among Young Ukrainian Instagram Users Following Russia's Full-Scale Invasion of Ukraine",
       "authors": [
-        "Sumit Mukherjee",
-        "António Fonseca"
+        "Olya Hakobyan",
+        "Oleksandra Symko",
+        "Nina Ziegenbein",
+        "Christine Kraus",
+        "Oleksii Ignatenko",
+        "Hanna Drimalla"
       ],
-      "abstract": "Social-media feeds are produced by recommender systems that learn from the behaviour they help to shape, so the effects of a feed algorithm cannot be read off from short experiments or from models that treat the algorithm as a fixed filter. Agent-based models (ABMs) can represent this coupling, but the literature that informs them is divided between opinion-dynamics models with stylised algorithms and recommender-system simulators with simple users. As preparatory work for an ABM of the interaction between social-media users and platforms, we review 41 papers retrieved from Web of Science and Scopus at the intersection of recommender systems, social media, simulation and agents. Information was extracted from each paper with a large language model (LLM) and checked by hand against the full texts. We organise the corpus into five themes and record how the models use empirical data; of the 24 papers whose main contribution is a simulation or opinion-dynamics model, 11 rely on synthetic data alone. We also propose a four-stage abstraction of platform curation, consisting of candidate retrieval, relevance scoring, diversity re-ranking and policy filtering, grounded in published descriptions of industrial recommenders. None of the reviewed models combines all four stages, and most reduce curation to a single ranking or selection rule. The review closes with five gaps, the design guidelines they suggested, and an account of how those guidelines were revised when the companion model was built.",
-      "url": "https://arxiv.org/abs/2612.20599",
-      "published": "2026-12-13",
+      "abstract": "Digital trace research has provided important insights into public discourse during armed conflict, but private interpersonal communication remains underexplored during major societal disruptions. We address this gap using privacy-preserving data donation to analyze four years of longitudinal Instagram data of 21 young Ukrainian Instagram users, covering more than 9000 chats alongside public Instagram activity. Using interrupted time-series analysis, we examine changes in communication intensity, timing and network structure around the full-scale invasion of Ukraine. Messaging activity increased immediately after the invasion, with the magnitude of the change rarely observed during the subsequent years. Changes in public activity were inconclusive and less robust to the observation window under the current data constraints. Beyond communication intensity, the invasion coincided with changes in the communication structure. During the six months after the invasion, the participants showed increasing slopes in nighttime activity and the number of weekly active chats, while their communication became progressively less concentrated in their most active chats. Participant-level analysis pointed to heterogeneity in the behavioral changes, showing that aggregate analysis may mask opposing individual responses. Finally, a post-hoc analysis of WhatsApp data from 29 German participants indicated that some changes around the invasion were not confined to those directly exposed to the conflict, although differences in sampling and platform characteristics limit direct comparisons. These findings extend digital trace research on societal crises from predominantly public reactions to private communication, simultaneously broadening the focus beyond activity volume to how communication is organized across time and the social network.",
+      "url": "https://arxiv.org/abs/2612.24297",
+      "published": "2026-12-15",
       "venue": "arXiv",
       "categories": [
-        "cs.SI"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.20599v1",
-      "doi": null,
-      "citations": 0,
-      "rule_score": 9.3,
-      "score": 8.965,
-      "tldr_zh": "用LLM辅助结构化综述41篇文献，梳理推荐算法与用户行为耦合，为社交媒体ABM建模提供基础。",
-      "tldr": null,
-      "tags": [
-        "仿真与ABM",
-        "LLM智能体",
-        "综述"
-      ],
-      "reason": "直接面向算法平台与用户互动的ABM建模，是计算社会科学与LLM智能体交叉的核心议题。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.22474",
-      "source": "arxiv",
-      "title": "Mesoscopic Analysis for Opinion-Network Coevolution under Algorithmic Recommendation",
-      "authors": [
-        "Junning Zhao",
-        "Kazutoshi Sasahara",
-        "Yu Chen"
-      ],
-      "abstract": "Recommendation supplies opinion exposure and replacement targets through the same list, raising the question of how shared exposure organizes the relative dynamics of social influence and social selection. We derive a deterministic node-edge measure map for bounded-confidence dynamics with Hegselmann-Krause averaging or Deffuant selection and weighted recommendation, using a finite-exposure closure to average opinion updates and paired edge replacement over the same finite followee and recommendation lists. We show that for influence rate $α$ and rewiring rate $q$, the leading small-update evolution depends on $r=q/α$ at scaled time $τ=αt$, with recommendation, confidence, list lengths, and initial state fixed. In the $ε=0.4$ scan, strong opinion-based recommendation increases both node and edge integrated energy-relaxation times relative to random recommendation, with a larger proportional node increase and hence a lower edge-to-node relaxation-time ratio. Matched microscopic comparisons reproduce this contrast at $r=2$. Across $N=250$ to $4000$ at the same confidence and relative rate, all three recommendation rules retain differentiated opinions and preferential concordant pairing on average despite their different relative responses. Remaining discrepancies in node relaxation times and sensitivity of terminal peak predictions to numerical representation motivate richer conditional closures and a description of terminal-state selection and its finite-system variability.",
-      "url": "https://arxiv.org/abs/2612.22474",
-      "published": "2026-12-14",
-      "venue": "arXiv",
-      "categories": [
-        "physics.soc-ph",
-        "cond-mat.stat-mech",
-        "cs.SI"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.22474v1",
-      "doi": null,
-      "citations": 0,
-      "rule_score": 6.2,
-      "score": 8.31,
-      "tldr_zh": "推导算法推荐下观点-网络共演化的确定性中观映射，发现强观点推荐同时放大节点与边层面的分化。",
-      "tldr": null,
-      "tags": [
-        "舆论与极化",
-        "在线平台",
-        "仿真与ABM"
-      ],
-      "reason": "直接研究推荐算法与观点/网络共演化，契合在线平台极化议题。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.22391",
-      "source": "arxiv",
-      "title": "Adaptive AI influence on collective beliefs: From convergence to runaway amplification",
-      "authors": [
-        "Hao Cui",
-        "Guillaume Falmagne",
-        "Maxi San Miguel",
-        "Taha Yasseri"
-      ],
-      "abstract": "As artificial intelligence systems increasingly participate in collective decision-making, understanding how AI influence shapes collective beliefs becomes pivotal to the healthy management of hybrid human-AI systems. While prior work has examined how AI confidence signals and human trust affect reliance on AI advice, less is known about the effect of adaptive AI influence on collective belief dynamics. To address this gap, we propose a dynamical model of human-AI belief dynamics that extends classical opinion dynamics models to incorporate adaptive machine behavior and human trust. In the model, the belief expressed by an AI system is adjusted in response to the human collective, while the influence of AI advice, shaped by both the system's displayed confidence and human trust, determines how much human agents rely on it and changes with the level of human-AI disagreement. Human beliefs are drawn toward both their peers' beliefs and the AI's. We show that depending on the rate and direction of change of the AI belief and influence, distinct behavioral regimes appear. This includes sycophantic AI, follower AI with diminishing influence, and influential contrarian AI, producing convergence, runaway amplification, or oscillations in AI influence and human-AI disagreement. Our results suggest that human-AI belief dynamics depend critically on how AI's confidence and sycophancy are regulated. This modeling framework offers a behavioral lens for studying human-AI collective belief dynamics and supports future empirical investigation.",
-      "url": "https://arxiv.org/abs/2612.22391",
-      "published": "2026-12-14",
-      "venue": "arXiv",
-      "categories": [
-        "physics.soc-ph",
-        "cs.CY"
-      ],
-      "pdf_url": "https://arxiv.org/pdf/2612.22391v1",
-      "doi": null,
-      "citations": 0,
-      "rule_score": 5.7,
-      "score": 8.285,
-      "tldr_zh": "构建人-AI信念动力学模型，发现自适应AI影响可使集体信念从收敛转为失控放大。",
-      "tldr": null,
-      "tags": [
-        "舆论与极化",
-        "LLM智能体",
-        "仿真与ABM"
-      ],
-      "reason": "人机混合系统中的集体信念动力学，是舆论与AI智能体交叉的前沿问题。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.20267",
-      "source": "arxiv",
-      "title": "A primer on the mathematics of signed networks",
-      "authors": [
-        "Fernando Diaz-Diaz",
-        "Renaud Lambiotte"
-      ],
-      "abstract": "Signed networks encode interactions of opposing types, such as trust and distrust or cooperation and conflict, with positive edges favouring agreement between their endpoints and negative edges favouring disagreement. In this primer, we develop the mathematics of signed networks around the simple observation that, unlike in unsigned networks, these local constraints on agreement and disagreement may be impossible to satisfy simultaneously. We show how structural balance characterizes whether these constraints are compatible and how the frustration index quantifies their incompatibility. Using the signed Laplacian, we then extend these ideas to continuous vertex states. Along the way, we connect classical combinatorial results on cycles, partitions, and switching with spectral methods and dynamical processes, including consensus, random walks, and coupled oscillators. Our aim is to provide a self-contained introduction that brings together mathematical tools developed across graph theory, social science, physics, and control theory.",
-      "url": "https://arxiv.org/abs/2612.20267",
-      "published": "2026-12-12",
-      "venue": "arXiv",
-      "categories": [
-        "physics.soc-ph",
-        "cond-mat.dis-nn",
         "cs.SI",
-        "math.CO"
+        "cs.CY",
+        "cs.HC"
       ],
-      "pdf_url": "https://arxiv.org/pdf/2612.20267v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24297v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.6,
+      "score": 8.38,
+      "tldr_zh": "用21名乌克兰年轻用户的Instagram私信数据，发现入侵后消息量骤增且网络结构改变。",
+      "tldr": null,
+      "tags": [
+        "数字痕迹",
+        "社会网络",
+        "在线平台"
+      ],
+      "reason": "隐私保护数据捐赠结合中断时间序列，是数字痕迹研究社会冲击的实证范例。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.23115",
+      "source": "arxiv",
+      "title": "ClimateWeb: A Multimodal Graph Dataset of Authored and Received Climate Discourse on X",
+      "authors": [
+        "Ching-Yun Cheng",
+        "Chien-Yun Lin",
+        "Anh-Nhat Nguyen",
+        "Kexin Zhang",
+        "Isaac Bravo",
+        "Margret Keuper",
+        "Katharina Prasse"
+      ],
+      "abstract": "Climate change poses an unprecedented threat to global ecological stability and human society, demanding rapid and evidence-based solutions. Online climate communication plays a pivotal role in directing public focus and fostering engagement toward climate action, yet communicators lack evidence about how messages travel through heterogeneous and polarized online networks. To address this, we present ClimateWeb, a large-scale multimodal knowledge graph capturing image-bearing climate discourse on X (2019-2022), comprising 2,272,218 tweets, 2,784,446 replies, and 910,592 users with preserved interaction topology. ClimateWeb distinguishes each user's authored content from the content directed at them - the interplay that echo-chamber analysis requires - and enriches posts with sentiment, emotion, rhetorical style, named entities, topics, and image-derived visual labels, and users with actor types, communities, and brokerage roles. Key automatic annotations are validated against human-labeled reference sets; topics are assessed via coherence. We demonstrate ClimateWeb's utility through two example analyses: a study relating authored-received content gaps to community-level network isolation, and an engagement benchmark in which tabular foundation models match a full AutoGluon ensemble with 0.34% of the training labels. We release ClimateWeb in privacy-preserving form at https://climateweb.github.io/ .",
+      "url": "https://arxiv.org/abs/2612.23115",
+      "published": "2026-12-14",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23115v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.5,
+      "score": 8.275,
+      "tldr_zh": "发布X平台气候话语多模态图数据集，含227万推文与91万用户并保留互动拓扑。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "社会网络",
+        "文本计算"
+      ],
+      "reason": "大规模带互动拓扑的在线话语数据集，直接服务于回音室与传播研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.23611",
+      "source": "arxiv",
+      "title": "Emergence and Persistence of Cooperation in Social Dilemmas with Coevolving Opinions and Actions",
+      "authors": [
+        "Ella C. Davidson",
+        "Lorenzo Zino",
+        "Ming Cao",
+        "Mengbin Ye"
+      ],
+      "abstract": "We study the emergence and persistence of cooperation in social systems by introducing a mathematical model that captures the coevolution of opinions and actions for a population of players facing a social dilemma. Specifically, we assume each player participates in a public goods game, in which they decide whether to cooperate or defect. Simultaneously, players also hold and share opinions about which action they prefer. Following a game-theoretic process, players asynchronously seek to maximise their individual payoff by updating their action and opinion in response to the public-good incentive, social influence, and the desire to maintain consistency between their action and opinion. For undirected networks, we establish conditions under which the all-defection and all-cooperation consensus states are equilibria, and we derive an explicit region of attraction that illustrates how opinion sharing and a willingness to maintain self-consistency can jointly favour the emergence of cooperation. Under additional homogeneity assumptions, we further characterise the existence of equilibria in which cooperators and defectors coexist, and establish conditions for convergence to such equilibria. Finally, Monte Carlo simulations explore the persistence of cooperation, elucidating the role of the public-good incentive in protecting it.",
+      "url": "https://arxiv.org/abs/2612.23611",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "math.DS",
+        "cs.SI",
+        "eess.SY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23611v1",
       "doi": null,
       "citations": 0,
       "rule_score": 7.9,
       "score": 7.895,
-      "tldr_zh": "系统介绍符号网络的数学基础，用结构平衡、挫折指数和符号拉普拉斯刻画正负边约束的相容性。",
+      "tldr_zh": "构建观点与行动协同演化的公共品博弈模型，给出全背叛与全合作状态持续的条件。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "仿真与ABM",
+        "扩散与传播"
+      ],
+      "reason": "网络上的观点-行为协同演化与合作的涌现，属于复杂网络与社会动力学核心议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.23693",
+      "source": "arxiv",
+      "title": "Distance-Decaying Core Decomposition",
+      "authors": [
+        "Fanchen Bu",
+        "Atsushi Miyauchi",
+        "Yeongho Kim",
+        "Jaewan Chun",
+        "Kijung Shin",
+        "Francesco Bonchi"
+      ],
+      "abstract": "Classical $k$-cores are computationally efficient but capture only immediate connections (i.e., neighbors). Distance-generalized cores (Bonchi et al., SIGMOD 2019) incorporate multi-hop neighbors but weight all hops equally, contrary to evidence and intuition that influence weakens with distance. We propose distance-decaying cores, a cohesive subgraph model that captures diminishing influence with distance and generalizes both $k$-cores and distance-generalized cores. We consider the corresponding core decomposition. To avoid repeatedly computing all-pairs shortest paths, we propose BiFiPeel, an exact algorithm that limits recomputation to small subsets of nodes. Experiments show that distance-decaying cores show more realistic behavior compared to existing models, overall outperforming existing models in downstream applications such as influential node identification, dense subgraph discovery, and shortest path estimation, and BiFiPeel achieves significant speedups (on average $46.2\\times$ and up to $261.8\\times$) compared to the naive algorithm.",
+      "url": "https://arxiv.org/abs/2612.23693",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "cs.DS",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23693v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 7.75,
+      "tldr_zh": "提出距离衰减核分解模型，影响力随跳数衰减，并给出BiFiPeel精确算法，实验优于现有模型。",
       "tldr": null,
       "tags": [
         "复杂网络",
         "方法论"
       ],
-      "reason": "符号网络（信任/冲突）数学工具对态度与极化网络分析有方法价值。",
+      "reason": "网络凝聚子图与核分解的新模型和算法，属复杂网络方法学贡献。",
       "backfill_date": null
     },
     {
-      "id": "arxiv:2612.22744",
+      "id": "arxiv:2612.24673",
       "source": "arxiv",
-      "title": "Critical values in three-opinion dynamics",
+      "title": "The Polarization Barrier: Critical Dynamics of Political Alternatives",
       "authors": [
-        "Taksu Cheon"
+        "Nuno Crokidakis",
+        "Jaime L. C. da C. Filho"
       ],
-      "abstract": "When the Galam model of opinion dynamics is extended to three opinion choices ($A$, $B$, and $C$), two new critical values emerge for the fraction of inflexible agents. These appear in addition to the known ``democratic dictatorship'' threshold of $17.2\\%$ ($3 - 2\\sqrt{2}$), above which inflexibles win unconditionally in the two-opinion case. The newly identified critical values are the \\textit{tertius gaudens} (benefiting third party) threshold of $10.1\\%$ ($5 - 2\\sqrt{6}$), where inflexibles of opinion $A$ prevail by exploiting the rivalry and balance between opinions $B$ and $C$, and the ``cartel'' (tacit collusion) threshold of $13.4\\%$ ($1 - \\sqrt{3}/2$), where inflexibles of opinions $A$ and $B$ effectively collude to eliminate opinion $C$. We obtain both thresholds analytically from the saddle-node bifurcations of the discrete-time map and compare the resulting three-regime structure with macroscopic models of historical and political change.",
-      "url": "https://arxiv.org/abs/2612.22744",
-      "published": "2026-12-14",
+      "abstract": "We propose a minimal dynamical model to investigate the viability of alternative political forces in polarized electoral systems. The model consists of two coupled nonlinear differential equations describing the coevolution of political polarization and support for an alternative. The stationary analysis reveals three distinct regimes, separated by two critical thresholds: a polarized state, a coexistence regime and an alternative-dominated state. The first threshold defines a polarization barrier that an initially marginal alternative must overcome to achieve self-sustained growth near the polarized equilibrium. Both thresholds exhibit critical slowing down, with divergent relaxation times and algebraic relaxation at criticality. The local invasion threshold associated with the polarization barrier is shown to persist under a broader class of nonlinear coupling functions. Furthermore, the analysis of transient trajectories reveals that an asymptotically nonviable alternative may temporarily outperform a viable one. Our results thus highlight a fundamental distinction between long-term political viability and electoral performance over finite time horizons, providing a possible collective mechanism for understanding the difficulties faced by political alternatives in polarized environments.",
+      "url": "https://arxiv.org/abs/2612.24673",
+      "published": "2026-12-15",
       "venue": "arXiv",
       "categories": [
-        "nlin.AO",
-        "physics.soc-ph"
+        "physics.soc-ph",
+        "cond-mat.stat-mech",
+        "cs.SI",
+        "nlin.AO"
       ],
-      "pdf_url": "https://arxiv.org/pdf/2612.22744v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24673v1",
       "doi": null,
       "citations": 0,
       "rule_score": 6.7,
-      "score": 7.835,
-      "tldr_zh": "将Galam舆论模型扩展到三种观点，解析得到10.1%与13.4%两个新的顽固派临界阈值。",
+      "score": 7.335,
+      "tldr_zh": "用两方程动力学模型刻画极化与替代政治力量支持的共演化，识别极化壁垒与临界阈值。",
       "tldr": null,
       "tags": [
         "舆论与极化",
         "仿真与ABM"
       ],
-      "reason": "舆论动力学核心模型的理论扩展，直接关联极化与少数派影响研究。",
+      "reason": "极化动力学与临界转变的建模，与舆论极化研究直接相关。",
       "backfill_date": null
     },
     {
-      "id": "arxiv:2612.22555",
+      "id": "arxiv:2612.23998",
       "source": "arxiv",
-      "title": "Network reconstructability from dynamical correlations",
+      "title": "A Hegselmann-Krause Chain with Cubic Freezing Time",
       "authors": [
-        "Federico Malizia",
-        "Federico Battiston",
-        "Alec Kirkley"
+        "Qilin Ye",
+        "Ashish Goel"
       ],
-      "abstract": "Interactions among the components of complex systems shape their collective behavior, yet are rarely accessible to direct observation. Whether this interaction structure can be recovered from the dynamics it generates is not fully understood. Here, we develop a minimal information theoretic, dynamics-agnostic theory of network reconstructability from stationary fluctuations. We show that reconstructability is controlled by how correlations generated by the dynamics spread across the network, and by how the inference model distinguishes direct interactions from correlations propagated along indirect paths. This competition predicts both a minimum number of observations needed to recover the network and a maximum beyond which indirect correlations are mistaken for direct interactions. For equilibrium Ising and non-equilibrium susceptible-infected-susceptible dynamics, we derive analytical reconstruction regimes controlled by the physical parameters of each process and confirm them numerically. Extensions to spin dynamics with multiple states and continuous orientations show that the same mechanism persists beyond binary dynamics, while measurement resolution introduces an additional constraint on reconstruction. Our results show how a system's dynamics limits the recovery of its interactions from pairwise dependence alone.",
-      "url": "https://arxiv.org/abs/2612.22555",
-      "published": "2026-12-14",
+      "abstract": "In the one-dimensional Hegselmann-Krause model, agents sit on the real line, and in each round, every agent moves to the average location of all agents within distance $1$ of it. Sooner or later, no agent moves anymore, and we say that the system freezes. It is known that a system of $n$ agents freezes within $O(n^3)$ rounds, and that some systems of $n$ agents take $Ω(n^2)$ rounds to freeze. We close this gap by exhibiting a simple starting configuration of $n$ agents that takes $Ω(n^3)$ rounds to freeze.",
+      "url": "https://arxiv.org/abs/2612.23998",
+      "published": "2026-12-15",
       "venue": "arXiv",
       "categories": [
-        "cond-mat.stat-mech",
-        "physics.soc-ph"
+        "cs.DS",
+        "cs.GT",
+        "cs.SI"
       ],
-      "pdf_url": "https://arxiv.org/pdf/2612.22555v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.23998v1",
       "doi": null,
       "citations": 0,
-      "rule_score": 6.2,
-      "score": 7.81,
-      "tldr_zh": "提出动力学无关的信息论框架，说明网络可重构性由相关性传播方式决定，并给出观测数上下界。",
+      "rule_score": 5.0,
+      "score": 7.25,
+      "tldr_zh": "构造n个智能体的初始配置，使一维Hegselmann-Krause模型需Ω(n³)轮才冻结，闭合了上界差距。",
       "tldr": null,
       "tags": [
-        "复杂网络",
-        "方法论"
+        "舆论与极化",
+        "仿真与ABM"
       ],
-      "reason": "网络重构是可观测网络推断的基础方法问题，对复杂网络读者有方法价值。",
+      "reason": "观点动力学经典模型的收敛时间下界结果，对舆论极化与ABM研究有理论价值。",
       "backfill_date": null
     },
     {
-      "id": "openalex:W7251738066",
-      "source": "openalex",
-      "title": "Beyond the Resource Gap: Gender, Education, and the Digital Geography of Political Recruitment",
-      "authors": [
-        "Francesco Bailo",
-        "Antonella Seddone",
-        "Giulia Sandri"
-      ],
-      "abstract": "Which routes carry people into a political movement when the conventional ones are less available to them? Research on participatory inequality establishes who participates and why, but says less about the channels through which participation is reached. Building on the Civic Voluntarism Model, we develop the Participation Bandwidth Model, which treats participation channels as partially interchangeable and predicts that groups facing different profiles of constraint will report entering through channels differing in geographic reach. We test this using Italy’s Five Star Movement, combining Italian population surveys (2005, 2013, and 2020) with two original surveys of movement participants (2013, n = 626; 2020, n = 698). Participants with less formal education report greater reliance on interpersonal ties and on locally produced and interactive digital channels, but not on nationally produced movement content. Women report greater reliance on Internet-mediated channels at both geographic scales, most strongly the national ones. For women alone, reliance on nationally produced content is concentrated among participants without ties to civic associations. These findings document differentiated pathways into a digitally organised movement rather than effects of digital technologies on participation, and specify which channels matter for whom.",
-      "url": "https://doi.org/10.1177/08944393261517196",
-      "published": "2026-12-14",
-      "venue": "Social Science Computer Review",
-      "categories": [],
-      "pdf_url": null,
-      "doi": "https://doi.org/10.1177/08944393261517196",
-      "citations": 0,
-      "rule_score": 4.9,
-      "score": 7.745,
-      "tldr_zh": "基于意大利五星运动调查提出参与带宽模型，发现教育程度较低者更依赖地理范围更广的招募渠道。",
-      "tldr": null,
-      "tags": [
-        "在线平台",
-        "方法论"
-      ],
-      "reason": "研究政治参与渠道与数字地理，属计算社会科学实证议题，方法为调查分析。",
-      "backfill_date": null
-    },
-    {
-      "id": "arxiv:2612.22758",
+      "id": "arxiv:2612.25052",
       "source": "arxiv",
-      "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+      "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
       "authors": [
-        "Zihan Chen",
-        "Di Zhu",
-        "Lei Nico Zheng"
+        "Luisa Porzio",
+        "Ali Aghazadeh Ardebili",
+        "Francesco Gariboldi",
+        "Anthony Tricarico",
+        "Massimo Stella"
       ],
-      "abstract": "Providers of AI assistants routinely replace the model behind an assistant's name without telling its users. Research on AI use, grounded in instance-based learning, holds that people learn a system from experience and adapt their use. We observe what users of a free chatbot service built on large language models did at seven unannounced replacements and two announced ones, dated by the service's public code history and observed in its public conversation logs (866,527 conversations, April 2023 to September 2024). The answers changed every time: a text classifier separates replies written before and after a replacement with an AUC of 0.70 to 0.88, against 0.57 at dates without one, while users' requests alone do not separate the two weeks. At single replacements, \"As an AI language model\" openings fell from 5.0% to 0.8% of first replies, and coding requests answered with code free of placeholders rose from 35.0% to 42.9%. Use did not follow. Across the five replacements of the GPT-4 model the share of conversations with a follow-up changed by +0.2 points, with the effect placed between -1.0 and +2.9 points, and experienced and first-time visitors responded alike. Visitors who had met the old model's gaps in code kept asking for complete code, and a search for remarks that the assistant had changed finds 11. Use did follow single answers: conversations that begin with a declining reply are 10.7 points less likely to continue. Use registered the answer at hand, not the model behind it: no visitor had enough conversations to tell the versions apart, and experience with the old model carried over in no way the logs can show. Measures of the answers flag 5 of the 7 silent replacements at a 5% false-alarm budget; measures of engagement flag none.",
-      "url": "https://arxiv.org/abs/2612.22758",
-      "published": "2026-12-14",
+      "abstract": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 LLMs within the Math Education Digital Shadows framework. Design, methodology, approach - Across male- and female-coded personas, we compare: (i) psychometric responses (AMAS and MSEAQ); (ii) free associations captured via behavioural forma mentis networks; (iii) math-solving accuracy and confidence. A pooled regression compares the gender difference with the difference associated with explicit dislike of mathematics. Findings - Gender differences were limited across psychometric instruments: 6 of 28 model-scale comparisons were nominally significant. Female-coded personas expressed slightly more negative valence towards mathematics than male-coded personas (33.3% versus 30.0%; Cramer's V = 0.035), with no comparable difference for science. Explicit dislike of mathematics was associated with a substantially larger shift in anxiety-related responses than gender (8.6 versus 1.0 points), whereas mathematical accuracy and confidence showed no consistent gender separation. Originality, value - A cross-modal audit asks whether a conclusion survives when the representation changes. These findings show that math-related gender bias is not a fixed feature of LLMs: whether it emerges depends on which model is tested and, crucially, on how its responses are measured.",
+      "url": "https://arxiv.org/abs/2612.25052",
+      "published": "2026-12-15",
       "venue": "arXiv",
       "categories": [
-        "cs.HC",
+        "cs.CY",
         "cs.AI",
-        "cs.CL",
-        "cs.CY"
+        "cs.CL"
       ],
-      "pdf_url": "https://arxiv.org/pdf/2612.22758v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25052v1",
       "doi": null,
       "citations": 0,
-      "rule_score": 4.7,
-      "score": 7.735,
-      "tldr_zh": "用86万条公开对话日志追踪聊天机器人七次未公告的模型替换，发现回复文本可被分类器区分而用户请求几乎不变。",
+      "rule_score": 4.2,
+      "score": 7.21,
+      "tldr_zh": "用14个LLM生成性别化数字人格，测量数学相关性别偏见与焦虑，发现心理测量差异有限。",
       "tldr": null,
       "tags": [
-        "在线平台",
-        "数字痕迹",
+        "LLM智能体",
         "文本计算"
       ],
-      "reason": "大规模数字痕迹与文本分类揭示平台静默更新对用户行为的影响，对在线平台研究有实证价值。",
+      "reason": "LLM智能体的人格化偏见测量，对计算社会科学中的LLM社会模拟与偏见研究有方法价值。",
       "backfill_date": null
     },
     {
-      "id": "arxiv:2612.22341",
+      "id": "arxiv:2612.24356",
       "source": "arxiv",
-      "title": "Daily mobility reveals urban knowledge exposure beyond spatial opportunity",
+      "title": "ShadowNet: Streaming Differentially Private Temporal Network Generation",
       "authors": [
-        "Yuan Liao",
-        "Philipp Stark",
-        "Ola Hall",
-        "Markus Grillitsch"
+        "Lutz Oettershagen"
       ],
-      "abstract": "Knowledge exchange is a key mechanism underlying urban agglomeration, yet the knowledge environments workers encounter are typically inferred from static co-location rather than their daily movements. Here, we measure mobility-based knowledge exposure by combining app-based GPS data from Sweden in 2019 with administrative registers in 2020 to estimate the industry profiles of workers and the places they visit. Focusing on work-related visits beyond workers' own workplaces, we compare observed exposure with the opportunities available at nearby employment locations. The analysis covers 11,728 devices and 1,174 destinations across manufacturing, ICT, finance, and professional, scientific and technical activities. We find that daily mobility creates broad but selective exposure, with 84.0% occurring across major industry sectors. Skill relatedness and input-output connectedness are positively associated with deviations in exposure from nearby employment-based expectations. Mobility also reshapes the geography of knowledge exposure: across three measures of industry connectedness, 58-63% of the most highly connected destinations are not among those ranked highest by spatial opportunity. These findings reveal substantial differences between the knowledge environments available through geographical proximity and those reached through daily mobility. Our framework offers a new way to measure opportunities for knowledge exchange, providing a foundation for future research on how such exposure translates into interaction, learning, and innovation.",
-      "url": "https://arxiv.org/abs/2612.22341",
-      "published": "2026-12-14",
+      "abstract": "Temporal interaction networks in domains like online communication and financial transactions often arrive as unbounded streams of time-stamped events. While real-time access is critical for analytics, releasing raw streams raises privacy concerns. A common workaround is to use data-driven temporal network generators to produce synthetic streams as surrogates. However, existing temporal network generators typically require offline training and offer no formal privacy guarantees for continual release. In this work, we present ShadowNet, a streaming framework for differentially private temporal network generation. ShadowNet decouples privacy from synthesis: a private learner maintains fading-memory statistics, while a public generator produces synthetic streams via post-processing. Joint accounting for decayed activity, event volume, and first appearances yields a horizon-independent event-level differential privacy guarantee: every finite release prefix satisfies the same bound with a fixed noise scale, which also implies privacy of the full countably infinite transcript. Evaluation on networks with up to 646M interactions shows ShadowNet preserves first-order structural and temporal properties with high throughput under strict privacy guarantees, where several baselines fail to scale.",
+      "url": "https://arxiv.org/abs/2612.24356",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CR",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.24356v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.2,
+      "score": 6.86,
+      "tldr_zh": "提出ShadowNet流式框架，在差分隐私下持续生成时序交互网络合成数据。",
+      "tldr": null,
+      "tags": [
+        "方法论",
+        "在线平台"
+      ],
+      "reason": "时序网络合成与隐私保护方法，对网络数据发布有工具价值但非社会机制研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.23885",
+      "source": "arxiv",
+      "title": "Quantifying and predicting independence in scientific careers",
+      "authors": [
+        "Bili Zheng",
+        "Ana C. M. Brito",
+        "Filipi N. Silva",
+        "Satyaki Sikdar",
+        "Diego R. Amancio",
+        "Santo Fortunato"
+      ],
+      "abstract": "A pivotal moment in the career of a scientist is when they move from a \"muscle\" role, where they mostly execute tasks that are defined by others, to a \"brain\" role, where they contribute some of the key ideas underlying their projects or even conceive the whole project design and goals. Identifying the onset of such transition is critical for our understanding of career dynamics in science. We trace the emergence and persistence of scientific independence across 569,468 careers using a method that estimates the role of each author in a publication. We find that more than 20% of scientists never become independent, with life scientists being much more successful at achieving independence than social scientists. Remarkably, less than 10% of scholars reach independence within 10 years from their first publication, while over 40% take longer than 20 years. A longitudinal analysis reveals that achieving independence has become easier over time. No significant difference between male and female scientists is observed. Highly cited scholars achieve independence substantially earlier than their peers. We find that most scholars who reach independence can sustain it over time, playing leadership roles in many of their papers from that moment on. Finally, we show that the moment when scientists achieve sustained independence is predictable from features of their scientific activity early on.",
+      "url": "https://arxiv.org/abs/2612.23885",
+      "published": "2026-12-15",
       "venue": "arXiv",
       "categories": [
         "physics.soc-ph",
-        "cs.SI",
-        "econ.GN"
+        "cs.DL",
+        "cs.SI"
       ],
-      "pdf_url": "https://arxiv.org/pdf/2612.22341v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.23885v1",
       "doi": null,
       "citations": 0,
-      "rule_score": 7.4,
-      "score": 7.37,
-      "tldr_zh": "结合瑞典GPS与登记数据，发现日常流动带来广泛但有选择性的知识暴露，超出静态空间机会。",
+      "rule_score": 5.5,
+      "score": 6.775,
+      "tldr_zh": "追踪56.9万科学家的职业轨迹，估计作者角色并发现超20%从未获得学术独立性。",
       "tldr": null,
       "tags": [
-        "城市与流动",
-        "数字痕迹"
+        "数字痕迹",
+        "方法论"
       ],
-      "reason": "用数字痕迹刻画城市流动与知识暴露，属城市与流动方向的计算社会科学实证。",
+      "reason": "大规模科研合作与职业网络的计算分析，对科学计量与网络研究有参考价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.24220",
+      "source": "arxiv",
+      "title": "The outbreak size in SIR-type models scales as $1-1/R_0^2$",
+      "authors": [
+        "Benjamin F. Maier"
+      ],
+      "abstract": "The final size of an epidemic outbreak in susceptible-infected-recovered (SIR) models is given by the solution of a transcendental equation, for which Kermack and McKendrick derived an approximation that is only valid close to the epidemic threshold. Here, we show that this equation can be expressed in terms of a logarithmic mean, so that classical inequalities between means yield closed-form bounds on the outbreak size $Ω$ as a function of the basic reproduction number $R_0$. The simplest of them is the lower bound $Ω=1-1/R_0^2$, which comes with a maximum relative error of 6% for any $R_0>1$, while sharper inequalities confine the outbreak size to an interval whose width is about 1% of its value. Based on the simplest bound, we find that the relative reduction in outbreak size is given by $(R_0^2-R_e^2)/[R_e^2(R_0^2-1)]$ when the reproduction number is decreased from $R_0$ to $R_e$, for instance, due to mitigation measures. This heuristic is accurate to within three percentage points for $R_0\\leq5$. We demonstrate that it remains accurate for a more complex, COVID-19-like disease model in an age-structured population that was calibrated with contact data of eight countries, where it slightly underestimates the reduction, which means that mitigation measures would be at least as effective as predicted. Using the same approximations of the logarithm, we further obtain closed-form solutions for the temporal evolution of an outbreak that yield the time of maximum prevalence with a relative error below 0.2%. Our results may be useful for quick first estimates in rapidly evolving situations.",
+      "url": "https://arxiv.org/abs/2612.24220",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "q-bio.PE",
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.24220v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 6.25,
+      "tldr_zh": "用对数均值不等式给出SIR模型最终爆发规模的闭式上下界，下界1-1/R0²误差不超过6%。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "方法论"
+      ],
+      "reason": "传播动力学理论结果，对复杂网络上的扩散建模有间接参考价值，但未涉及网络结构。",
       "backfill_date": null
     }
   ]

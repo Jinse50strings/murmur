@@ -1,0 +1,350 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T15:45:20+08:00",
+  "count": 10,
+  "counts": {
+    "sources": {
+      "arxiv": 121,
+      "openalex": 107
+    },
+    "unique": 228,
+    "new": 192,
+    "candidates": 18,
+    "selected": 10,
+    "fresh_selected": 10,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.24297",
+      "source": "arxiv",
+      "title": "Changes in Private Messaging Among Young Ukrainian Instagram Users Following Russia's Full-Scale Invasion of Ukraine",
+      "authors": [
+        "Olya Hakobyan",
+        "Oleksandra Symko",
+        "Nina Ziegenbein",
+        "Christine Kraus",
+        "Oleksii Ignatenko",
+        "Hanna Drimalla"
+      ],
+      "abstract": "Digital trace research has provided important insights into public discourse during armed conflict, but private interpersonal communication remains underexplored during major societal disruptions. We address this gap using privacy-preserving data donation to analyze four years of longitudinal Instagram data of 21 young Ukrainian Instagram users, covering more than 9000 chats alongside public Instagram activity. Using interrupted time-series analysis, we examine changes in communication intensity, timing and network structure around the full-scale invasion of Ukraine. Messaging activity increased immediately after the invasion, with the magnitude of the change rarely observed during the subsequent years. Changes in public activity were inconclusive and less robust to the observation window under the current data constraints. Beyond communication intensity, the invasion coincided with changes in the communication structure. During the six months after the invasion, the participants showed increasing slopes in nighttime activity and the number of weekly active chats, while their communication became progressively less concentrated in their most active chats. Participant-level analysis pointed to heterogeneity in the behavioral changes, showing that aggregate analysis may mask opposing individual responses. Finally, a post-hoc analysis of WhatsApp data from 29 German participants indicated that some changes around the invasion were not confined to those directly exposed to the conflict, although differences in sampling and platform characteristics limit direct comparisons. These findings extend digital trace research on societal crises from predominantly public reactions to private communication, simultaneously broadening the focus beyond activity volume to how communication is organized across time and the social network.",
+      "url": "https://arxiv.org/abs/2612.24297",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.CY",
+        "cs.HC"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.24297v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.6,
+      "score": 8.38,
+      "tldr_zh": "用21名乌克兰年轻用户的Instagram私信数据，发现入侵后消息量骤增且网络结构改变。",
+      "tldr": null,
+      "tags": [
+        "数字痕迹",
+        "社会网络",
+        "在线平台"
+      ],
+      "reason": "隐私保护数据捐赠结合中断时间序列，是数字痕迹研究社会冲击的实证范例。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.23115",
+      "source": "arxiv",
+      "title": "ClimateWeb: A Multimodal Graph Dataset of Authored and Received Climate Discourse on X",
+      "authors": [
+        "Ching-Yun Cheng",
+        "Chien-Yun Lin",
+        "Anh-Nhat Nguyen",
+        "Kexin Zhang",
+        "Isaac Bravo",
+        "Margret Keuper",
+        "Katharina Prasse"
+      ],
+      "abstract": "Climate change poses an unprecedented threat to global ecological stability and human society, demanding rapid and evidence-based solutions. Online climate communication plays a pivotal role in directing public focus and fostering engagement toward climate action, yet communicators lack evidence about how messages travel through heterogeneous and polarized online networks. To address this, we present ClimateWeb, a large-scale multimodal knowledge graph capturing image-bearing climate discourse on X (2019-2022), comprising 2,272,218 tweets, 2,784,446 replies, and 910,592 users with preserved interaction topology. ClimateWeb distinguishes each user's authored content from the content directed at them - the interplay that echo-chamber analysis requires - and enriches posts with sentiment, emotion, rhetorical style, named entities, topics, and image-derived visual labels, and users with actor types, communities, and brokerage roles. Key automatic annotations are validated against human-labeled reference sets; topics are assessed via coherence. We demonstrate ClimateWeb's utility through two example analyses: a study relating authored-received content gaps to community-level network isolation, and an engagement benchmark in which tabular foundation models match a full AutoGluon ensemble with 0.34% of the training labels. We release ClimateWeb in privacy-preserving form at https://climateweb.github.io/ .",
+      "url": "https://arxiv.org/abs/2612.23115",
+      "published": "2026-12-14",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23115v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.5,
+      "score": 8.275,
+      "tldr_zh": "发布X平台气候话语多模态图数据集，含227万推文与91万用户并保留互动拓扑。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "社会网络",
+        "文本计算"
+      ],
+      "reason": "大规模带互动拓扑的在线话语数据集，直接服务于回音室与传播研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.23611",
+      "source": "arxiv",
+      "title": "Emergence and Persistence of Cooperation in Social Dilemmas with Coevolving Opinions and Actions",
+      "authors": [
+        "Ella C. Davidson",
+        "Lorenzo Zino",
+        "Ming Cao",
+        "Mengbin Ye"
+      ],
+      "abstract": "We study the emergence and persistence of cooperation in social systems by introducing a mathematical model that captures the coevolution of opinions and actions for a population of players facing a social dilemma. Specifically, we assume each player participates in a public goods game, in which they decide whether to cooperate or defect. Simultaneously, players also hold and share opinions about which action they prefer. Following a game-theoretic process, players asynchronously seek to maximise their individual payoff by updating their action and opinion in response to the public-good incentive, social influence, and the desire to maintain consistency between their action and opinion. For undirected networks, we establish conditions under which the all-defection and all-cooperation consensus states are equilibria, and we derive an explicit region of attraction that illustrates how opinion sharing and a willingness to maintain self-consistency can jointly favour the emergence of cooperation. Under additional homogeneity assumptions, we further characterise the existence of equilibria in which cooperators and defectors coexist, and establish conditions for convergence to such equilibria. Finally, Monte Carlo simulations explore the persistence of cooperation, elucidating the role of the public-good incentive in protecting it.",
+      "url": "https://arxiv.org/abs/2612.23611",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "math.DS",
+        "cs.SI",
+        "eess.SY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23611v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 7.895,
+      "tldr_zh": "构建观点与行动协同演化的公共品博弈模型，给出全背叛与全合作状态持续的条件。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "仿真与ABM",
+        "扩散与传播"
+      ],
+      "reason": "网络上的观点-行为协同演化与合作的涌现，属于复杂网络与社会动力学核心议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.23693",
+      "source": "arxiv",
+      "title": "Distance-Decaying Core Decomposition",
+      "authors": [
+        "Fanchen Bu",
+        "Atsushi Miyauchi",
+        "Yeongho Kim",
+        "Jaewan Chun",
+        "Kijung Shin",
+        "Francesco Bonchi"
+      ],
+      "abstract": "Classical $k$-cores are computationally efficient but capture only immediate connections (i.e., neighbors). Distance-generalized cores (Bonchi et al., SIGMOD 2019) incorporate multi-hop neighbors but weight all hops equally, contrary to evidence and intuition that influence weakens with distance. We propose distance-decaying cores, a cohesive subgraph model that captures diminishing influence with distance and generalizes both $k$-cores and distance-generalized cores. We consider the corresponding core decomposition. To avoid repeatedly computing all-pairs shortest paths, we propose BiFiPeel, an exact algorithm that limits recomputation to small subsets of nodes. Experiments show that distance-decaying cores show more realistic behavior compared to existing models, overall outperforming existing models in downstream applications such as influential node identification, dense subgraph discovery, and shortest path estimation, and BiFiPeel achieves significant speedups (on average $46.2\\times$ and up to $261.8\\times$) compared to the naive algorithm.",
+      "url": "https://arxiv.org/abs/2612.23693",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "cs.DS",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23693v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 7.75,
+      "tldr_zh": "提出距离衰减核分解模型，影响力随跳数衰减，并给出BiFiPeel精确算法，实验优于现有模型。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "网络凝聚子图与核分解的新模型和算法，属复杂网络方法学贡献。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.24673",
+      "source": "arxiv",
+      "title": "The Polarization Barrier: Critical Dynamics of Political Alternatives",
+      "authors": [
+        "Nuno Crokidakis",
+        "Jaime L. C. da C. Filho"
+      ],
+      "abstract": "We propose a minimal dynamical model to investigate the viability of alternative political forces in polarized electoral systems. The model consists of two coupled nonlinear differential equations describing the coevolution of political polarization and support for an alternative. The stationary analysis reveals three distinct regimes, separated by two critical thresholds: a polarized state, a coexistence regime and an alternative-dominated state. The first threshold defines a polarization barrier that an initially marginal alternative must overcome to achieve self-sustained growth near the polarized equilibrium. Both thresholds exhibit critical slowing down, with divergent relaxation times and algebraic relaxation at criticality. The local invasion threshold associated with the polarization barrier is shown to persist under a broader class of nonlinear coupling functions. Furthermore, the analysis of transient trajectories reveals that an asymptotically nonviable alternative may temporarily outperform a viable one. Our results thus highlight a fundamental distinction between long-term political viability and electoral performance over finite time horizons, providing a possible collective mechanism for understanding the difficulties faced by political alternatives in polarized environments.",
+      "url": "https://arxiv.org/abs/2612.24673",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cond-mat.stat-mech",
+        "cs.SI",
+        "nlin.AO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.24673v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.7,
+      "score": 7.335,
+      "tldr_zh": "用两方程动力学模型刻画极化与替代政治力量支持的共演化，识别极化壁垒与临界阈值。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "仿真与ABM"
+      ],
+      "reason": "极化动力学与临界转变的建模，与舆论极化研究直接相关。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.23998",
+      "source": "arxiv",
+      "title": "A Hegselmann-Krause Chain with Cubic Freezing Time",
+      "authors": [
+        "Qilin Ye",
+        "Ashish Goel"
+      ],
+      "abstract": "In the one-dimensional Hegselmann-Krause model, agents sit on the real line, and in each round, every agent moves to the average location of all agents within distance $1$ of it. Sooner or later, no agent moves anymore, and we say that the system freezes. It is known that a system of $n$ agents freezes within $O(n^3)$ rounds, and that some systems of $n$ agents take $Ω(n^2)$ rounds to freeze. We close this gap by exhibiting a simple starting configuration of $n$ agents that takes $Ω(n^3)$ rounds to freeze.",
+      "url": "https://arxiv.org/abs/2612.23998",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "cs.DS",
+        "cs.GT",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23998v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 7.25,
+      "tldr_zh": "构造n个智能体的初始配置，使一维Hegselmann-Krause模型需Ω(n³)轮才冻结，闭合了上界差距。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "仿真与ABM"
+      ],
+      "reason": "观点动力学经典模型的收敛时间下界结果，对舆论极化与ABM研究有理论价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.25052",
+      "source": "arxiv",
+      "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
+      "authors": [
+        "Luisa Porzio",
+        "Ali Aghazadeh Ardebili",
+        "Francesco Gariboldi",
+        "Anthony Tricarico",
+        "Massimo Stella"
+      ],
+      "abstract": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 LLMs within the Math Education Digital Shadows framework. Design, methodology, approach - Across male- and female-coded personas, we compare: (i) psychometric responses (AMAS and MSEAQ); (ii) free associations captured via behavioural forma mentis networks; (iii) math-solving accuracy and confidence. A pooled regression compares the gender difference with the difference associated with explicit dislike of mathematics. Findings - Gender differences were limited across psychometric instruments: 6 of 28 model-scale comparisons were nominally significant. Female-coded personas expressed slightly more negative valence towards mathematics than male-coded personas (33.3% versus 30.0%; Cramer's V = 0.035), with no comparable difference for science. Explicit dislike of mathematics was associated with a substantially larger shift in anxiety-related responses than gender (8.6 versus 1.0 points), whereas mathematical accuracy and confidence showed no consistent gender separation. Originality, value - A cross-modal audit asks whether a conclusion survives when the representation changes. These findings show that math-related gender bias is not a fixed feature of LLMs: whether it emerges depends on which model is tested and, crucially, on how its responses are measured.",
+      "url": "https://arxiv.org/abs/2612.25052",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.25052v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 4.2,
+      "score": 7.21,
+      "tldr_zh": "用14个LLM生成性别化数字人格，测量数学相关性别偏见与焦虑，发现心理测量差异有限。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "文本计算"
+      ],
+      "reason": "LLM智能体的人格化偏见测量，对计算社会科学中的LLM社会模拟与偏见研究有方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.24356",
+      "source": "arxiv",
+      "title": "ShadowNet: Streaming Differentially Private Temporal Network Generation",
+      "authors": [
+        "Lutz Oettershagen"
+      ],
+      "abstract": "Temporal interaction networks in domains like online communication and financial transactions often arrive as unbounded streams of time-stamped events. While real-time access is critical for analytics, releasing raw streams raises privacy concerns. A common workaround is to use data-driven temporal network generators to produce synthetic streams as surrogates. However, existing temporal network generators typically require offline training and offer no formal privacy guarantees for continual release. In this work, we present ShadowNet, a streaming framework for differentially private temporal network generation. ShadowNet decouples privacy from synthesis: a private learner maintains fading-memory statistics, while a public generator produces synthetic streams via post-processing. Joint accounting for decayed activity, event volume, and first appearances yields a horizon-independent event-level differential privacy guarantee: every finite release prefix satisfies the same bound with a fixed noise scale, which also implies privacy of the full countably infinite transcript. Evaluation on networks with up to 646M interactions shows ShadowNet preserves first-order structural and temporal properties with high throughput under strict privacy guarantees, where several baselines fail to scale.",
+      "url": "https://arxiv.org/abs/2612.24356",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CR",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.24356v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.2,
+      "score": 6.86,
+      "tldr_zh": "提出ShadowNet流式框架，在差分隐私下持续生成时序交互网络合成数据。",
+      "tldr": null,
+      "tags": [
+        "方法论",
+        "在线平台"
+      ],
+      "reason": "时序网络合成与隐私保护方法，对网络数据发布有工具价值但非社会机制研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.23885",
+      "source": "arxiv",
+      "title": "Quantifying and predicting independence in scientific careers",
+      "authors": [
+        "Bili Zheng",
+        "Ana C. M. Brito",
+        "Filipi N. Silva",
+        "Satyaki Sikdar",
+        "Diego R. Amancio",
+        "Santo Fortunato"
+      ],
+      "abstract": "A pivotal moment in the career of a scientist is when they move from a \"muscle\" role, where they mostly execute tasks that are defined by others, to a \"brain\" role, where they contribute some of the key ideas underlying their projects or even conceive the whole project design and goals. Identifying the onset of such transition is critical for our understanding of career dynamics in science. We trace the emergence and persistence of scientific independence across 569,468 careers using a method that estimates the role of each author in a publication. We find that more than 20% of scientists never become independent, with life scientists being much more successful at achieving independence than social scientists. Remarkably, less than 10% of scholars reach independence within 10 years from their first publication, while over 40% take longer than 20 years. A longitudinal analysis reveals that achieving independence has become easier over time. No significant difference between male and female scientists is observed. Highly cited scholars achieve independence substantially earlier than their peers. We find that most scholars who reach independence can sustain it over time, playing leadership roles in many of their papers from that moment on. Finally, we show that the moment when scientists achieve sustained independence is predictable from features of their scientific activity early on.",
+      "url": "https://arxiv.org/abs/2612.23885",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cs.DL",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.23885v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.5,
+      "score": 6.775,
+      "tldr_zh": "追踪56.9万科学家的职业轨迹，估计作者角色并发现超20%从未获得学术独立性。",
+      "tldr": null,
+      "tags": [
+        "数字痕迹",
+        "方法论"
+      ],
+      "reason": "大规模科研合作与职业网络的计算分析，对科学计量与网络研究有参考价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.24220",
+      "source": "arxiv",
+      "title": "The outbreak size in SIR-type models scales as $1-1/R_0^2$",
+      "authors": [
+        "Benjamin F. Maier"
+      ],
+      "abstract": "The final size of an epidemic outbreak in susceptible-infected-recovered (SIR) models is given by the solution of a transcendental equation, for which Kermack and McKendrick derived an approximation that is only valid close to the epidemic threshold. Here, we show that this equation can be expressed in terms of a logarithmic mean, so that classical inequalities between means yield closed-form bounds on the outbreak size $Ω$ as a function of the basic reproduction number $R_0$. The simplest of them is the lower bound $Ω=1-1/R_0^2$, which comes with a maximum relative error of 6% for any $R_0>1$, while sharper inequalities confine the outbreak size to an interval whose width is about 1% of its value. Based on the simplest bound, we find that the relative reduction in outbreak size is given by $(R_0^2-R_e^2)/[R_e^2(R_0^2-1)]$ when the reproduction number is decreased from $R_0$ to $R_e$, for instance, due to mitigation measures. This heuristic is accurate to within three percentage points for $R_0\\leq5$. We demonstrate that it remains accurate for a more complex, COVID-19-like disease model in an age-structured population that was calibrated with contact data of eight countries, where it slightly underestimates the reduction, which means that mitigation measures would be at least as effective as predicted. Using the same approximations of the logarithm, we further obtain closed-form solutions for the temporal evolution of an outbreak that yield the time of maximum prevalence with a relative error below 0.2%. Our results may be useful for quick first estimates in rapidly evolving situations.",
+      "url": "https://arxiv.org/abs/2612.24220",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "q-bio.PE",
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.24220v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 6.25,
+      "tldr_zh": "用对数均值不等式给出SIR模型最终爆发规模的闭式上下界，下界1-1/R0²误差不超过6%。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "方法论"
+      ],
+      "reason": "传播动力学理论结果，对复杂网络上的扩散建模有间接参考价值，但未涉及网络结构。",
+      "backfill_date": null
+    }
+  ]
+}
