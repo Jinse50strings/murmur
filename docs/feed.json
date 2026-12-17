@@ -1,86 +1,304 @@
 {
   "app": "Murmur",
   "version": 1,
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T07:12:50+08:00",
-  "count": 2,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T04:43:27+08:00",
+  "count": 9,
   "counts": {
     "sources": {
-      "arxiv": 102,
-      "openalex": 176
+      "arxiv": 105,
+      "openalex": 0
     },
-    "unique": 278,
-    "new": 231,
-    "candidates": 4,
-    "selected": 2,
-    "fresh_selected": 2,
-    "errors": 0
+    "unique": 105,
+    "new": 88,
+    "candidates": 17,
+    "selected": 9,
+    "fresh_selected": 9,
+    "errors": 1
   },
   "papers": [
     {
-      "id": "openalex:W7157805847",
-      "source": "openalex",
-      "title": "Group-based reputation dynamics generate tipping points and hysteresis in multiplayer indirect reciprocity",
+      "id": "arxiv:2612.26490",
+      "source": "arxiv",
+      "title": "Optimizing Expected Random-Walk Escape via Link Insertions",
       "authors": [
-        "Ming Wei",
-        "Xin Wang",
-        "Junyu Lu",
-        "Longzhao Liu",
-        "Yishen Jiang",
-        "Hongwei Zheng",
-        "Shaoting Tang",
-        "Feng Fu"
+        "Aristides Gionis",
+        "Alessio Mazzetto",
+        "Ilie Sarpe"
       ],
-      "abstract": "Cooperation in groups underpins collective responses to challenges from climate governance to public goods provision, yet how group-based reputation evaluation supports cooperation remains poorly understood. Multiplayer indirect reciprocity requires individuals to condition their behavior on the reputational profile of an entire group. Here we study linear public goods games with public, binary reputations. We identify a simple principle, “all good, help; lone bad, halt,” that supports evolutionarily stable cooperation at sufficiently small error rates for any fixed group size. This principle captures common features of the classical leading eight. Group interactions fundamentally change reputation dynamics. While the corresponding pairwise models are monostable, multiplayer systems exhibit bistability and hysteresis, with critical tipping points separating cooperative and defective regimes. Asymmetric assignment errors can hinder recovery, and larger groups narrow the basin of attraction of high reputation. Our results emphasize the importance of moving beyond pairwise interactions to understand the evolutionary stability of group cooperation and the barriers to its recovery.",
-      "url": "https://doi.org/10.1073/pnas.2627183123",
-      "published": "2026-12-15",
-      "venue": "Proceedings of the National Academy of Sciences",
-      "categories": [],
-      "pdf_url": null,
-      "doi": "https://doi.org/10.1073/pnas.2627183123",
-      "citations": 1,
-      "rule_score": 4.2,
-      "score": 7.71,
-      "tldr_zh": "研究群体声誉动态下的多人间接互惠，发现合作出现临界点与滞后效应。",
+      "abstract": "We study the problem of strategically adding links to a graph to reduce the separation between two groups of nodes, which we denote by $R$ and $B$. This problem has several applications, including in bridging polarized groups with opposite views and in the design of graph neural networks. While the general class of such problems is NP-hard, we show that under a novel objective capturing the expected one-step probability of reaching the opposite group, the problem can be solved in polynomial-time. We present a simple and efficient optimal greedy strategy. Remarkably, our method applies to both directed and undirected graphs and to a broad class of random-walk models, including simple random walks and personalized PageRank. We also show, both in theory and in practice, that our new objective is an effective proxy for established formulations based on hitting-time metrics. Our experiments demonstrate that our new algorithm matches or exceeds the solution quality of state-of-the-art methods, even though those methods target a different objective. At the same time, our method is up to four orders of magnitude faster than current methods and scales to networks with millions of edges beyond the reach of these methods.",
+      "url": "https://arxiv.org/abs/2612.26490",
+      "published": "2026-12-16",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.DS"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26490v1",
+      "doi": "10.1145/3862868.3871297",
+      "citations": 0,
+      "rule_score": 5.5,
+      "score": 7.775,
+      "tldr_zh": "研究通过加边降低两组节点间随机游走分离度，提出多项式时间贪心最优策略，可用于桥接极化群体。",
       "tldr": null,
       "tags": [
-        "仿真与ABM",
-        "扩散与传播",
-        "方法论"
+        "复杂网络",
+        "方法论",
+        "舆论与极化"
       ],
-      "reason": "群体声誉与合作的演化博弈模型，涉及临界点与滞后，对复杂网络上的合作动力学有方法价值。",
+      "reason": "给出可扩展的图干预优化方法，明确指向极化群体桥接，对网络干预研究有方法价值。",
       "backfill_date": null
     },
     {
-      "id": "openalex:W7240234559",
-      "source": "openalex",
-      "title": "How Linguistic, Visual, and Audio Styles Perform Populism: A Multimodal, Computational Analysis of Campaign Videos on Instagram",
+      "id": "arxiv:2612.25617",
+      "source": "arxiv",
+      "title": "TACTIC: Routing Collective Intelligence for Evidence-Efficient Transportation Planning",
       "authors": [
-        "Chingching Chang",
-        "Yuan Hsiao",
-        "Mu-Jung Cho",
-        "Hen‐Hsen Huang",
-        "Chieh-Ching Chen",
-        "An-Ting Hsieh"
+        "Muhammad Shajid Shahriar"
       ],
-      "abstract": "Research on populism has identified stylistic performances in multiple modalities, yet few studies jointly analyze text, image, and audio; instead, they tend to rely on still images and human coding. To address these gaps, the authors undertake a multimodal, computational analysis of 2024 campaign videos by U.S. Senate candidates on Instagram. An inductive assessment of the linguistic features of candidates’ speeches, visual features of their facial expressions, and acoustic–prosodic features of their voices establishes distinct linguistic, visual, and audio styles, associated variously with populist appeals. Comparing each modality’s predictive power reveals that when content (topics) and style are modeled jointly, two linguistic styles (anxious, combative) and one visual style (expressive) co-occur with populist appeals. Yet among populist videos, these styles are not associated with greater engagement, whereas among nonpopulist videos, some are associated with lower engagement.",
-      "url": "https://doi.org/10.1177/08944393261516826",
+      "abstract": "Fragmented public discourse presents an information-routing problem: individual contributions may describe experiences, causes, remedies or supporting evidence, yet engagement volume alone does not reveal how these contributions connect or when additional information becomes redundant. This study introduces TACTIC (Topological Analysis of Collective Transportation Intelligence for Cost-Efficient Planning), a tiki-taka-inspired multilayer information-network framework for evidence-efficient transportation planning. Using three months of Road Planners Bangladesh discourse, the study analyzes 2,071 evidence units across 492 threads through semantic flow motifs, decision-state reachability, topological diagnostics, entropy-weighted prioritization and nested evidence packages. Problem-Solution-Implementation and Cause-Solution-Implementation sequences showed positive deviations under 500 thread-length-preserving permutations, but none of the six tested patterns remained significant after Holm adjustment. Under the fixed six-step network specification, 234 threads (47.6%) satisfied the modeled decision-sink reachability criterion. Structural rankings agreed more closely with evidence-unit frequency (Kendall's tau = 0.905) than with thread frequency (tau = 0.524). Human-authored posts and comments preserved all three leading topics and maintained high agreement with the full ranking (tau = 0.905), while avoiding 9.4% of modeled analytical burden. TACTIC supports information-network analysis and evidence triage rather than causal inference, population-level estimation or automatic project selection. The findings motivate more targeted preliminary investigation without establishing monetary savings or externally validated decision accuracy.",
+      "url": "https://arxiv.org/abs/2612.25617",
       "published": "2026-12-15",
-      "venue": "Social Science Computer Review",
-      "categories": [],
-      "pdf_url": null,
-      "doi": "https://doi.org/10.1177/08944393261516826",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.25617v1",
+      "doi": null,
       "citations": 0,
-      "rule_score": 3.5,
-      "score": 7.675,
-      "tldr_zh": "对2024年美国参议员竞选Instagram视频做多模态计算分析，识别与民粹诉求相关的语言、视觉与音频风格。",
+      "rule_score": 6.9,
+      "score": 7.345,
+      "tldr_zh": "构建多层信息网络框架分析孟加拉道路规划论坛讨论，用语义流模体与熵加权识别证据冗余并优化信息路由。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "文本计算",
+        "方法论"
+      ],
+      "reason": "将网络拓扑与文本语义结合用于在线公共讨论的信息路由，对计算社会科学读者有方法参考价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.26238",
+      "source": "arxiv",
+      "title": "Predicting a National Survey Without Its Data",
+      "authors": [
+        "Jose Luis Florez",
+        "Veronica Lezana"
+      ],
+      "abstract": "We evaluate the predictive fidelity of DeepMimic, a synthetic-sociology platform that builds populations of large-language-model respondents conditioned on generated life histories, against the July 2026 Consumer Confidence survey of the Spanish Centro de Investigaciones Sociológicas (CIS, study 3575). The synthetic sample (20,000 respondents) was produced without any information from that survey, and the survey is used exactly as published, with its official weights and no adjustment by the authors. The comparison covers 22 variables and 124 response categories: household economic situation and expectations, and the full sociodemographic profile. Questions on the national economy, the labour market and prices are excluded, because such assessments are known to be conditioned by partisanship and the CIS sample does not reproduce the political composition of the electorate: recalled 2023 vote over-represents the governing party by ten points. On the retained variables the prediction shares 98.1% of each response distribution with the survey (mean overlap index), 21 of the 22 variables reach very high similarity, the correlation between predicted and observed category shares is 0.999, the mean absolute error is 0.66 percentage points, 95% of all categories fall within two points, and the most frequent answer is the same in all 22 variables. These results show that DeepMimic's synthetic estimation procedure can be used to estimate the results of the CIS survey accurately, and support synthetic sociology as a powerful technique for social research.",
+      "url": "https://arxiv.org/abs/2612.26238",
+      "published": "2026-12-16",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26238v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.5,
+      "score": 7.275,
+      "tldr_zh": "用LLM合成人口平台在无调查数据条件下预测西班牙消费者信心调查，比较22个变量与124个类别的预测保真度。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "方法论",
+        "仿真与ABM"
+      ],
+      "reason": "检验LLM合成社会调查的预测效度，对计算社会科学中LLM模拟方法有直接评估价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.26204",
+      "source": "arxiv",
+      "title": "Circular Communities in Weighted Directed Networks: Detection, Composition, and Orientation with Economic Dominance Theory",
+      "authors": [
+        "Didier Lebert"
+      ],
+      "abstract": "Economic networks are shaped not only by the flows they exchange, but also by the circuits through which dependence returns to its starting point. Economic Dominance Theory (EDT), initiated by Lantner, measures this circular interdependence through the determinant of a normalized matrix of directed relations. This paper develops that foundation into a coherent method for detecting and interpreting circular communities. It first identifies the relations that sustain feedback and uses them to construct partitions. Arc removal, Schur-complement merging, and a hybrid procedure explore complementary arrangements of blocks; a common criterion selects the partitions that internalize the greatest excess circularity relative to a uniform reference over ordered pairs. The method then opens the resulting structures from within: closed walks are distinguished by length, circularity is allocated exactly among the arcs and nodes that carry it, and its antisymmetric component reveals the orientation of returns and the circulatory roles of nodes. The same four-node example accompanies the formal argument throughout. Applications to 42 economics journals, the cat cortex, international trade in vehicle parts and electricity, and a world input-output table illustrate how circular communities differ from groupings based on exchange volume alone. In the citation network, a small economic-history group carries a striking share of internalized feedback; the odd-length reading reveals different geographical and functional organizations; and the allocated current shows how strongly circulating networks can remain weakly oriented. Together, these developments make EDT a practical framework for locating communities and explaining the feedback structures that hold them together.",
+      "url": "https://arxiv.org/abs/2612.26204",
+      "published": "2026-12-16",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26204v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 6.81,
+      "tldr_zh": "基于经济支配理论提出加权有向网络中循环社区的检测与定向方法，识别维持反馈的关系并划分社区。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "面向加权有向网络的社区检测新方法，对复杂网络方法读者有参考价值，但应用限于经济网络。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.26263",
+      "source": "arxiv",
+      "title": "Bloc-Conditional Event States: Measuring Cross-Coverage Divergence for Threat-Intelligence Analysis",
+      "authors": [
+        "Maryam Fooladi",
+        "Federico Bottino"
+      ],
+      "abstract": "We propose a content-level measurement of cross-bloc framing divergence in news coverage of contested events, built on the event-state (rho_e) formalism of Bottino et al. (2026). For a given event, outlets are aggregated into editorially coherent blocs, and each bloc is represented by a density matrix rho_bloc on a 15-dimensional framing space. The trace distance D(rho_state, rho_mainstream) measures cross-bloc divergence; benchmarking it against the within-Western polarization D(rho_right, rho_left) controls for editorial variation. The top eigenvector of (rho_state - rho_mainstream) attributes divergence to specific framing axes. Two case studies (Hormuz blockade 2026, n = 16; Navalny death 2024, n = 14) demonstrate the construction. The work positions D(rho_state, rho_mainstream) as a content-level observable of potential interest to threat-intelligence workflows that currently rely on source-level features.",
+      "url": "https://arxiv.org/abs/2612.26263",
+      "published": "2026-12-16",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26263v1",
+      "doi": "10.5281/zenodo.20396408",
+      "citations": 0,
+      "rule_score": 5.7,
+      "score": 6.785,
+      "tldr_zh": "提出基于密度矩阵的跨阵营新闻框架分歧度量，用迹距离比较不同媒体集团对争议事件的报道差异。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "文本计算",
+        "方法论"
+      ],
+      "reason": "提供跨阵营框架分歧的量化测量方法，与舆论极化研究相关，但案例规模较小。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.26624",
+      "source": "arxiv",
+      "title": "Fundamentals of Topological Deep Learning: Domains, Operators, and Architectures",
+      "authors": [
+        "Mustafa Hajij",
+        "Vincent P. Grande",
+        "Theodore Papamarkou",
+        "Tolga Birdal",
+        "Michael T. Schaub"
+      ],
+      "abstract": "Topological deep learning (TDL) is the mathematical and computational framework that studies representation learning on domains equipped with higher-order relational and topological structure. In this book, we establish its foundations as a learning model specified by three coupled mathematical components: the computational domain that encodes the entities and their multi-level relations, the signals (or cochains) defined as functions on the cells of that domain, and the operators or computation that transform and propagate those signals along the domain's structural incidences.",
+      "url": "https://arxiv.org/abs/2612.26624",
+      "published": "2026-12-16",
+      "venue": "arXiv",
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "cs.SI",
+        "math.AT",
+        "stat.ML"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26624v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 6.75,
+      "tldr_zh": "系统梳理拓扑深度学习的基础框架，将学习模型分解为计算域、信号与算子三部分。",
+      "tldr": null,
+      "tags": [
+        "方法论",
+        "复杂网络"
+      ],
+      "reason": "高阶关系与拓扑结构的表示学习框架，对复杂网络的高阶建模有方法参考价值，但非社会网络实证研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.26457",
+      "source": "arxiv",
+      "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
+      "authors": [
+        "Jinguang Gu",
+        "Zixiang Meng",
+        "Haijiang Liu"
+      ],
+      "abstract": "Large-scale value surveys inform research and policy but are costly and time-intensive. Advances in large language models (LLMs) enable efficient automatic prediction of group-level response distributions for preliminary testing. Prior work explores prompting and fine-tuning language models for simulation, yet rarely exploits the hierarchical semantic structure of options as an optimization signal for more accurate predictions. To investigate this signal, we introduce the Semantic Coarse-to-Fine Framework (SemC2F) for cross-national survey distribution prediction. SemC2F first adaptively groups related options to construct their semantic structure, and then applies two-stage optimization to sequentially learn high-order semantics and finer within-group differences. Across five models on World Values Survey Wave~7 (63 countries), SemC2F achieves the best overall distributional alignment, improving one minus Jensen--Shannon distance (1-JSD) by 3%--10% and reducing Earth Mover's Distance (EMD) by 2%--20% on average over baselines. Protocol analyses further show that full-parameter-to-Low-Rank Adaptation (LoRA) training best balances efficiency and alignment, while pairing coarse-stage JSD with fine-stage Kullback--Leibler divergence yields the optimal loss configuration. Although unseen questions remain challenging, SemC2F offers a practical and cost-effective auxiliary tool for cross-national survey response estimation.",
+      "url": "https://arxiv.org/abs/2612.26457",
+      "published": "2026-12-16",
+      "venue": "arXiv",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26457v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 3.7,
+      "score": 6.685,
+      "tldr_zh": "提出语义由粗到细框架，利用选项层级语义结构提升跨国调查群体响应分布的LLM预测精度。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "文本计算",
+        "方法论"
+      ],
+      "reason": "用LLM模拟群体调查响应，属计算社会科学中的社会模拟与文本方法，但非网络结构研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.25452",
+      "source": "arxiv",
+      "title": "Mean crowding bounds the epidemic threshold: spatial heterogeneity in a virtual outbreak",
+      "authors": [
+        "Gabriel V. Vian",
+        "Denise Cammarota",
+        "Roberto A. Kraenkel"
+      ],
+      "abstract": "In 2005 a programming error allowed a lethal effect, transmitted by proximity, to escape from a raid in the online game World of Warcraft and to spread through the capital cities of the game. Unlike real infectious diseases, the transmission rule of this effect is fully documented, both in time and in distance. If we treat the city of Ironforge as well-mixed, the documented number of players together with this rule gives a basic reproduction number $\\Rz = 0.25$, below the classical epidemic threshold. In this work, we describe the density of players as the intensity of a shot-noise Cox process centered on the 114 service characters that we located on the game maps. Players move by a Metropolis walk which keeps the crowds in place and $\\Rz$ is obtained as the spectral radius of the next-generation operator. When the transmission weight is fixed, we find that $\\Rz$ decreases with mobility but stays above an annealed value set by the mean crowding. This quantity is a second moment of the density and it has a role similar to $\\langle k^2\\rangle/\\langle k\\rangle$ in networks. For Ironforge the mean crowding is about four times the average density, and we obtain $\\Rz$ in the 1.45--2.42 range depending on how the contact disc is mixed, with $\\Rz \\approx 1.8$ when the turnover of the disc is estimated from the walk. About a 25\\% of the players are in places where one infected character more than replaces itself, and these places cover less than 4\\% of the area. Since there is no immunity, the epidemic becomes endemic, with about 4\\% of the players infected at any given time and close to nine out of ten infections taking place inside the crowds. We also find that whether a single introduction grows into an epidemic depends strongly on where in the city it occurs.",
+      "url": "https://arxiv.org/abs/2612.25452",
+      "published": "2026-12-15",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "q-bio.PE"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.25452v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 6.31,
+      "tldr_zh": "以魔兽世界虚拟疫情为案例，用空间异质性与随机游走模型解释为何基本再生数低于阈值仍发生扩散。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "仿真与ABM",
+        "复杂网络"
+      ],
+      "reason": "涉及传播阈值与空间异质性，对扩散建模读者有启发，但属虚拟游戏场景的物理式建模。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.26508",
+      "source": "arxiv",
+      "title": "Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations",
+      "authors": [
+        "Fanchen Bu",
+        "Soo Yong Lee",
+        "Kijung Shin"
+      ],
+      "abstract": "Many real-world problems can be formulated on graphs by identifying the relevant entities, their relationships, and the desired outcomes. Such a formulation helps decision makers understand how the connections among entities affect their desired outcomes. Pairs of problem descriptions and reference graph formulations are useful in several settings. For example, instructors can use these pairs to create graph-modeling exercises with reference answers, and researchers can use them as training data for models that extract graph objectives from text. Yet few collections offer such description-formulation pairs. To this end, we present Problem2Graph, a dataset of 324 synthetic problem descriptions grounded in 54 real-world application scenarios. The descriptions are written in three genres (operational emails, team conversations, and meeting notes). Each description comes with a reference graph formulation that specifies what the nodes and edges represent and which graph objectives the decision calls for. We also provide the generation pipeline so users can extend the dataset with new scenarios and new problems. To make the descriptions realistic and faithful to their formulations, we ground each scenario in published references and specify the reference graph formulation before drafting each description. Our generation pipeline assigns writing, rephrasing, and refinement to different models, two of which also independently review each problem description. As a final quality-control criterion, we require two models not involved in generation to independently recover the intended objectives from every problem description.",
+      "url": "https://arxiv.org/abs/2612.26508",
+      "published": "2026-12-16",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CL",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.26508v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 6.25,
+      "tldr_zh": "构建324条真实场景问题描述与参考图建模配对的数据集，可用于图建模教学与文本到图抽取训练。",
       "tldr": null,
       "tags": [
         "文本计算",
-        "在线平台",
-        "舆论与极化"
+        "方法论"
       ],
-      "reason": "多模态计算分析政治传播与民粹风格，直接相关于在线平台上的舆论与文本计算研究。",
+      "reason": "图建模与文本到图形式化的数据集，与网络建模方法相关但偏通用问题建模而非社会网络。",
       "backfill_date": null
     }
   ]
