@@ -1,16 +1,16 @@
 {
   "app": "Murmur",
   "version": 1,
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T03:55:57+08:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:15:29+08:00",
   "count": 0,
   "counts": {
     "sources": {
-      "arxiv": 63,
+      "arxiv": 0,
       "openalex": 0
     },
-    "unique": 63,
-    "new": 39,
+    "unique": 0,
+    "new": 0,
     "candidates": 0,
     "selected": 0,
     "fresh_selected": 0,
