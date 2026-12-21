@@ -1,0 +1,81 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:13:13+08:00",
+  "count": 2,
+  "counts": {
+    "sources": {
+      "arxiv": 0,
+      "openalex": 176
+    },
+    "unique": 176,
+    "new": 176,
+    "candidates": 12,
+    "selected": 2,
+    "fresh_selected": 2,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "openalex:W7252828378",
+      "source": "openalex",
+      "title": "Polarization through homophily. A generative algorithm",
+      "authors": [
+        "Daniel Mayerhoffer",
+        "Moritz A. Schulz",
+        "Simon Scheller",
+        "J. B. Schulz"
+      ],
+      "abstract": "This paper presents a generative algorithm for simulating network polarization based on attitudinal homophily, that is, the tendency to connect to others with similar attitudes as oneself. To do so, it applies the notion of preferential attachment to node properties other than degree, aiding intuitive communication within and beyond the network science community. The algorithm works with one or more flexibly weighted attitude dimensions, heterogeneous populations. The generated networks commonly share features of real-world social networks such as (weak) small-worldiness. They can contribute to how-possibly explanations of stylized empirical facts, especially when empirical network data is missing. An example on polarization in Germany on migration attitudes is used to illustrate this. We find that homophily can generate patterns resembling empirically reported polarization and individual perceptions, such as viewing one’s own opinion as moderate, over-estimating the actual level of societal polarization, and dwindling open-mindedness towards others with different attitudes.",
+      "url": "https://doi.org/10.1017/nws.2026.10051",
+      "published": "2026-12-18",
+      "venue": "Network Science",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1017/nws.2026.10051",
+      "citations": 0,
+      "rule_score": 8.0,
+      "score": 8.9,
+      "tldr_zh": "提出基于态度同质性的优先连接生成算法，可模拟多维态度网络极化并复现小世界特征。",
+      "tldr": null,
+      "tags": [
+        "仿真与ABM",
+        "舆论与极化",
+        "社会网络"
+      ],
+      "reason": "直接面向网络极化与同质性机制，提供可复用的生成模型，对计算社会科学读者有明确方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7154709478",
+      "source": "openalex",
+      "title": "Rate heterogeneity unifies first-passage-time distributions in molecular diffusion and bursty human dynamics",
+      "authors": [
+        "Morten Møller",
+        "Philipp Rahe",
+        "Sadegh Ghaderzadeh",
+        "Elena Besley",
+        "Philip Moriarty"
+      ],
+      "abstract": "Processes involving bursts of activity separated by quiescent periods occur across diverse systems and scales. In human dynamics, these phenomena have been described by power-law interevent time distributions, [Formula: see text], with putative universality classes [Formula: see text] and [Formula: see text] having been proposed and debated. We map this problem onto a canonical first-passage-time setting: molecular diffusion detected via tunnel current pulses in a scanning tunneling microscope. A broad distribution of hopping rates, directly analogous to the temporal heterogeneity invoked in models of human bursty dynamics, results from the tip-mediated potential energy landscape. The resulting interpulse time distributions exhibit the same apparent truncated power-law form as reported for email communication, web browsing, and library loans. Maximum likelihood estimation and model comparison favor a Kohlrausch-Williams-Watts-tempered power law, [Formula: see text], with [Formula: see text]. Kinetic Monte Carlo simulations confirm that the time-limited [Formula: see text] scaling arises from rate heterogeneity and not scale invariance.",
+      "url": "https://doi.org/10.1126/sciadv.aei1048",
+      "published": "2026-12-18",
+      "venue": "Science Advances",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1126/sciadv.aei1048",
+      "citations": 1,
+      "rule_score": 5.9,
+      "score": 5.795,
+      "tldr_zh": "将人类爆发式活动的重尾间隔分布映射到分子扩散首达时间，用统一速率异质性解释其普适形式。",
+      "tldr": null,
+      "tags": [
+        "方法论",
+        "复杂网络"
+      ],
+      "reason": "涉及人类行为时间动力学与重尾分布建模，与复杂网络/数字痕迹研究边缘相关，但主体是物理类比。",
+      "backfill_date": null
+    }
+  ]
+}
