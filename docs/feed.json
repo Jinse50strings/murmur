@@ -1,80 +1,346 @@
 {
   "app": "Murmur",
   "version": 1,
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T07:13:13+08:00",
-  "count": 2,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:38:38+08:00",
+  "count": 10,
   "counts": {
     "sources": {
-      "arxiv": 0,
-      "openalex": 176
+      "arxiv": 105,
+      "openalex": 140
     },
-    "unique": 176,
-    "new": 176,
-    "candidates": 12,
-    "selected": 2,
-    "fresh_selected": 2,
+    "unique": 245,
+    "new": 243,
+    "candidates": 44,
+    "selected": 10,
+    "fresh_selected": 10,
     "errors": 0
   },
   "papers": [
     {
-      "id": "openalex:W7252828378",
-      "source": "openalex",
-      "title": "Polarization through homophily. A generative algorithm",
+      "id": "arxiv:2612.33160",
+      "source": "arxiv",
+      "title": "A systematic map of binary-state dynamics on networks",
       "authors": [
-        "Daniel Mayerhoffer",
-        "Moritz A. Schulz",
-        "Simon Scheller",
-        "J. B. Schulz"
+        "Javier Ureña-Carrion",
+        "Gerardo Iñiguez"
       ],
-      "abstract": "This paper presents a generative algorithm for simulating network polarization based on attitudinal homophily, that is, the tendency to connect to others with similar attitudes as oneself. To do so, it applies the notion of preferential attachment to node properties other than degree, aiding intuitive communication within and beyond the network science community. The algorithm works with one or more flexibly weighted attitude dimensions, heterogeneous populations. The generated networks commonly share features of real-world social networks such as (weak) small-worldiness. They can contribute to how-possibly explanations of stylized empirical facts, especially when empirical network data is missing. An example on polarization in Germany on migration attitudes is used to illustrate this. We find that homophily can generate patterns resembling empirically reported polarization and individual perceptions, such as viewing one’s own opinion as moderate, over-estimating the actual level of societal polarization, and dwindling open-mindedness towards others with different attitudes.",
-      "url": "https://doi.org/10.1017/nws.2026.10051",
-      "published": "2026-12-18",
-      "venue": "Network Science",
-      "categories": [],
-      "pdf_url": null,
-      "doi": "https://doi.org/10.1017/nws.2026.10051",
+      "abstract": "Spreading processes on networks, from epidemics and information transfer to voting dynamics, opinion formation, and social contagion, are commonly modelled by simple, binary rules dictating how a node moves between two states (e.g., susceptible and infected) given the states of their neighbours in the network. A handful of such mechanisms, including simple and complex contagion, voter-like imitation or Ising-like alignment, underpin decades of research. Despite their ubiquity, these models are often studied in isolation, leaving most combinations of infection and recovery processes unexplored. As a result, it remains unclear how general the behaviour of a given mechanism is, and to what extent it is dictated by network structure, model parameters, or initial conditions. Here we use approximate master equations, high-accuracy approximations of binary-state dynamics on networks, to systematically explore a broad parameter space where eight archetypal mechanisms act as potential infection and recovery processes. Despite the heterogeneity of this space, we find robust trends. Infectivity is highly modulated by sparse, moderate and dense topological regimes where, e.g., simple contagion goes from the least to most infectious mechanism as connectivity increases. The infection parameter captures a substantial share of the variation in infectivity across competing recoveries, and most of it once the recovery mechanism is fixed. Each mechanism also displays characteristic transitions between extinction, mixed and fully infected states in time. These regularities suggest a typology of spreading mechanisms that is robust to the choice of competing recovery mechanism. Our results provide a reference map of the landscape of binary-state dynamics on networks, with direct implications for model design, parameter selection, and the statistical identification of spreading mechanisms in empirical data.",
+      "url": "https://arxiv.org/abs/2612.33160",
+      "published": "2026-12-20",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "physics.app-ph",
+        "physics.comp-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.33160v1",
+      "doi": null,
       "citations": 0,
-      "rule_score": 8.0,
-      "score": 8.9,
-      "tldr_zh": "提出基于态度同质性的优先连接生成算法，可模拟多维态度网络极化并复现小世界特征。",
+      "rule_score": 7.6,
+      "score": 8.88,
+      "tldr_zh": "系统梳理网络上二元状态动力学（传染、投票、社会传染等）的模型组合，比较其行为由网络结构、参数还是初始条件主导。",
       "tldr": null,
       "tags": [
-        "仿真与ABM",
-        "舆论与极化",
-        "社会网络"
+        "复杂网络",
+        "扩散与传播",
+        "综述"
       ],
-      "reason": "直接面向网络极化与同质性机制，提供可复用的生成模型，对计算社会科学读者有明确方法价值。",
+      "reason": "对网络扩散与舆论动力学的模型空间做系统映射，是该领域重要的方法性综述。",
       "backfill_date": null
     },
     {
-      "id": "openalex:W7154709478",
-      "source": "openalex",
-      "title": "Rate heterogeneity unifies first-passage-time distributions in molecular diffusion and bursty human dynamics",
+      "id": "arxiv:2612.34333",
+      "source": "arxiv",
+      "title": "Encouraging Anticonformity Can Reduce Polarization in Divided Groups",
       "authors": [
-        "Morten Møller",
-        "Philipp Rahe",
-        "Sadegh Ghaderzadeh",
-        "Elena Besley",
-        "Philip Moriarty"
+        "Las Asimi Lumban Gaol Marbun",
+        "Arkadiusz Lipiecki",
+        "Barbara Kamińska",
+        "Katarzyna Sznajd-Weron",
+        "Mirta Galesic",
+        "Henrik Olsson",
+        "Sophie Lecheler",
+        "Gabriela Juncosa"
       ],
-      "abstract": "Processes involving bursts of activity separated by quiescent periods occur across diverse systems and scales. In human dynamics, these phenomena have been described by power-law interevent time distributions, [Formula: see text], with putative universality classes [Formula: see text] and [Formula: see text] having been proposed and debated. We map this problem onto a canonical first-passage-time setting: molecular diffusion detected via tunnel current pulses in a scanning tunneling microscope. A broad distribution of hopping rates, directly analogous to the temporal heterogeneity invoked in models of human bursty dynamics, results from the tip-mediated potential energy landscape. The resulting interpulse time distributions exhibit the same apparent truncated power-law form as reported for email communication, web browsing, and library loans. Maximum likelihood estimation and model comparison favor a Kohlrausch-Williams-Watts-tempered power law, [Formula: see text], with [Formula: see text]. Kinetic Monte Carlo simulations confirm that the time-limited [Formula: see text] scaling arises from rate heterogeneity and not scale invariance.",
-      "url": "https://doi.org/10.1126/sciadv.aei1048",
-      "published": "2026-12-18",
-      "venue": "Science Advances",
-      "categories": [],
-      "pdf_url": null,
-      "doi": "https://doi.org/10.1126/sciadv.aei1048",
-      "citations": 1,
-      "rule_score": 5.9,
-      "score": 5.795,
-      "tldr_zh": "将人类爆发式活动的重尾间隔分布映射到分子扩散首达时间，用统一速率异质性解释其普适形式。",
+      "abstract": "When a collective is divided between two conflicting options for solving a problem, it can be trapped in a highly polarized state, unable to reach a decision. This can occur even when a middle-ground option exists that could satisfy both factions. Interaction between factions with opposing beliefs can help reduce polarization, but it is difficult to facilitate in the real world. Here, we test an alternative approach: encouraging anticonformity, that is, encouraging people to express beliefs that differ from the majority view in their group. A recent computational model of belief dynamics (Lipiecki & Sznajd-Weron, 2025) predicted that anticonformity could reduce polarization by increasing support for middle-ground options. We tested this prediction and compared the effects of encouraging anticonformity with the effects of between-faction interactions and issue framing. In an online group experiment, $n=174$ groups of eight human participants expressed their beliefs about the best solution to a neighborhood dilemma. The dilemma had two extreme solutions and one middle-ground solution, and we framed it as either a nonpolitical or a political issue. Participants interacted with members of the same and/or different factions, and some received tips encouraging them to anticonform or conform. We found that between-faction interactions led to consensus at one of the extreme options, whereas encouraging anticonformity increased more support for the middle-ground option, even when the issue was framed as politically contentious.",
+      "url": "https://arxiv.org/abs/2612.34333",
+      "published": "2026-12-21",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.34333v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.7,
+      "score": 8.835,
+      "tldr_zh": "检验鼓励反从众能否降低群体极化：让成员表达偏离多数意见，增加对折中方案的支持。",
       "tldr": null,
       "tags": [
-        "方法论",
-        "复杂网络"
+        "舆论与极化",
+        "实验",
+        "仿真与ABM"
       ],
-      "reason": "涉及人类行为时间动力学与重尾分布建模，与复杂网络/数字痕迹研究边缘相关，但主体是物理类比。",
+      "reason": "直接研究群体极化与信念动力学，属计算社会科学核心议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.33458",
+      "source": "arxiv",
+      "title": "Characterizing urban mobility pattern shifts during holidays: connecting urban structure and network reorganization",
+      "authors": [
+        "Federico Bellisardi",
+        "Erjian Liu",
+        "Massimiliano Luca",
+        "Bruno Lepri",
+        "Mattia Mazzoli",
+        "José J. Ramasco"
+      ],
+      "abstract": "Urban mobility emerges from the interplay between human activity patterns and the spatial organization of cities. While the transition from working days to holidays relaxes routine activity constraints, little is known about how the resulting reorganization of mobility networks varies across cities and relates to their underlying urban structure. Here, we analyze geolocated social media data collected between 2015 and 2022 across 56 metropolitan areas worldwide, combining mobility network analysis, deep learning, and explainable artificial intelligence. We find substantial heterogeneity in the stability of mobility networks across temporal regimes, with flow overlap ranging from 63.6% to 88.3% and city rankings remaining largely consistent across spatial resolutions. Despite this heterogeneity, a city-scale Deep Gravity model reproduces working-day and holiday mobility flows with comparable accuracy. Changes in the explanatory importance of population, travel distance, and retail facilities are significantly associated with greater network reorganization, even after accounting for regional differences. Furthermore, cities preserving their mobility network structure tend to retain a similar hierarchy of urban attractors. Our findings establish temporal mobility stability as a multidimensional property of urban systems and provide a framework for understanding how the functional organization of cities shapes their mobility responses to recurrent changes in human activities. These insights have implications for urban planning and transport systems that account for the changing use of urban space across temporal contexts.",
+      "url": "https://arxiv.org/abs/2612.33458",
+      "published": "2026-12-20",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.33458v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 9.5,
+      "score": 8.475,
+      "tldr_zh": "用56个大都市区2015-2022年社交媒体定位数据，分析节假日城市流动网络重组，发现网络稳定性异质性大且城市排序跨尺度一致。",
+      "tldr": null,
+      "tags": [
+        "城市与流动",
+        "数字痕迹",
+        "社会网络"
+      ],
+      "reason": "直接研究城市流动网络的结构重组，属于计算社会科学与网络分析的核心应用。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.35091",
+      "source": "arxiv",
+      "title": "Bounded-confidence opinion dynamics on graphons",
+      "authors": [
+        "Alina Dubovskaya",
+        "Mason A. Porter"
+      ],
+      "abstract": "In bounded-confidence models (BCMs) of opinion dynamics, agents have continuous-valued opinions and agents that interact with each other adjust their opinions when they are sufficiently similar. In this paper, we develop an approach to study the Deffuant--Weisbuch (DW) BCM on a broad class of networks through a mean-field (MF) approximation on graphons, which are limiting objects of graph sequences and yield closed-form limiting descriptions of many popular network families. We derive an MF DW equation for an arbitrary graphon and use it to show that DW dynamics on any degree-homogeneous graphon coincides with the DW dynamics for a fully-mixed population. Our analysis thereby explains the qualitatively similar behavior of the DW model on many networks that appear to differ structurally from each other. We show that DW dynamics on large graphs are governed by the degree function of a graphon, and the DW model in the large-network limit thus evolves identically on dense and sparse graphs with the same normalized degree distributions. On heterogeneous networks, the network topology accelerates convergence and \"freezes\" the opinions of small-degree nodes with extreme opinions, while opinions are still changing elsewhere in a network. These frozen nodes are akin to the unsynchronized mass in chimera states of coupled oscillators. Using this insight, we refine the notion of an \"opinion cluster\". In our agent-based simulations, we also use graphon theory to distinguish between finite-size effects and ensemble-averaging artifacts, which cause the mean density across simulations on small graphs to be unrepresentative of any single simulation. Taken together, our results illustrate that using an MF DW description with graphons is a useful framework for the systematic study of BCM opinion dynamics on a wide variety of network topologies. See the manuscript file for a more detailed abstract.",
+      "url": "https://arxiv.org/abs/2612.35091",
+      "published": "2026-12-21",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.35091v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 8.6,
+      "score": 8.43,
+      "tldr_zh": "在graphon上建立Deffuant-Weisbuch有界信任模型的平均场方程，证明度齐次graphon上的动力学与完全混合群体一致。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "舆论与极化",
+        "方法论"
+      ],
+      "reason": "为网络上的舆论动力学提供可解析的图极限方法，对复杂网络与舆论研究有理论价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.34220",
+      "source": "arxiv",
+      "title": "Beyond Corrective Content: Social Hypergraphs for Misinformation Intervention",
+      "authors": [
+        "Xiaoming Wu",
+        "Yeqing Teng",
+        "Baoshui Jin",
+        "Jinquan Cai",
+        "Libo Qin",
+        "Rui Wang",
+        "Linhai Zhang",
+        "Weiyu Zhang"
+      ],
+      "abstract": "By the time misinformation is detected, users may already believe, discuss, or spread it. Post-exposure intervention therefore requires deciding which audiences to target, what corrections to deliver, and how to adapt as their responses evolve. While existing methods tackle this by tailoring persuasive arguments to individuals or broadcasting fact-checks, both remain content-centered rather than utilizing evolving social feedback to guide intervention. We address this limitation by formulating socially driven post-exposure intervention, where observable social signals within local social groups guide where and how to intervene over time. To anchor evolving social feedback to actionable intervention scopes, we represent local social groups as hyperedges in a social hypergraph, capturing within-group dynamics while preserving users shared across groups. Building on this representation, we instantiate a closed-loop LLM-agent simulation where an external Intervention Agent identifies risk hyperedges from observable stances, generates evidence-grounded group corrections, coordinates messages for shared users, and leverages prior intervention outcomes to refine later rounds. Across four misinformation datasets, our framework achieves the lowest simulated $\\mathrm{Trust}_{D7}$ among all compared methods, reducing it by 56-58% relative to no intervention. It also reduces $\\mathrm{SpreadRate}_{D7}$ by 49-84%.",
+      "url": "https://arxiv.org/abs/2612.34220",
+      "published": "2026-12-21",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CL",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.34220v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.2,
+      "score": 8.36,
+      "tldr_zh": "提出社会超图框架，用局部社交群体的可观测反馈指导错误信息暴露后的干预对象与内容选择。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "扩散与传播",
+        "社会网络"
+      ],
+      "reason": "面向在线平台错误信息干预，结合超图建模与社交反馈，属计算社会科学前沿问题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.33268",
+      "source": "arxiv",
+      "title": "A spiral of silence in temporal group interactions slows consensus and shifts it toward the majority",
+      "authors": [
+        "Christos Charalambous"
+      ],
+      "abstract": "People often keep quiet in a group when they expect the others to disagree. We study how this selective silence affects the merging of two opinion camps of unequal size when people meet in small groups that form, last and dissolve. In a meeting, members move to the mean of the opinions they hear if these lie within a confidence bound, so silent members are pulled but pull nobody. Members learn how much disagreement to expect from the voices they hear, never from silence, and speak less when they expect more. This norm's strength is calibrated to survey data. A person alone with $K-1$ members of the other camp can move them only if the confidence bound exceeds $d\\sqrt{2/K}$, where $d$ is the distance between the camps. This bound, known for fixed hypergraphs, also holds for groups that change in time and no matter who speaks. We prove that it is the exact threshold for consensus if each camp starts with a single opinion, groups mix at random and people decide independently whether to speak. In contact data from two schools and a workplace, the threshold with everyone speaking lies just below $d\\sqrt{2/K}$ for the largest groups in which one person meets only the other camp. Silence affects when the camps merge and where the final opinion lies, more than whether they merge. At the calibrated strength it barely moves the threshold, but it makes consensus two to three times slower near it and moves the final opinion toward the majority. Mostly because the minority keeps quiet when it first meets the other camp, its weight in the final opinion falls about a tenth below its share of the population, and by almost half under strong norms. Silence decides whether the camps merge in only two cases: when one or two people connect them, and when there is barely enough time to merge. A silence in which everyone expects disagreement lasts for a time that grows exponentially with the norm's strength.",
+      "url": "https://arxiv.org/abs/2612.33268",
+      "published": "2026-12-20",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cond-mat.stat-mech",
+        "cs.SI",
+        "nlin.AO"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.33268v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 8.25,
+      "tldr_zh": "构建时变小组互动中的沉默螺旋模型，发现选择性沉默会减缓共识并使其偏向多数方。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "仿真与ABM",
+        "社会网络"
+      ],
+      "reason": "直接研究群体互动中的意见动力学与沉默螺旋，属计算社会科学核心议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.35005",
+      "source": "arxiv",
+      "title": "A sociotechnical analysis of the influence of the Santos Dumont supercomputer on Brazilian scientific production and collaboration",
+      "authors": [
+        "Roger de Souza Passos",
+        "Antonio Tadeu Azevedo Gomes"
+      ],
+      "abstract": "The Santos Dumont supercomputer (SDumont) is a strategic research infrastructure in Brazil. Despite its role in promoting cutting-edge research, there is still no quantitative assessment of its impact on the Brazilian scientific community. Public investments in large-scale research infrastructures such as SDumont demand credible evaluation methods to inform policymakers, funding agencies, and infrastructure managers. However, it is difficult to quantify their impact, particularly structuring effects, i.e., how such infrastructures reshape scientific collaboration networks. This study proposes a statistical inference framework for network data to examine how infrastructures such as SDumont influence collaboration patterns. We constructed a weighted co-authorship network from 877 SDumont publications and 4018 external publications from the same user cohort (2016-2022). We measured changes in structural indices (e.g., giant component size, diameter, edge frequency) after removing SDumont publications and compared the observed changes with a reference distribution generated by removing equivalent samples of external publications using a cross-classified stratification design. Empirical results show that SDumont publications exert a statistically significant integrative effect on the network: they expand the giant connected component, reduce network fragmentation, shorten collaboration paths, and increase edge frequency. Notably, SDumont publications disproportionately introduce weak ties that bridge otherwise disjoint research groups. By framing a facility like SDumont as a factor that influences the structure of scientific collaboration networks, this study quantifies an impact dimension beyond tracking output volume, supporting evidence-based public investment in research infrastructures and national research capacity.",
+      "url": "https://arxiv.org/abs/2612.35005",
+      "published": "2026-12-21",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.CY",
+        "cs.DC"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.35005v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.6,
+      "score": 7.88,
+      "tldr_zh": "构建877篇SDumont论文的加权合作网络，用统计推断框架量化超级计算机对巴西科研合作网络结构的塑造作用。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "因果推断",
+        "方法论"
+      ],
+      "reason": "以合作网络与统计推断评估科研基础设施的结构性影响，属社会网络分析的方法与实证贡献。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.34435",
+      "source": "arxiv",
+      "title": "Who Steers the Mobility Wheel? The Role of Policy and Geopolitics in Shaping Scientific Migration",
+      "authors": [
+        "Anju Bhuiya",
+        "Abhijnan Chakraborty",
+        "Bivas Mitra",
+        "Akrati Saxena"
+      ],
+      "abstract": "Researchers move across institutions and countries as they build their careers,leaving traces of their mobility in publication affiliation records. Recent changes in immigration policies and research investments have renewed interest in how the geography of scientific mobility evolves. Understanding this requires tracing individual careers over decades and relating changes in destinations to research capacity and major policy and geopolitical events. However, bibliometric studies have mostly examined such events as isolated episodes, and few have analyzed research capacity and multiple events within a common longitudinal framework. Using OpenAlex publication records spanning 1970-2025, we reconstruct year-by-year country-affiliation trajectories for 4.5 million researchers across 228 countries. We classify researchers as non-mobile, emigrants, or returnees. We find that 79.9% of researchers never migrate, and that mobile researchers show higher scientific performance. Researchers remain at their first international destination after the first move, with retention highest in China and lowest in the USA and the UK. Since the mid-1990s, destination countries have become more diversified, accompanied by a decline in US dominance. China's share of global researcher inflows rose from 3.3% in 2000 to 16.7% in 2020. Regions with higher R&D intensity attract larger shares of mobile researchers. Shifts in mobility patterns also coincide with major geopolitical and policy developments. These findings highlight that scientific migration is shaped not only by individual career decisions but also by changing research, policy, and geopolitical environments.",
+      "url": "https://arxiv.org/abs/2612.34435",
+      "published": "2026-12-21",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.34435v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.4,
+      "score": 7.87,
+      "tldr_zh": "用OpenAlex 1970-2025年450万研究者轨迹，分析政策与地缘政治事件如何改变科研人员跨国流动的目的地格局。",
+      "tldr": null,
+      "tags": [
+        "城市与流动",
+        "数字痕迹",
+        "因果推断"
+      ],
+      "reason": "基于大规模文献数字痕迹重建科研流动网络，回应政策冲击下的流动变化，具实证价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7165626585",
+      "source": "openalex",
+      "title": "One country, multiple portraits: Representativeness in GPS-based mobility data is source-specific and spatially dependent",
+      "authors": [
+        "C B Vázquez Cabrera",
+        "Francisco Rowe",
+        "Miguel González-Leonardo",
+        "Juan Ignacio Vilchis-García",
+        "Elisa Omodei",
+        "Maribel Hernández-Rosales"
+      ],
+      "abstract": "Anonymised GPS-based mobile phone data are increasingly used to estimate population distribution and human mobility, supporting applications across disaster response, public health, urban planning and migration research. Yet whether these data fairly represent the populations they describe, particularly outside high-income countries, remains poorly understood. We quantify coverage bias for 2,469 municipalities in Mexico by comparing population estimates from Facebook and a multi-app aggregator (Veraset) against the 2020 Mexican Population Census. We find that the magnitude and spatial distribution of coverage bias differ substantially across sources. Facebook provides higher and more evenly distributed coverage, whereas the multi-app data concentrate coverage in larger, wealthier and more digitally connected places. Coverage bias is also spatially structured, with neighbouring municipalities showing similar levels of over- or under-coverage. Using explainable machine learning, we show that digital access and material resources are the dominant predictors of bias for the multi-app data, while demographic and population structure dominate for Facebook. Explicitly modelling spatial dependence improves the performance of statistical models for explaining bias and reveals that an appreciable share of spatial variation remains unexplained by observed covariates. These findings show that coverage bias is source-specific and spatially dependent, and provide a foundation for adjustments that improve the representativeness of MPD in unequal, data-scarce settings.",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag449",
+      "published": "2026-12-21",
+      "venue": "PNAS Nexus",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1093/pnasnexus/pgag449",
+      "citations": 1,
+      "rule_score": 6.6,
+      "score": 7.83,
+      "tldr_zh": "比较Facebook与多应用聚合GPS数据在墨西哥2469个市镇的覆盖偏差，发现偏差大小与空间分布因来源而异。",
+      "tldr": null,
+      "tags": [
+        "数字痕迹",
+        "城市与流动",
+        "方法论"
+      ],
+      "reason": "量化数字痕迹数据的代表性偏差，对移动性与城市研究有方法警示意义。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.34635",
+      "source": "arxiv",
+      "title": "A microcanonical approach to statistical validation of weighted networks",
+      "authors": [
+        "Giuseppe Glaviano",
+        "Salvatore Miccichè"
+      ],
+      "abstract": "In the study of real-world complex systems, identifying the statistically significant links that constitute the network backbone is a crucial task for distinguishing meaningful signals from random noise. To extract the backbone of a network, the observed graph is typically compared with a null model that preserves certain properties of the original network, usually the degree and strength sequences. Over the last decade, several canonical models have been developed that preserve a given set of constraints only on average. Among their applications, they have also been used to identify statistically significant links. In this work, we propose a microcanonical method based on Monte Carlo estimation to validate a network by constructing an ensemble of random graphs that exactly preserve the imposed constraints. One of the key points of this work is the estimation of the optimal sample size required for statistical link validation. We compare the results of this method with those obtained using canonical models, showing that the extracted backbones can differ significantly, especially for relatively small networks. We test this method using null hypotheses that preserve either the strength sequence alone or both the strength and degree sequences simultaneously. Nevertheless, this validation procedure can be considered a more general framework, applicable to any microcanonical null hypothesis with a given set of constraints.",
+      "url": "https://arxiv.org/abs/2612.34635",
+      "published": "2026-12-21",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.34635v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 7.81,
+      "tldr_zh": "提出微正则蒙特卡洛方法构建精确保持度与强度序列的零模型，用于加权网络显著性检验与骨干提取。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "加权网络零模型与骨干识别方法，属复杂网络方法学核心问题。",
       "backfill_date": null
     }
   ]
