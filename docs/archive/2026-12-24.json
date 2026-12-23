@@ -1,0 +1,347 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:28:28+08:00",
+  "count": 10,
+  "counts": {
+    "sources": {
+      "arxiv": 153,
+      "openalex": 168
+    },
+    "unique": 321,
+    "new": 288,
+    "candidates": 34,
+    "selected": 10,
+    "fresh_selected": 10,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.35985",
+      "source": "arxiv",
+      "title": "The Dropout: Inequalities in the Preferential Attachment Model with Minority Exit Bias",
+      "authors": [
+        "Kashish Jaswani",
+        "Emma Schwentner",
+        "Anh Duong Nguyen",
+        "Barbara Keller"
+      ],
+      "abstract": "Network models are a powerful framework for studying how minority marginalisation arises from micro-level dynamics. Studied mechanisms include entry barriers, unequal group sizes, homophily and preferential attachment, which can lead to a cumulative advantage for the majority group. Motivated by evidence that disadvantaged groups drop out of social settings such as academia or high-earning jobs more often, we focus on the less-studied phenomenon of biased attrition. To do so, we extend the bipopulated minority-majority preferential attachment model to include group-based node removal. We analytically derive the power law exponents and use simulations to show that the degree distribution of the group with a disproportionately higher node removal loses its power law property, while the other group maintains it. We show that among the remaining nodes, biased removal widens the degree gap between the majority and minority groups while simultaneously decreasing within-group inequality for the group with disproportionately removed nodes. Biased attrition, even without group specific tie formation mechanisms, creates degree disparities between the groups. This cautions against attributing degree gaps in preferential attachment settings purely to tie formation mechanisms such as homophily, without taking attrition into account.",
+      "url": "https://arxiv.org/abs/2612.35985",
+      "published": "2026-12-21",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.35985v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 8.3,
+      "score": 8.915,
+      "tldr_zh": "在少数-多数优先连接模型中引入群体性节点退出偏差，解析并仿真发现高退出率群体的度分布失去幂律性质。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "仿真与ABM",
+        "方法论"
+      ],
+      "reason": "直接扩展优先连接网络模型并给出解析结果，对网络生成机制与不平等研究有方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.37380",
+      "source": "arxiv",
+      "title": "Opinion Dynamics Across Coupled Topics: A Multidimensional Friedkin-Johnsen Model of Polarization, Disagreement, and Algorithmic Filtering",
+      "authors": [
+        "Isabela Tellechea Coluccio",
+        "Mircea Petrache",
+        "Andrés Abeliuk"
+      ],
+      "abstract": "Models of polarization and filter bubbles usually describe each person with a single opinion, yet people hold views on many related topics that influence each other. We introduce a multidimensional Friedkin-Johnsen (FJ) model in which a neighbor's opinion on one topic can influence a user's opinion on another. We call this cross-topic influence coupling, and show that the main one-dimensional results still hold. The equilibrium is unique, is reached geometrically, and minimizes disagreement plus internal conflict. Two mechanisms are new. First, mean opinion moves between topics, which adds a mean-energy term to the conservation law of polarization, disagreement, and internal conflict. Second, when coupling is uniform, meaning that it is the same fraction of same-topic influence for every pair of neighbors, polarization splits into two parts. One is common to all topics and cannot grow as coupling gets stronger. The other captures the contrasts between topics, which coupling shrinks. Experiments on 2,545 synthetic networks and a two-topic Reddit network show the consequences. Conflict concentrates on the topics where communities disagree, and coupling spreads it across topics while reducing overall polarization to about a quarter. Coupling also limits filter bubbles. A recommender that minimizes disagreement, adapted from Chitra and Musco, sharply increases polarization only when topics are independent, and on Reddit coupling turns this amplification into a reduction. Overall, polarization depends not only on who is connected to whom, but also on how the issues themselves are connected.",
+      "url": "https://arxiv.org/abs/2612.37380",
+      "published": "2026-12-22",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.37380v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.9,
+      "score": 8.895,
+      "tldr_zh": "提出多维Friedkin-Johnsen模型刻画跨话题意见耦合，证明均衡唯一且几何收敛，并分析极化与算法过滤效应。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "仿真与ABM",
+        "方法论"
+      ],
+      "reason": "意见动力学与极化建模的核心方法进展，明确属于计算社会科学议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.36675",
+      "source": "arxiv",
+      "title": "Relational Hyperevent Stochastic Blockmodels for Temporal Hypergraphs",
+      "authors": [
+        "Kazuki Nakajima"
+      ],
+      "abstract": "In many complex systems, interactions involve more than two entities at once and unfold over time, which temporal hypergraphs naturally describe. Relational hyperevent models (RHEMs) estimate how such higher-order interactions depend on earlier ones, for example, through triadic closure, the tendency of nodes that have interacted with the same third node to interact with each other. Interacting entities may also share unrecorded contexts, such as school classes, and history effects estimated without these contexts may partly reflect them. We propose the relational hyperevent stochastic blockmodel (RHE-SBM), which adds latent blocks of nodes estimated from the events to an RHEM, and use it to examine how history effects change when such blocks are taken into account. In synthetic data with blocks but without triadic closure, the RHEM estimates an effect of triadic closure, whereas the RHE-SBM nearly recovers the true blocks and coefficients. In many empirical data sets, the blocks significantly improve the prediction of later events, and the estimated effect of triadic closure becomes weaker, while most history effects keep their signs. History effects estimated by RHEMs, in particular triadic closure, can thus partly reflect latent blocks, and we suggest comparing RHEMs with and without blocks before interpreting them.",
+      "url": "https://arxiv.org/abs/2612.36675",
+      "published": "2026-12-22",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "physics.soc-ph",
+        "stat.AP",
+        "stat.ME"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.36675v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 8.75,
+      "tldr_zh": "提出关系超事件随机块模型，在时序超图中加入潜块以校正未观测情境，检验历史效应（如三元闭包）的变化。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "面向高阶时序交互网络的统计建模方法，直接服务社会网络与复杂网络分析，方法贡献明确。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.36648",
+      "source": "arxiv",
+      "title": "Network System Forecasting Despite Topology Perturbation",
+      "authors": [
+        "Ramzi Dakhmouche",
+        "Ivan Lunati",
+        "Hossein Gorji"
+      ],
+      "abstract": "Many real-world complex systems, such as epidemic, traffic, and logistics systems, are dynamical systems on networks: each node evolves under its own dynamics and interacts with its neighbours through a sparse topology. Forecasting the node states of large networks is computationally demanding, and it is further complicated by the fact that the topology is rarely known exactly, owing to partial observation, measurement noise, or structural disruptions. We study the predictability of dynamics on networks whose topology is subject to random perturbations, a problem of practical importance that has received limited attention. For dynamics supported on a low-dimensional subspace, as observed in many network models, we identify three regimes in the large-network limit, for both Bernoulli and Gaussian edge perturbations. When the perturbation level decays faster than $1/n$, where $n$ is the number of nodes, the perturbed trajectories converge in expectation to the unperturbed ones; at the critical scale of order $1/n$, with a constant set by the principal modes of the dynamics, the deviation remains bounded; above this scale, the deviation is bounded away from zero. Motivated by this analysis, we propose a forecasting scheme that selects a small set of representative nodes through a Bayesian coreset reduction of the network trajectories, evolves this reduced state in time, and maps it back to the full network. We show that the mean squared error of the node selection scales at most linearly with the variance of the topology noise. Numerical experiments on real traffic networks, and on Barabási--Albert and social web networks, demonstrate that the scheme achieves competitive predictive accuracy while remaining robust under topology uncertainty, with substantial reductions in computational cost.",
+      "url": "https://arxiv.org/abs/2612.36648",
+      "published": "2026-12-22",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.36648v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.5,
+      "score": 8.275,
+      "tldr_zh": "研究拓扑受随机扰动时网络动力学的可预测性，在低维子空间情形下识别出大网络极限的三种机制。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "直接针对网络动力学预测与拓扑不确定性，是复杂网络方法学的重要问题，具明确方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.35937",
+      "source": "arxiv",
+      "title": "Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision",
+      "authors": [
+        "Keith Dinga"
+      ],
+      "abstract": "Social bots have been used to spread misinformation and manipulate online discussion, and bots powered by large language models (LLMs) post human-like content that static classifiers can fail to detect. A dynamic, platform-neutral bot detection method, OMNI-A, is developed that integrates transformer-based language modeling with behavioral feature engineering to detect machine-generated text and social bots without relying on externally labeled bot account datasets. A three-part ensemble comprised of logistic regression, a multilayer perceptron (MLP) on TF-IDF, and an MLP on semantic sentence embeddings from a transformer model, trained on the Human-ChatGPT Comparison Corpus (HC3), scores each comment posted by an account. A two-sided threshold converts the share of flagged comments into a derived account label, and the derived labels alone train a platform-specific random forest over behavioral features such as vocabulary diversity, repetition and readability. On held-out accounts with external labels, OMNI-A attains an AUC-ROC of 0.963 on Reddit and 0.997 on Twitter (fox8-23), where OMNI-A calls 97.7% of 1,808 accounts correctly. OMNI-A is shown to be modular and platform-neutral on the two platforms: the text ensemble is applied to Twitter without retraining, the two limits of the threshold are recalibrated through iterated harvests against the labels of the Twitter dataset, and the forest is refitted on the fields of the new platform.",
+      "url": "https://arxiv.org/abs/2612.35937",
+      "published": "2026-12-21",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.35937v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 4.9,
+      "score": 8.245,
+      "tldr_zh": "提出无需标注机器人账号的OMNI-A方法，结合语言模型与行为特征检测社交机器人。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "文本计算",
+        "方法论"
+      ],
+      "reason": "直接面向在线平台操纵与机器人检测，方法可迁移到计算社会科学中的数字痕迹分析。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.37174",
+      "source": "arxiv",
+      "title": "More Than Meets the Label: An Outlet-Level Framework for Estimands, Inference and Evaluation in Source-Labeled News",
+      "authors": [
+        "Ana-Maria Luisa Mocanu",
+        "Ciprian-Octavian Truica",
+        "Elena-Simona Apostol"
+      ],
+      "abstract": "Misinformation research often compares groups of outlets defined by source labels by pooling their articles, often without stating whether it estimates a group's content or its typical outlet, and testing as if articles or outlets were exchangeable. We propose an outlet-level methodology: two explicit estimands and the condition under which they diverge, a model-based check of candidate tests under the observed design, and outlet-disjoint evaluation of classifiers. Across 144 simulated designs, a studentized permutation test of the typical-outlet difference holds its level unless one group is far more dispersed or a few of its outlets lie far from the rest, whereas pooled-difference tests reject a true null in up to 39% of samples. In 335 420 articles from 21 established Romanian newsrooms and 10 outlets from a 2017 list of disinformation sites, listed outlets differ clearly in topics and tone when counted by articles or mentions. As descriptions of these 31 outlets, with only their within-outlet error, up to 11 of 15 typical-outlet differences are significant; as statements about outlets of this kind, only one survives correction, and not robustly. A classifier trained on the label largely recognizes outlets (macro-F1 0.86 on random splits vs. 0.66 on unseen outlets). We recommend naming the estimand and the target of inference, checking tests under the observed design and evaluating classifiers on unseen outlets, and we release an open-source Python package for these checks.",
+      "url": "https://arxiv.org/abs/2612.37174",
+      "published": "2026-12-22",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.37174v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 4.4,
+      "score": 7.72,
+      "tldr_zh": "提出以新闻机构为单位的估计量与检验框架，发现合并文章检验假阳性率高达39%，机构级置换检验更稳健。",
+      "tldr": null,
+      "tags": [
+        "方法论",
+        "文本计算",
+        "因果推断"
+      ],
+      "reason": "涉及来源标签新闻的统计推断与分类器评估，对计算社会科学中的文本与 misinformation 研究有直接方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.35741",
+      "source": "arxiv",
+      "title": "It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection",
+      "authors": [
+        "Manuel Sandoval",
+        "Arslan Bisharat",
+        "Mohammed Abuhamad",
+        "Deborah L. Hall",
+        "Yasin N. Silva"
+      ],
+      "abstract": "While prior work has produced effective models for detecting cyberbullying content, less attention has been given to identifying the distinct roles: bully, bully assistant, victim, victim defender, and passive bystander. In addition, existing cyberbullying role taxonomies overlook a crucial behavioral distinction: whether victims and defenders themselves respond aggressively or non-aggressively. We present three contributions toward fine-grained cyberbullying role detection on Instagram. First, we introduce a new human-annotated dataset of 35,000+ Instagram comments across 439 posts. Each comment is annotated for previously defined roles while distinguishing aggressive from non-aggressive victims and defenders. Second, we benchmark contemporary commercial large language models (e.g., OpenAI GPT, Claude, Grok) against the gold standard of human annotators. Third, we fine-tune transformer-based classifiers for the expanded taxonomy, alongside reimplementations of prior role-detection models on this dataset, with our best model achieving a weighted F1 score of 0.703. We further analyze how classification performance varies with the amount of preceding conversational context, revealing that role detection is highly sensitive to conversational window size. These results highlight the feasibility of fine-grained role detection and its potential to inform role-specific interventions for healthier online social networks. We believe these contributions are especially important for researchers developing agent-based models of cyberbullying and for those deploying language models to annotate cyberbullying datasets.",
+      "url": "https://arxiv.org/abs/2612.35741",
+      "published": "2026-12-21",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CL",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.35741v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.6,
+      "score": 6.88,
+      "tldr_zh": "构建3.5万条Instagram评论标注数据集，区分霸凌者、受害者、辩护者等角色并基准测试大模型检测效果。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "文本计算",
+        "LLM智能体"
+      ],
+      "reason": "在线平台文本计算与角色识别，与网络社会行为相关但偏NLP应用。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.36952",
+      "source": "arxiv",
+      "title": "How opponent selection shapes the skill-rating relationship of players in competitive games",
+      "authors": [
+        "Shatadru Saha",
+        "Shivani Choudhury",
+        "Vishwa Bandhu Pathak",
+        "Deepak Bhat"
+      ],
+      "abstract": "Player ratings are widely regarded as indicators of their intrinsic skill in competitive games. However, how strategic opponent selection, whereby players choose their opponents based on their ratings, influences the skill rating relationship remains poorly understood. We investigate the relationship between chess players' ratings and their playing accuracy using an agent-based model in which accuracy is treated as the probability of a player making engine-like moves throughout a game. We find that random pairing of players produces a definite relationship between skill and rating, but the resulting ratings are an order of magnitude lower than those observed in real world chess players. In contrast, strategic pairing, in which players select opponents with ratings similar to their own in a regulated manner, can reproduce the range of ratings observed in competitive chess. Strikingly, we find that personalized strategic pairing, a common practice in chess, can undermine the relationship between skill and rating, allowing a player with lower intrinsic skill to attain a higher rating than a more skilled player.",
+      "url": "https://arxiv.org/abs/2612.36952",
+      "published": "2026-12-22",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "math-ph",
+        "physics.pop-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.36952v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.7,
+      "score": 6.785,
+      "tldr_zh": "用智能体模型研究棋手对手选择策略如何影响技能-评分关系，发现策略性配对会显著改变评分与真实技能的一致性。",
+      "tldr": null,
+      "tags": [
+        "仿真与ABM",
+        "复杂网络"
+      ],
+      "reason": "基于ABM的竞争性配对机制研究，涉及网络形成与评分系统，属边缘到中等相关。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.37392",
+      "source": "arxiv",
+      "title": "Correlation structures in English through the lens of large language models",
+      "authors": [
+        "Colin Scheibner",
+        "Lindsay M. Smith",
+        "William Bialek"
+      ],
+      "abstract": "The conditional entropy of a character given the $N$ characters that precede it is a classical probe of the statistical structure of language, and its dependence on $N$ discriminates among qualitatively different classes of models. We use large language models (LLMs) as instruments to bound this conditional entropy for English texts out to $N\\sim 10^4$ characters, and we complement these model-based bounds with direct, model-independent estimates of the mutual information between characters. For most corpora of text, we find that the model code length $L(N)$, an upper bound on the conditional entropy, agrees well with a power-law-plus-floor decay, where the exponent of the power law resides in the range $0.5 < γ< 1.0$ and the asymptotic entropy rate $L_\\infty$ is genre dependent. A series of controls, including shuffled and stitched texts, fixed-target truncation, variation of position within documents, and synthetic text of known entropy, demonstrate that the contextual information giving rise to decreasing $L(N)$ can be removed and distorted. We also characterize how these features emerge over training and how the full distribution of code lengths develops a near-certain component at long contexts.",
+      "url": "https://arxiv.org/abs/2612.37392",
+      "published": "2026-12-22",
+      "venue": "arXiv",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cs.CL",
+        "physics.bio-ph",
+        "q-bio.NC"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.37392v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.4,
+      "score": 6.77,
+      "tldr_zh": "用大语言模型估计英文字符条件熵至万字符尺度，发现码长呈幂律加平台衰减，渐近熵率随文体变化。",
+      "tldr": null,
+      "tags": [
+        "文本计算",
+        "方法论"
+      ],
+      "reason": "属语言统计结构与文本计算方法，对计算社会科学中的文本建模有参考，但非社会网络核心。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.37647",
+      "source": "arxiv",
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "authors": [
+        "Dimitri Staufer",
+        "Meira Gilbert",
+        "Mareike Lisker",
+        "Hadi Asghari",
+        "Bettina Berendt",
+        "Kirsten Morehouse"
+      ],
+      "abstract": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified, e.g., directly identifiable), and Purpose (what the CA is asked to do, e.g., edit or transform material). We develop a pipeline that screens messages for CTPs and annotates them along these dimensions. Applied to WildChat-4.8M, the pipeline classified 65% of screened messages (200,829 of 308,962) as involving CTPs and found more than 370,000 directly identifiable CTP referent annotations. DRIP subcategories co-varied: how and why CTPs are discussed often depends on the referent type (e.g., fictional character vs. named other). This co-variation points to cross-sections of DRIP that may pose a greater risk of privacy violations and other harms. To illustrate, we examine real WildChat messages from these cross-sections and show how targeted harm assessments could be conducted. Ultimately, we argue that evaluating and governing CAs requires looking beyond the user to the people who are discussed but absent, and that risk is concentrated in particular kinds of CTP references rather than spread evenly across them. DRIP offers a shared vocabulary for identifying those cases and directing safeguards toward them.",
+      "url": "https://arxiv.org/abs/2612.37647",
+      "published": "2026-12-22",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CR",
+        "cs.HC"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.37647v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 4.2,
+      "score": 6.71,
+      "tldr_zh": "提出DRIP分类法刻画对话式智能体中被提及的第三方隐私，并构建筛选与标注流水线。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "文本计算",
+        "在线平台"
+      ],
+      "reason": "研究LLM对话中的第三方隐私与文本标注，对在线平台与LLM社会影响研究有边缘到中等价值。",
+      "backfill_date": null
+    }
+  ]
+}
