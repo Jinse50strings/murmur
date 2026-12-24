@@ -1,0 +1,307 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:25:58+08:00",
+  "count": 9,
+  "counts": {
+    "sources": {
+      "arxiv": 129,
+      "openalex": 156
+    },
+    "unique": 285,
+    "new": 249,
+    "candidates": 21,
+    "selected": 9,
+    "fresh_selected": 9,
+    "errors": 0
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.39556",
+      "source": "arxiv",
+      "title": "Endogenous amplification on TikTok during a crisis event",
+      "authors": [
+        "Eva Rifà",
+        "Julian Vicens",
+        "Emanuele Cozzo"
+      ],
+      "abstract": "Crisis episodes produce sudden bursts of activity on social media followed by persistent attention. Whether these patterns can be explained by external events alone or also involve endogenous amplification remains an open question. This distinction is particularly challenging on TikTok, where relationships between videos are not directly observable and content visibility is strongly shaped by algorithmic recommendation. We investigate exogenous and endogenous contributions to TikTok video publication dynamics during the October 2024 DANA floods in Valencia. We analyze three distinct narratives: general flood-related activity (DANA), misinformation surrounding the Bonaire parking garage (Bonaire), and protests calling for the resignation of the regional president (Mazón). Using a Bayesian Hawkes framework, we compare models with and without self-excitation to assess whether endogenous temporal dependencies improve the explanation of observed publication patterns. Predictive model comparison favors the inclusion of self-excitation across all three narratives. The inferred Hawkes decay times were approximately 0.52 hours for DANA, 1.22 hours for Bonaire and 1.17 hours for Mazón, with corresponding branching ratios of 0.82, 0.66 and 0.69. These estimates indicate subcritical self-exciting dynamics, with differences in the strength and timescale of amplification across narratives. We also identify recurring visual content in the Bonaire narrative, whereas DANA exhibits greater visual heterogeneity. Overall, our findings suggest that external events alone do not fully account for the observed temporal patterns of TikTok video publication. Our simulation-validated framework provides a way to quantify and compare exogenous and endogenous contributions to online activity during crises.",
+      "url": "https://arxiv.org/abs/2612.39556",
+      "published": "2026-12-23",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.39556v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.9,
+      "score": 8.345,
+      "tldr_zh": "用贝叶斯方法分解TikTok在瓦伦西亚洪灾期间视频发布的外生事件与内生放大贡献，识别不同叙事的传播机制。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "扩散与传播",
+        "数字痕迹"
+      ],
+      "reason": "在线平台危机传播的内生放大识别，对计算社会科学与传播研究有明确实证价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.39668",
+      "source": "arxiv",
+      "title": "WSDM Cup: Writing Agents for Community Notes",
+      "authors": [
+        "Brad Miller",
+        "Nikil Selvam",
+        "Jay Baxter",
+        "Jiansong Chao",
+        "Soham De",
+        "Sophie Hilgard",
+        "Haiwen Li",
+        "Michiel Bakker"
+      ],
+      "abstract": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displacing professional fact-checkers. Contributors rate proposed notes, often containing one or two sentences with supporting links. An open-source algorithm identifies notes rated Helpful from different perspectives, which show broadly on X alongside the associated post. Community Notes allows proposed notes from humans and AI via a public API. AI note writing has achieved scale and improved coverage: among posts displaying a Helpful note, 64% include a Helpful note written by AI, including 48% that have no human proposed note. Simultaneously, AI note writing faces challenges: when a proposed human note is available, only 31% of posts with a Helpful note include a Helpful note written by AI. The WSDM Cup on Writing Agents for Community Notes encourages research addressing fundamental challenges that constrain AI note writing. Note writing agents must research potentially misleading posts, draft concise notes with added context and predict whether human contributors will find the added context helpful. Participants operate agents, supported by a model of their choice, to submit notes on the production Community Notes system to be evaluated by humans through Community Notes' bridging-based scoring system, yielding direct impact on millions of people. The organizers provide an open-source Starter Writer for note writing, access to all historical notes and ratings data, a live evaluation protocol, API credits to access X and Grok, and monetary prizes for top performers.",
+      "url": "https://arxiv.org/abs/2612.39668",
+      "published": "2026-12-23",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.AI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.39668v1",
+      "doi": "10.1145/3862322.3874176",
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 8.25,
+      "tldr_zh": "WSDM Cup竞赛研究用LLM智能体撰写Community Notes，报告AI撰写笔记已占展示有用笔记的64%。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "在线平台",
+        "文本计算"
+      ],
+      "reason": "LLM智能体参与众包事实核查，直接关联在线平台治理与计算社会科学前沿。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.38758",
+      "source": "arxiv",
+      "title": "How Many Speak for the Tool? Community Evaluations of AI Coding Tools on r/vibecoding",
+      "authors": [
+        "Michael Achmann-Denkler",
+        "Clara Helmig",
+        "Christian Wolff"
+      ],
+      "abstract": "Online communities are one place where people learn which AI coding tools to use. We ask what the advice a community gives about these tools consists of, and whose experience it rests on. Using a locally run open-weight language model, checked against a human-adjudicated reference, we link evaluations in a corpus of 399,346 r/vibecoding comments to a named tool, an aspect, and an author, and extract reported tool choices. Speed was praised across tools, whereas evaluations of cost and access differed most between tools and were over-represented in criticism of tools people reported moving away from or advised against. Across 21 tools, net sentiment tracked how often a tool was named as a destination rather than an origin ($ρ$ = .78). Verdicts on the most-discussed tools rested on thousands of authors and kept their sign when each author counted once; in the long tail, a handful of authors often supplied most evaluations, which neither a thread nor a summary reveals. For most tools, the most active evaluators were more positive than other authors, so counting evaluations rather than people makes the community look more enthusiastic than its members. For studies and summaries that read opinion from online communities, whom they count is thus part of what they measure.",
+      "url": "https://arxiv.org/abs/2612.38758",
+      "published": "2026-12-23",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.38758v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 8.25,
+      "tldr_zh": "用本地开源语言模型分析39万余条r/vibecoding评论，提取对21种AI编程工具的评价，发现净情感与工具被推荐为迁移目标相关。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "文本计算",
+        "数字痕迹"
+      ],
+      "reason": "大规模在线社区文本计算与工具评价分析，直接契合计算社会科学与在线平台研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.38701",
+      "source": "arxiv",
+      "title": "Who Hears from the Same Responder Again? Continued Participation in Small and Large Online Forums",
+      "authors": [
+        "Pengjia Cui"
+      ],
+      "abstract": "A writer who keeps replying in a forum can disappear from a member's list of responders. We traced 211,411 encounters across 1,702 forums on one platform in 2014. The records exclude accounts with fewer than 50 comments sitewide that year. Each member heard from just one person over four weeks. In the next four, that person sent no visible replies there and someone outside the pair's recent circle answered the member. We followed one outside responder per encounter, averaging over equally likely choices. We aligned dates, recipient activity and the widest reach on each list. Over the next four weeks, the selected responder answered others in 45.04% of cases in the smallest forums and 49.16% in the largest. Given that activity, the chance of hearing from the same responder again was 2.50% and 0.28%, respectively. When someone else also answered the member, these rates were 4.71% and 0.53%. Separately, balancing responders' prior activity and reach narrowed only the participation gap. Reallocating replies across discussions using later contact counts reproduced much of the return gap. Among pairs whose responder addressed multiple people in each of two follow-ups, nearly four fifths of the later gap came from pairs without an early return.",
+      "url": "https://arxiv.org/abs/2612.38701",
+      "published": "2026-12-23",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.38701v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 7.75,
+      "tldr_zh": "追踪1702个论坛中21万余次互动，发现成员在四周后再次收到同一回应者回复的概率仅约2.5%，论坛规模影响有限。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "在线平台",
+        "数字痕迹"
+      ],
+      "reason": "基于平台数字痕迹研究人际回应持续性，属社会网络与在线互动实证。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.39420",
+      "source": "arxiv",
+      "title": "Spatial self-organization induced by two-stage contagion",
+      "authors": [
+        "Francisco J. Muñoz",
+        "Juan Carlos Nuño"
+      ],
+      "abstract": "In many contagion processes a first contact leaves a host in a latent, or primed, state that changes its response to later contacts. Can this memory of previous contacts generate spatial self-organization in an otherwise homogeneous population of mobile agents? We study a minimal spatial model of contact-history-dependent activation, with local contacts and state-dependent mobility: a contact makes a naive host infectious with probability $p$ and latent otherwise, and latent hosts become infectious after a further contact or spontaneously. The parameter $p$ connects two-stage ($p=0$) and one-stage ($p=1$) contagion continuously. In the mean-field limit, with full immunity after recovery, we show that the second contact creates a local positive feedback: a local excess of infectious hosts creates latent hosts around it and then activates them. Without the second contact an excess at most reproduces itself in this model, in which every contact acts at a constant rate, and latency alone does not change this. The mobility contrast needed for a stationary diffusion-driven instability grows approximately as $1/f^2$, where $f$ is the share of cases produced by a second contact, with a prefactor set by the endemic equilibrium. As $p$ increases the instability disappears at a value $p_T<1$, and the patterns end continuously or, with stronger reinfection, with hysteresis. In finite populations the patterns help the infection to invade and to persist where a well-mixed population cannot, and replace the outbreak cycles of the well-mixed model.",
+      "url": "https://arxiv.org/abs/2612.39420",
+      "published": "2026-12-23",
+      "venue": "arXiv",
+      "categories": [
+        "nlin.PS",
+        "physics.bio-ph",
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.39420v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 8.1,
+      "score": 7.405,
+      "tldr_zh": "构建两阶段传染的空间智能体模型，发现接触记忆通过局部正反馈在均质群体中自发产生空间自组织。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "仿真与ABM",
+        "复杂网络"
+      ],
+      "reason": "两阶段传染与空间自组织模型直接关联扩散传播与复杂网络动力学研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.39555",
+      "source": "arxiv",
+      "title": "Defending Digital Democracy: Mitigating Redundancy Attacks in Voting Advice Applications",
+      "authors": [
+        "Damien Berriaud",
+        "Liv Weiss",
+        "Frederic Berdoz",
+        "Roger Wattenhofer"
+      ],
+      "abstract": "Voting Advice Applications (VAAs) match voters with candidates based on policy preferences, but their default recommendation algorithms weight all survey questions equally. Malicious actors can exploit this vulnerability by injecting redundant or correlated questions to artificially amplify specific policy dimensions and skew recommendations. We propose an automated defense that assigns non-uniform weights to survey questions in the standard distance-based recommendation algorithm. These weights are derived from the clone-robust weighting (CRW) axiomatic framework, which operates on an embedding of questions in a metric space and reduces the influence of redundant or strategically injected questions. We instantiate the framework with off-the-shelf sentence embeddings and evaluate it on SmartVote data from the 2023 Swiss National Council elections, selecting the embedding model and radius on the canton of Zurich and testing on Bern, with a distinct electorate and candidate pool. With E5-Instruct, CRW improves robustness to synthetic clones in 98.9\\% of question--attack pairs, mitigating 17--47\\% of the induced distortion, and offsets 40--63\\% (low-effort) and 20--30\\% (high-effort) of artificial party-visibility gains under targeted attacks, while leaving recommendations on the unmanipulated questionnaire nearly unchanged. These results support CRW as an automated first-line defense, and open the door to instantiations based on response-pattern similarity---an arguably broader notion of redundancy.",
+      "url": "https://arxiv.org/abs/2612.39555",
+      "published": "2026-12-23",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY",
+        "cs.IR",
+        "cs.SI"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.39555v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 7.25,
+      "tldr_zh": "针对投票建议应用被注入冗余问题操纵推荐的风险，提出基于克隆稳健加权框架的非均匀问题加权防御方法。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "方法论"
+      ],
+      "reason": "涉及在线平台算法操纵与防御，对平台治理和计算社会科学有方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.38665",
+      "source": "arxiv",
+      "title": "Generative AI in diplomacy: Evidence from the United Nations",
+      "authors": [
+        "Magnus Lundgren",
+        "Julian Walterskirchen"
+      ],
+      "abstract": "We examine the extent to which generative AI is used in diplomatic statements at the United Nations. We score more than 11,000 national statements from 2022 to 2026 with two commercial AI detectors, Pangram and GPTZero, and report three key findings. First, whereas the detectors flag no statements before the release of ChatGPT, in 2026 they identify between 43 and 53 percent of statements as incorporating at least some AI-generated text. Second, prevalence is highest among countries with fewer diplomats and low per-capita income, and lowest among major powers and in jointly negotiated resolutions. Third, AI-flagged statements use longer words, more nominalizations, and shorter sentences than other statements by the same country, but we do not find strong evidence of homogenization of content. Our findings suggest that AI-assisted drafting may compensate for a lack of diplomatic resources, and we discuss implications for participation, signaling, and deliberation in multilateral diplomacy.",
+      "url": "https://arxiv.org/abs/2612.38665",
+      "published": "2026-12-23",
+      "venue": "arXiv",
+      "categories": [
+        "econ.GN",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.38665v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 4.7,
+      "score": 7.235,
+      "tldr_zh": "用两个AI检测器评分1.1万余份联合国国家发言，发现2026年43-53%含AI生成文本，且小国外交官与低收入国家更普遍。",
+      "tldr": null,
+      "tags": [
+        "文本计算",
+        "数字痕迹",
+        "方法论"
+      ],
+      "reason": "用文本计算检测外交话语中的生成式AI使用，属计算社会科学应用，但检测器效度存疑。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.38401",
+      "source": "arxiv",
+      "title": "Exact Recovery in the Geometric Block Model via Graph Repair",
+      "authors": [
+        "Feng Yu",
+        "Ying Su"
+      ],
+      "abstract": "In the geometric block model (GBM), vertices have random positions and are connected within a larger radius for same-community pairs than for cross-community pairs. Existing methods for exact recovery in the GBM delete edges based on their common-neighbor counts. However, such methods face a structural limitation: same-community and cross-community edges can have similar common-neighbor counts, so removing the latter may also disconnect a community. To address this limitation, we propose a graph repair algorithm that uses information about non-adjacent pairs overlooked by the deletion method. We introduce a deterministic test that adds an edge between two non-adjacent vertices if they have sufficiently many common neighbors and these common neighbors form a clique in the original graph. For two balanced communities in the one-dimensional GBM with within- and cross-community connection radii $a\\log n/n$ and $b\\log n/n$, respectively, we derive an explicit sufficient condition under which the proposed algorithm achieves exact recovery with high probability. For moderate $b$, adding edges improves the sufficient bound on $a$. Previous recovery guarantees require $a\\ge 2b$ (Chien et al., 2020; Galhotra et al., 2023). Our new connectivity analysis of deletion alone gives a sufficient boundary of $b+\\frac{2+2\\sqrt{2}}{3}\\sqrt{b}+O(b^{1/4})$ as $b\\to\\infty$, matching the necessary condition $a\\ge b+1/2$ to leading order (Galhotra et al., 2023). We also extend parts of our analysis to $k$ balanced communities.",
+      "url": "https://arxiv.org/abs/2612.38401",
+      "published": "2026-12-23",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.LG",
+        "math.PR"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.38401v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.7,
+      "score": 6.285,
+      "tldr_zh": "针对几何块模型提出图修复算法，利用非邻接对的共同邻居信息改进社区精确恢复。",
+      "tldr": null,
+      "tags": [
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "社区检测与图模型恢复方法，对网络分析读者有方法参考价值但偏理论。",
+      "backfill_date": null
+    },
+    {
+      "id": "openalex:W7254180647",
+      "source": "openalex",
+      "title": "Voice Without Exit: Critical Data Awareness, Political Complacency, and Demand for Digital Market Reform",
+      "authors": [
+        "Marina Defta",
+        "Virgil Damian"
+      ],
+      "abstract": "This research note asks whether recognition of the surveillance-capitalism account of platform data extraction—one influential framing among several—is associated with stronger preferences for digital-market reform or with lower stated willingness to exchange personal data. Reframing the privacy paradox through Hirschman’s exit–voice distinction, we argue that when exit from platform markets is costly, critical awareness should translate into preferences for reform-oriented voice rather than for exit. Using a convenience sample of university students in Bucharest, Romania (N = 203), we distinguish simple term familiarity (SCK1) from evaluative mechanism recognition (SCK2) and find a voice-without-exit pattern in stated preferences: respondents meeting the SCK2 criterion express markedly stronger support for regulation, transparency, and data ownership, but do not differ in stated willingness to keep participating in data-intensive exchange. Political complacency—the perception that platform power is not politically consequential—is the legitimacy dimension most consistently associated with weaker reform preferences, more so than generalised Big Tech trust; we read this association cautiously, since perceiving platform power as consequential and demanding that it be constrained are conceptually adjacent. Because the design is cross-sectional and the sample non-representative, we read the results as associations rather than effects and as hypothesis-generating.",
+      "url": "https://doi.org/10.1177/08944393261519386",
+      "published": "2026-12-23",
+      "venue": "Social Science Computer Review",
+      "categories": [],
+      "pdf_url": null,
+      "doi": "https://doi.org/10.1177/08944393261519386",
+      "citations": 0,
+      "rule_score": 3.5,
+      "score": 5.675,
+      "tldr_zh": "基于罗马尼亚203名大学生的调查，区分术语熟悉与机制认知，发现批判性数据意识与改革诉求而非退出意愿相关。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "数字痕迹",
+        "方法论"
+      ],
+      "reason": "涉及平台数据提取与隐私态度的实证调查，与在线平台研究边缘相关，但样本小且非网络结构分析。",
+      "backfill_date": null
+    }
+  ]
+}
