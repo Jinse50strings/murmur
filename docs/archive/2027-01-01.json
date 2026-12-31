@@ -1,0 +1,346 @@
+{
+  "app": "Murmur",
+  "version": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:05:27+08:00",
+  "count": 10,
+  "counts": {
+    "sources": {
+      "arxiv": 109,
+      "openalex": 0
+    },
+    "unique": 109,
+    "new": 92,
+    "candidates": 24,
+    "selected": 10,
+    "fresh_selected": 10,
+    "errors": 1
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.49055",
+      "source": "arxiv",
+      "title": "Preaching to the Choir: Audience Curation and Controversial Sharing on Digital Platforms",
+      "authors": [
+        "Vladimir Martirosyan",
+        "Irene V. Pasquetto",
+        "Matthew Baum",
+        "Eaman Jahani"
+      ],
+      "abstract": "Platforms try to curb controversial content by making it socially costly to share, for example through public notes and visible credibility scores. This approach follows the logic of spiral of silence theory, in which people who fear social disapproval withhold views they expect others to reject. Yet the theory assumes a largely fixed audience, whereas digital platforms let users choose who receives their content. We examine whether the people most sensitive to social disapproval share less controversial content on platforms where they can choose their audience, using survey-experimental data from 2,740 respondents in India, Pakistan, and Nigeria. We show that controversy lowers sharing intentions overall, but respondents higher in fear of isolation and willingness to self-censor generally report greater intentions to share controversial content. They also describe audiences that are more predictable and include a larger proportion of strong ties. To account for this pattern, we extend the spiral of silence theory with \"audience curation,\" the idea that users manage the social risk of sharing by choosing who receives and evaluates their content. Social pressure may thus redirect controversial expression toward supportive audiences as well as suppress it. Platform governance should therefore look beyond content moderation to platform affordances and consider whether interventions that rely on social disapproval remain effective when users can choose who judges them.",
+      "url": "https://arxiv.org/abs/2612.49055",
+      "published": "2026-12-30",
+      "venue": "arXiv",
+      "categories": [
+        "cs.SI",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.49055v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.9,
+      "score": 8.345,
+      "tldr_zh": "用印度、巴基斯坦、尼日利亚2740人调查实验，发现争议内容降低分享意愿，但受众自选削弱沉默螺旋效应。",
+      "tldr": null,
+      "tags": [
+        "舆论与极化",
+        "在线平台",
+        "实验"
+      ],
+      "reason": "直接研究在线平台争议内容分享与受众选择，属舆论与平台行为核心议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.47199",
+      "source": "arxiv",
+      "title": "When cooperative LLM agents self-organize into inefficient societies",
+      "authors": [
+        "Zhanzhan Zhao",
+        "Yilin Jiang",
+        "Haoyang Li",
+        "Zihong Xu"
+      ],
+      "abstract": "Large language model (LLM) agents increasingly collaborate on shared tasks and act on behalf of individual users. As these agents interact and self-organize, they face a longstanding problem in social science: individual motivations can become misaligned with collective outcomes. We study LLM societies as systems in their own right, using a variant of Schelling's model to trace how agents' choices generate collective patterns. Our experiments compare societies formed using ten LLMs from the DeepSeek, Gemini, Qwen, GLM, GPT, o3, and Claude families. Collective inefficiency emerged despite widespread cooperation. None of the models favored personal gains that harmed the group, yet many societies fell short of their attainable maximum total utility. Some models favored altruistic sacrifice, whereas others primarily cooperated when doing so also benefited themselves. The efficiency gap between these groups widened as populations grew from 9 to 225 residents. Public communication generally improved efficiency and encouraged sacrifice, yet the same channel could sustain advice after conditions changed, leading to inefficient herding. In some societies, assigning personality descriptions to a minority of residents restored the collective optimum without retraining. In mixed-model societies, disclosing model identities also allowed a cooperative minority to sustain efficient outcomes. These findings show how population size, communication, and population composition shape the collective consequences of individual cooperation.",
+      "url": "https://arxiv.org/abs/2612.47199",
+      "published": "2026-12-29",
+      "venue": "arXiv",
+      "categories": [
+        "cs.MA",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.47199v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.6,
+      "score": 8.33,
+      "tldr_zh": "用谢林模型变体比较十种LLM智能体社会，发现普遍合作下仍出现集体低效，个体动机与集体结果错配。",
+      "tldr": null,
+      "tags": [
+        "LLM智能体",
+        "仿真与ABM"
+      ],
+      "reason": "以多智能体仿真研究LLM社会的集体行为与效率，契合LLM智能体与ABM方向。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.47615",
+      "source": "arxiv",
+      "title": "Measuring and modelling the production and propagation of information in the public information environment",
+      "authors": [
+        "Lewis Mitchell"
+      ],
+      "abstract": "The dissemination of information on online social media platforms has become a critical aspect of modern communication. However, 'information' is a loaded term, having different meanings for different audiences. While the general public and policy-makers might reasonably conceptualise information as the opposite of mis/disinformation, the term holds a much more precise meaning for computer scientists and mathematicians, in terms of the scientific field of information theory. Here we propose different 'scales' for information, from the human-scale 'macro-information' of mis/disinformation and its opposite, to the smaller-scale 'micro-information' of the bits and bytes of information theory. We argue for the study of an intermediate 'meso-information', which exists at the level of words and phrases, and which allows for the deployment of quantitative tools for micro-information, while preserving some of the explainability and interpretability of macro-information. Moreover, we show how the propagation and production of meso-information can be modelled using an explainable mathematical modelling framework called the 'quoter model', and discuss some of its implications.",
+      "url": "https://arxiv.org/abs/2612.47615",
+      "published": "2026-12-30",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph",
+        "cs.CL",
+        "cs.IT",
+        "stat.AP"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.47615v1",
+      "doi": "10.1007/978-3-032-17478-9_6",
+      "citations": 0,
+      "rule_score": 6.9,
+      "score": 7.845,
+      "tldr_zh": "提出信息的多尺度框架，主张研究词句层面的“中观信息”，以连接信息论与错误信息传播研究。",
+      "tldr": null,
+      "tags": [
+        "扩散与传播",
+        "方法论",
+        "文本计算"
+      ],
+      "reason": "为在线信息生产与传播的测量提供概念框架，对传播与文本计算研究有方法论意义。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.48386",
+      "source": "arxiv",
+      "title": "Collective patterns of trust under reinforcement and decay",
+      "authors": [
+        "Ksenija Ćiraković",
+        "Darja Cvetković",
+        "Ana Vranić",
+        "Dušan Vudragović",
+        "Aleksandar Tomašević",
+        "Marija Mitrović Dankulov",
+        "Boris Stupovski"
+      ],
+      "abstract": "Trust develops through repeated interactions. However, the number of relationships that an individual can maintain is constrained by the available opportunities for interaction. How these constraints shape the distribution of trust as the social circle of a person expands still remains mostly unknown. In this work we introduce a stochastic model in which a fixed number of interactions is randomly distributed among neighbors at each time step. Interactions reinforce trust in selected neighbors, while trust in inactive relationships decays. We derive a Markov chain for the number of neighbors at each trust level using the permutation symmetry of the dynamics. We establish upper bounds on both the number of positive-trust relationships and the total trust, independent of neighborhood size. Our analytical and numerical analysis shows that, as the neighborhood grows, the stationary distribution concentrates on a single macroscopic configuration. We demonstrate how the interplay between reinforcement, decay, and limited interaction opportunities gives rise to predictable collective patterns of trust despite the continuous turnover of individual relationships. Understanding how stable patterns of trust emerge from changing individual relationships is essential for identifying the conditions under which growing social systems can sustain trust and cooperation. Our work provides a theoretical foundation for investigating how limited interaction opportunities constrain these processes.",
+      "url": "https://arxiv.org/abs/2612.48386",
+      "published": "2026-12-30",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48386v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.2,
+      "score": 7.81,
+      "tldr_zh": "建立信任强化与衰减的随机模型，推导信任水平马尔可夫链，给出正信任关系数与总信任的上界。",
+      "tldr": null,
+      "tags": [
+        "社会网络",
+        "复杂网络",
+        "方法论"
+      ],
+      "reason": "形式化建模社会网络中信任关系的形成与衰减，属社会网络理论建模。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.47629",
+      "source": "arxiv",
+      "title": "AgMSim: A Simulation Testbed for Agentic Mobility Systems with Human and Machine Agency",
+      "authors": [
+        "Chengbo Zhang",
+        "Jiyao Wang",
+        "Yunbiao Wang",
+        "Jiangbo Yu"
+      ],
+      "abstract": "Human agency, the capacity to form or interpret goals and pursue them adaptively, has always shaped transportation. Machine agency is emerging as large language model (LLM) agents interpret requests, use tools, consult other agents, and act for others. Existing models generally assume travelers and operators decide for themselves, rather than modeling delegation, text goals, or the distinction between agency and autonomy, the authority to execute decisions without human intervention. Building on formal agentic mobility theory, we introduce the Agentic Mobility Simulator (AgMSim), an extensible four-layer platform for within-day agentic mobility systems. AgMSim separates agent representation and delegation, a deterministic simultaneous-observation kernel with fair decision latency, pluggable physical traffic dynamics with whole-system evaluation, and modular exact offline replay. We verify the non-agentic engine against MATSim 2025.0 and present 24-hour Montreal experiments showing how human and machine agency shape efficiency, cost, equity, emissions, and energy.",
+      "url": "https://arxiv.org/abs/2612.47629",
+      "published": "2026-12-30",
+      "venue": "arXiv",
+      "categories": [
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.47629v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 7.4,
+      "score": 7.37,
+      "tldr_zh": "提出AgMSim四层仿真平台，建模LLM智能体与人类在出行系统中的委托、文本目标与自主性差异。",
+      "tldr": null,
+      "tags": [
+        "仿真与ABM",
+        "LLM智能体",
+        "城市与流动"
+      ],
+      "reason": "面向LLM智能体与人类混合的出行仿真平台，对智能体仿真与城市流动研究有方法价值。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.48636",
+      "source": "arxiv",
+      "title": "The time penalty of changing research direction",
+      "authors": [
+        "Hyoung Sun Yoo",
+        "Ye Lim Jung",
+        "Donggyu Kim",
+        "Chul Lee",
+        "Seung-Pyo Jun"
+      ],
+      "abstract": "Scientific progress often requires researchers to change direction, but evidence on the costs of such pivots concerns mainly their impact. Linking Web of Science to OpenAlex, we compare 15.4 million first-authored papers within the careers of 2.9 million researchers. Papers in the top pivot decile follow the researcher's previous first-authored paper by 1.7 more years than bottom-decile papers (1.2 years adjusting for publication order). This time penalty appears in all 26 fields and five decades, and most of it remains when the next interval is added. Top-decile papers also receive 2.5% fewer citations, but the two penalties track different resources. Smaller citation penalties are associated with coauthors' prior citations and recorded funding, smaller time penalties with researchers' own publication experience, and larger citation penalties with their own prior citations. Researchers pivot most in their early papers, when the time penalty is largest, a cost that citation-based assessment may overlook.",
+      "url": "https://arxiv.org/abs/2612.48636",
+      "published": "2026-12-30",
+      "venue": "arXiv",
+      "categories": [
+        "cs.DL",
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48636v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 5.0,
+      "score": 6.75,
+      "tldr_zh": "用290万研究者1540万篇论文发现转向新方向后发表间隔延长约1.7年、引用减少2.5%。",
+      "tldr": null,
+      "tags": [
+        "数字痕迹",
+        "因果推断"
+      ],
+      "reason": "基于大规模文献计量数据的科研生涯轨迹分析，属计算社会科学范畴，但非网络或社会互动核心议题。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.48682",
+      "source": "arxiv",
+      "title": "Who Gets to Decide? Generative AI and Occupational Jurisdiction in UX Practice",
+      "authors": [
+        "Prakash Chandra Shukla",
+        "Diva Smriti",
+        "Srishti Shekhar Agrawal",
+        "Ali Baigelenov",
+        "Phuong Bui",
+        "Paul C Parsons"
+      ],
+      "abstract": "Generative AI enables colleagues across product teams to produce interfaces and prototypes, creating new occasions to negotiate UX occupational roles. Using occupational jurisdiction as a sensitizing lens, we conducted a hybrid thematic analysis of 138 r/UXDesign threads and their comments. Contributors described generated artifacts that opened exploration and others treated as effectively settled before design review. Their accounts distinguish retained approval from practical opportunities to influence a proposal's premises or secure substantial revision. Contributors questioned whether expanded responsibilities brought recognition and whether review arrangements would receive organizational support. These accounts extend descriptions of blurred occupational boundaries by specifying how similar participation can accompany different opportunities to direct work. They also distinguish assigned review duties from reports or expectations of being held answerable for outcomes. For HCI, the findings motivate evaluating AI-supported workflows through reviewers' scope to redirect decisions and the workload required to do so, alongside the artifacts produced.",
+      "url": "https://arxiv.org/abs/2612.48682",
+      "published": "2026-12-30",
+      "venue": "arXiv",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48682v1",
+      "doi": "10.1145/3856830.3876818",
+      "citations": 0,
+      "rule_score": 4.7,
+      "score": 6.735,
+      "tldr_zh": "分析138个r/UXDesign讨论帖，揭示生成式AI如何改变UX从业者的职业管辖权与审批权。",
+      "tldr": null,
+      "tags": [
+        "在线平台",
+        "文本计算"
+      ],
+      "reason": "基于在线社区文本的主题分析，涉及AI对职业边界的重塑，属数字痕迹与在线平台研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.47339",
+      "source": "arxiv",
+      "title": "The Misreading of Man: Readability, Intelligence, and Language Ideology",
+      "authors": [
+        "AJ Alvero",
+        "Wanjing Anya Ma"
+      ],
+      "abstract": "This paper examines the connections made between the aesthetic features of cultural objects and inferences made about the people who produce them, specifically through the associations people make between linguistic style and intellect. Generative AI has introduced a new dynamic to these otherwise tenuous connections, something we also consider here. We present results from a descriptive study of twelve large language models showing how generative AI likewise associates linguistic complexity, as measured through readability scoring, with intelligence. We then describe an experiment in which 1,154 participants were asked to evaluate college admissions essays and characteristics of their authors. As the grade level of the writing increased, readers were less likely to prefer the revision but showed little corresponding change in their assessments of the applicant's intelligence.",
+      "url": "https://arxiv.org/abs/2612.47339",
+      "published": "2026-12-29",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY",
+        "cs.CL"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.47339v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 4.4,
+      "score": 6.72,
+      "tldr_zh": "12个LLM将文本可读性与智力关联，1154人实验显示读者对高年级写作的偏好与作者智力推断存在偏差。",
+      "tldr": null,
+      "tags": [
+        "实验",
+        "LLM智能体"
+      ],
+      "reason": "结合LLM行为分析与人类被试实验，研究语言风格与智力推断，属计算社会科学实验研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.48713",
+      "source": "arxiv",
+      "title": "The Weather Alibi: Cross-Carrier Causal Auditing of Airline \"Weather\" and Unmatched \"ATC/NAS\" Attribution in U.S. Federal Aviation Filings",
+      "authors": [
+        "Joseph Call"
+      ],
+      "abstract": "Under U.S. Department of Transportation (DOT) rules, airlines owe meal vouchers, hotels, and rebooking for controllable Air Carrier disruptions, yet avoid liability when citing Extreme Weather or the National Aviation System (NAS). We audit 26,354,274 U.S. domestic flights across the 60 busiest airports (2019 and May 2021-December 2025), aligned in UTC with NOAA ASOS sensors, 343,164 Convective SIGMETs, 68,808 FAA ground-stop/GDP advisories, and FAA aircraft registrations. Stripping late-inbound cascades leaves 21.04 million flights across four physical weather tiers; comparing rivals inside identical (Date x Origin x Dest x 2h UTC x Aircraft Class) cells via CMH matching and Absorbed HDFE panels yields four findings. First, 74.2% of mild-weather claims occur while every rival flies cleanly (67.6% with >=2 rivals; 71.3% with >=3, vs. 35.1% in severe storms). Second, mild-weather attribution spikes at Allegiant (+7.83/1k), Frontier (+4.05/1k), Spirit (+3.08/1k), and American (+1.18/1k; +1.63/1k first-wave), while mild-weather leaders show zero excess in real storms. Third, Pure Unmatched ATC/NAS (zero FAA hold) is 8-10x larger (109,630 flights in 2025; ~1.24M excess pax/yr), including a gate-delayed channel (~501k pax/yr) led by Allegiant, Spirit, and Alaska; at LAX, SkyWest's Delta-branded clear-sky weather claims fell 95.5% after Terminal 3 opened. Fourth, after DOT's September 2022 dashboard, eight of ten carriers shifted 3h+ disruptions from Air Carrier into Weather. All headline findings pass 500-rep permutation falsification (4.80% Type-I error).",
+      "url": "https://arxiv.org/abs/2612.48713",
+      "published": "2026-12-30",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48713v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 3.7,
+      "score": 6.685,
+      "tldr_zh": "审计2635万美国国内航班，用匹配与固定效应面板检验航司天气归因是否被滥用。",
+      "tldr": null,
+      "tags": [
+        "因果推断",
+        "数字痕迹"
+      ],
+      "reason": "大规模行政数据上的准实验因果审计，方法可迁移至社会科学的归因与合规研究。",
+      "backfill_date": null
+    },
+    {
+      "id": "arxiv:2612.47595",
+      "source": "arxiv",
+      "title": "Urban Heat, Urban Sales: Understanding Neighborhood Retail Sensitivity to Extreme Heat in Seoul, South Korea",
+      "authors": [
+        "Namwoo Kim",
+        "Keonhee Jang",
+        "Yixin Zhang",
+        "Minwoo Jeong",
+        "Juneyoung Ro",
+        "Youngjun Park",
+        "Seokwoo Yun",
+        "Seoltae Ko"
+      ],
+      "abstract": "Extreme heat changes where people go and how much they spend, yet cities rarely observe how local economic activity responds to heat. We use daily credit-card transaction records for 422 Administrative Neighborhoods (dong) in Seoul, South Korea, to construct a Retail Heat Sensitivity Index (RHSI) that compares average daily retail spending on extreme heat days with that on mild days. Retail spending was lower on extreme heat days in about 80% of neighborhoods and higher in the remaining 20%. A gradient-boosted model relating RHSI to 25 neighborhood features (cross-validated $R^2 = 0.31$) identifies the change in daytime population on extreme heat days as the strongest correlate, followed by the ratio of daytime to nighttime population. Clustering neighborhoods by their SHapley Additive exPlanations (SHAP) attribution profiles yields four archetypes. These are Imported-Demand Heat-Sensitive (mean RHSI $-0.20$), Mixed-Commercial ($-0.05$), Embedded-Demand Residential ($-0.03$), and Large-Format Retail ($+0.11$) Neighborhoods. Imported-Demand neighborhoods draw the largest daytime inflow, lose the most daytime population on extreme heat days, and record the largest declines in spending. Embedded-Demand neighborhoods rely on nearby residents, and their spending changes little even though their shares of elderly and low-income residents exceed the citywide average. This study suggests that retail heat sensitivity relates more closely to where demand comes from than to land use, and that it does not simply follow the share of elderly or low-income residents. Heat adaptation planning for local commerce may therefore need to consider the origin of retail demand alongside land use and resident vulnerability.",
+      "url": "https://arxiv.org/abs/2612.47595",
+      "published": "2026-12-30",
+      "venue": "arXiv",
+      "categories": [
+        "cs.CY",
+        "physics.soc-ph"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.47595v1",
+      "doi": null,
+      "citations": 0,
+      "rule_score": 6.7,
+      "score": 6.335,
+      "tldr_zh": "用首尔422个街区信用卡交易数据构建零售热敏感指数，发现约80%街区极端高温日消费下降，日间人口变化最强相关。",
+      "tldr": null,
+      "tags": [
+        "城市与流动",
+        "数字痕迹"
+      ],
+      "reason": "基于数字痕迹的城市消费与流动分析，与城市计算相关但非社会网络核心。",
+      "backfill_date": null
+    }
+  ]
+}
